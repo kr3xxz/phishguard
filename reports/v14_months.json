@@ -1,0 +1,114 @@
+{
+  "model_version": "1.3",
+  "model_sha256": "459f814752cf091a0144d91423b4ae9de659adadfed6273d45e676ca2f0e1c7c",
+  "threshold": 0.825843300627136,
+  "months": {
+    "2026-08": {
+      "pages": 6291,
+      "blocks": 1152,
+      "high": 106,
+      "rate": 0.016849467493244317,
+      "low": 0.012216581528299238,
+      "high_end": 0.022262690651021457,
+      "wilson_low": 0.013951171127974369,
+      "wilson_high": 0.020337453968094516
+    },
+    "2026-09": {
+      "pages": 6291,
+      "blocks": 672,
+      "high": 160,
+      "rate": 0.02543315848036878,
+      "low": 0.01620147187095107,
+      "high_end": 0.036758389482299855,
+      "wilson_low": 0.021822785183215444,
+      "wilson_high": 0.029622745405471395
+    },
+    "2026-10": {
+      "pages": 6291,
+      "blocks": 595,
+      "high": 122,
+      "rate": 0.019392783341281195,
+      "low": 0.013320345353634447,
+      "high_end": 0.026572349900907753,
+      "wilson_low": 0.016266857102474996,
+      "wilson_high": 0.023105295546962168
+    },
+    "2026-11": {
+      "pages": 12582,
+      "blocks": 2572,
+      "high": 201,
+      "rate": 0.01597520267048164,
+      "low": 0.012547166471978654,
+      "high_end": 0.019746535516844323,
+      "wilson_low": 0.013927511601644911,
+      "wilson_high": 0.01831836247428055
+    },
+    "2026-12": {
+      "pages": 6291,
+      "blocks": 692,
+      "high": 113,
+      "rate": 0.01796216817676045,
+      "low": 0.011640738094790472,
+      "high_end": 0.025522188008888804,
+      "wilson_low": 0.014962226551654441,
+      "wilson_high": 0.02155044184901307
+    }
+  },
+  "sets": [
+    {
+      "set": "longtail_august",
+      "month": "2026-08",
+      "pages": 6291,
+      "high": 106,
+      "rate": 0.016849467493244317,
+      "set_the_threshold": false
+    },
+    {
+      "set": "holdout_v13",
+      "month": "2026-09",
+      "pages": 6291,
+      "high": 160,
+      "rate": 0.02543315848036878,
+      "set_the_threshold": false
+    },
+    {
+      "set": "holdout_v12",
+      "month": "2026-10",
+      "pages": 6291,
+      "high": 122,
+      "rate": 0.019392783341281195,
+      "set_the_threshold": true
+    },
+    {
+      "set": "holdout",
+      "month": "2026-11",
+      "pages": 6291,
+      "high": 101,
+      "rate": 0.016054681290732793,
+      "set_the_threshold": true
+    },
+    {
+      "set": "holdout_v14",
+      "month": "2026-11",
+      "pages": 6291,
+      "high": 100,
+      "rate": 0.015895724050230486,
+      "set_the_threshold": false
+    },
+    {
+      "set": "holdout_v14_december",
+      "month": "2026-12",
+      "pages": 6291,
+      "high": 113,
+      "rate": 0.01796216817676045,
+      "set_the_threshold": false
+    }
+  ],
+  "other_months_minus_november": {
+    "difference": 0.003934191702432047,
+    "low": -0.0014046276372954942,
+    "high": 0.00913404468198874,
+    "other_months": 0.019909394372913686,
+    "november": 0.01597520267048164
+  }
+}

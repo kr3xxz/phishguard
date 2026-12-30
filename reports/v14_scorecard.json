@@ -1,0 +1,369 @@
+{
+  "model_version": "1.4",
+  "model_sha256": "9213f87df4fd6b1fe72c02ada228930b48a3aeeb5c68fbe58316dfd8edd49741",
+  "threshold": 0.840333172690138,
+  "threshold_low": 0.45347351356591675,
+  "calibration": {
+    "method": "sigmoid",
+    "table": {
+      "sigmoid": {
+        "log_loss": 0.23542333293807594,
+        "brier": 0.07079216675755572,
+        "pr_auc": 0.9440524231461602
+      },
+      "isotonic": {
+        "log_loss": 0.23515753443395815,
+        "brier": 0.0705180532319881,
+        "pr_auc": 0.9426778180403653
+      }
+    }
+  },
+  "months": {
+    "2026-08": {
+      "pages": 6291,
+      "flagged": 77,
+      "rate": 0.012239707518677475,
+      "low": 0.008219316558173925,
+      "high": 0.017036370071679085,
+      "set_the_threshold": true
+    },
+    "2026-09": {
+      "pages": 6291,
+      "flagged": 127,
+      "rate": 0.020187569543792718,
+      "low": 0.011538946040996817,
+      "high": 0.030756973298693147,
+      "set_the_threshold": true
+    },
+    "2026-12": {
+      "pages": 6291,
+      "flagged": 91,
+      "rate": 0.014465108885709744,
+      "low": 0.008743640274234063,
+      "high": 0.021299773196105962
+    }
+  },
+  "holdout_v14": {
+    "rows": 12000,
+    "false_alarms_of_the_old_model": 103,
+    "legitimate_at_high": {
+      "new": 0.009513742071881607,
+      "old": 0.013609936575052854
+    },
+    "recall_at_those": {
+      "new": 0.7425541516245487,
+      "old": 0.7134476534296029
+    },
+    "recall_at_own_threshold": {
+      "new": 0.7093862815884476,
+      "old": 0.7134476534296029
+    },
+    "pr_auc": {
+      "new": 0.947064013888982,
+      "old": 0.9432100104574063
+    }
+  },
+  "december": {
+    "rows": 7708,
+    "phishing": 1417,
+    "blocks": 692,
+    "false_alarms_of_the_old_model": 113,
+    "resamples": 2000,
+    "recall_at_those": {
+      "new": 0.7522935779816514,
+      "old": 0.7092448835568101,
+      "difference": 0.04304869442484127,
+      "low": 0.02752293577981657,
+      "high": 0.05716302046577282
+    },
+    "pr_auc": {
+      "new": 0.8922794257644284,
+      "old": 0.8654176877172901,
+      "difference": 0.026861738047138317,
+      "low": 0.022562107133986698,
+      "high": 0.03107241622193271
+    },
+    "legitimate_at_high": {
+      "new": 0.014465108885709744,
+      "old": 0.01796216817676045,
+      "difference": -0.0034970592910507064,
+      "low": -0.005721565409545197,
+      "high": -0.001466596468210825
+    },
+    "recall_at_own_threshold": {
+      "new": 0.7339449541284404,
+      "old": 0.7085391672547636,
+      "difference": 0.025405786873676783,
+      "low": 0.016231474947071223,
+      "high": 0.035285815102328866
+    },
+    "phishing_first_listed_after_october": {
+      "rows": 228,
+      "new_at_high": 59,
+      "old_at_high": 54,
+      "new_at_those": 70,
+      "old_at_those": 54
+    },
+    "phishing_listed_by_october": {
+      "rows": 1189,
+      "new_at_those": 996,
+      "old_at_those": 951
+    },
+    "bare_phishing": {
+      "rows": 1073,
+      "new_at_those": 741,
+      "old_at_those": 688
+    },
+    "false_alarms": {
+      "before": 113,
+      "now": 91,
+      "repaired": 26,
+      "new": 4
+    },
+    "misses": {
+      "before": 413,
+      "now": 377,
+      "repaired": 44,
+      "new": 8
+    },
+    "month": {
+      "pages": 6291,
+      "flagged": 91,
+      "rate": 0.014465108885709744,
+      "low": 0.008743640274234063,
+      "high": 0.021299773196105962
+    }
+  },
+  "targeted": {
+    "new": {
+      "legit_signin": {
+        "rows": 440,
+        "high": 9,
+        "medium": 10,
+        "low": 421,
+        "errors": 0
+      },
+      "lookalike_tricks": {
+        "rows": 118,
+        "high": 118,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "hosted_phishing": {
+        "rows": 78,
+        "high": 78,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "legit_idn": {
+        "rows": 437,
+        "high": 22,
+        "medium": 75,
+        "low": 340,
+        "errors": 0
+      },
+      "blogspot_country": {
+        "rows": 40,
+        "high": 30,
+        "medium": 10,
+        "low": 0,
+        "errors": 0
+      },
+      "tenant_names": {
+        "rows": 80,
+        "high": 76,
+        "medium": 2,
+        "low": 2,
+        "errors": 0,
+        "caught": 40,
+        "of": 40,
+        "not_low": 38,
+        "plain": 40
+      },
+      "lookalike_unlisted": {
+        "rows": 128,
+        "high": 97,
+        "medium": 11,
+        "low": 20,
+        "errors": 0
+      }
+    },
+    "blogspot": {
+      "telltale_or_page": {
+        "rows": 30,
+        "high": 30,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "bare_plain": {
+        "rows": 10,
+        "high": 0,
+        "medium": 10,
+        "low": 0,
+        "errors": 0
+      }
+    },
+    "unlisted_of_1_3": 95,
+    "old": {
+      "legit_signin": {
+        "rows": 440,
+        "high": 9,
+        "medium": 12,
+        "low": 419,
+        "errors": 0
+      },
+      "lookalike_tricks": {
+        "rows": 118,
+        "high": 118,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "hosted_phishing": {
+        "rows": 78,
+        "high": 78,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "legit_idn": {
+        "rows": 437,
+        "high": 28,
+        "medium": 82,
+        "low": 327,
+        "errors": 0
+      },
+      "blogspot_country": {
+        "rows": 40,
+        "high": 30,
+        "medium": 10,
+        "low": 0,
+        "errors": 0
+      },
+      "tenant_names": {
+        "rows": 80,
+        "high": 76,
+        "medium": 2,
+        "low": 2,
+        "errors": 0
+      },
+      "lookalike_unlisted": {
+        "rows": 128,
+        "high": 95,
+        "medium": 12,
+        "low": 21,
+        "errors": 0
+      }
+    }
+  },
+  "validation": {
+    "ranking": {
+      "pr_auc": 0.9441039169002706,
+      "roc_auc": 0.9528558093992334
+    },
+    "operating": {
+      "threshold": 0.840333172690138,
+      "precision": 0.988963305348552,
+      "recall": 0.706897714247185,
+      "f1": 0.8244731047499213,
+      "fpr": 0.004619758351101635,
+      "tp": 10484,
+      "fp": 117,
+      "fn": 4347,
+      "tn": 25209
+    },
+    "medium_band": {
+      "fpr": 0.03802416488983653,
+      "recall": 0.8149147056840402
+    }
+  },
+  "test_split_of_1_0": {
+    "pr_auc": 0.9508183638803108,
+    "roc_auc": 0.9565347326098196,
+    "recall": 0.7168057663125948,
+    "fpr": 0.003762674271229404
+  },
+  "challenge": {
+    "rows": 76,
+    "correct": 70
+  },
+  "targets": [
+    {
+      "number": 1,
+      "target": "A new hold-out, disjoint by registered domain, frozen by its hash",
+      "measured": "12,000 rows, and 7,708 of December",
+      "verdict": "PASS"
+    },
+    {
+      "number": 2,
+      "target": "Model 1.3 scored on both before any v1.4 model",
+      "measured": "both baselines on file, made from model 1.3",
+      "verdict": "PASS"
+    },
+    {
+      "number": 3,
+      "target": "Calibration: sigmoid, unless isotonic gains 0.0010 of log loss without losing PR-AUC",
+      "measured": "sigmoid (isotonic gains +0.0003)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 4,
+      "target": "The rate of every crawl month with its interval",
+      "measured": "2026-08 1.22% [0.82%, 1.70%]; 2026-09 2.02% [1.15%, 3.08%]; 2026-12 1.45% [0.87%, 2.13%]",
+      "verdict": "PASS"
+    },
+    {
+      "number": 5,
+      "target": "Hold-out of v1.4: legitimate URLs at High at most 0.5 points above 1.3, recall at the false alarms of 1.3 at most 1 point below",
+      "measured": "0.95% (-0.41 points); recall 74.26% (+2.91 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 6,
+      "target": "The targeted sets keep the limits of v1.3",
+      "measured": "sign-in 9 and 19 of 440; look-alikes 118 of 118; hosted 78 of 78; other alphabets 22 of 437; Blogspot 30 of 30, bare at Low 0; tenants 40 of 40 and 38 of 40; unlisted 97 of 128 (1.3: 95)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 7,
+      "target": "All tables, reports and the recipe pinned by hash, the suite passes, a fresh copy gives the same model",
+      "measured": "answered by the build and the suite, see the final audit",
+      "verdict": "NOT VERIFIED"
+    },
+    {
+      "number": 8,
+      "target": "December: crawled legitimate pages at High at most 2.0%",
+      "measured": "1.45% (1.3: 1.80%)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 9,
+      "target": "December: recall at the number of false alarms of 1.3 at least 1.0 point above 1.3",
+      "measured": "75.23% against 70.92% (+4.30 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 10,
+      "target": "December: PR-AUC above 1.3",
+      "measured": "0.8923 against 0.8654",
+      "verdict": "PASS"
+    },
+    {
+      "number": 11,
+      "target": "December: recall at each model's own threshold at most 2.0 points below 1.3",
+      "measured": "73.39% against 70.85% (+2.54 points)",
+      "verdict": "PASS"
+    }
+  ],
+  "recipe_sha256": "3bceb3c586437d21de62d02056149b6456296d0909cfa50e3a3976bae6680382",
+  "holdout_uses": [
+    {
+      "model_version": "1.4",
+      "model_sha256": "9213f87df4fd6b1fe72c02ada228930b48a3aeeb5c68fbe58316dfd8edd49741",
+      "recipe_sha256": "3bceb3c586437d21de62d02056149b6456296d0909cfa50e3a3976bae6680382"
+    }
+  ]
+}

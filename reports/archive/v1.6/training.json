@@ -1,0 +1,444 @@
+{
+  "metadata": {
+    "trained_at": "2026-12-22",
+    "seed": 42,
+    "training_seconds": 377.6,
+    "train_rows": 266659,
+    "validation_rows": 40157,
+    "params": {
+      "C": 3.0,
+      "min_df": 5,
+      "tld_min_frequency": 10
+    },
+    "cross_validation": {
+      "folds": 3,
+      "grouped_by": "registered domain",
+      "metric": "PR-AUC",
+      "grid": [
+        {
+          "params": {
+            "C": 1.0
+          },
+          "mean_pr_auc": 0.952999198195095,
+          "fold_pr_auc": [
+            0.9536571335133861,
+            0.953035553984763,
+            0.9523049070871358
+          ],
+          "mean_recall": 0.7291817959891566,
+          "seconds": 92.7
+        },
+        {
+          "params": {
+            "C": 3.0
+          },
+          "mean_pr_auc": 0.9550380017841863,
+          "fold_pr_auc": [
+            0.9559408503998255,
+            0.9549505782978094,
+            0.9542225766549242
+          ],
+          "mean_recall": 0.743960039186729,
+          "seconds": 53.1
+        },
+        {
+          "params": {
+            "C": 10.0
+          },
+          "mean_pr_auc": 0.9540364570058437,
+          "fold_pr_auc": [
+            0.9550078980313611,
+            0.9538862238901401,
+            0.95321524909603
+          ],
+          "mean_recall": 0.7445103367875511,
+          "seconds": 76.7
+        }
+      ]
+    },
+    "calibration_table": {
+      "sigmoid": {
+        "log_loss": 0.2383216452524279,
+        "brier": 0.07174812532190837,
+        "pr_auc": 0.942913758385719
+      },
+      "isotonic": {
+        "log_loss": 0.23840003872961132,
+        "brier": 0.07149130340094768,
+        "pr_auc": 0.9415260214220579
+      }
+    },
+    "ngrams": {
+      "analyzer": "char_wb",
+      "range": [
+        3,
+        5
+      ],
+      "min_df": 5,
+      "vocabulary_size": 378725
+    },
+    "model_inputs": 379244,
+    "target_fpr": 0.01,
+    "medium_fpr": 0.05,
+    "datasets": {
+      "raw_sha256": {
+        "phiusiil": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+        "mendeley": "21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c",
+        "gdelt_20230214": "554b0c2b9f6400e29a5c8cc370b5220ab89379d8bc157f82278ac7c7bf4de229",
+        "gdelt_20230418": "f2897e80db518eacd223a58ae24de31945481e336408c267890aab29ff24733e",
+        "gdelt_20230620": "ba6b977bd5bc5fba09de59bfa8af7bd717c2f4e2028277b4828b61ea477591c8",
+        "gdelt_20230817": "3977b4b9083231c7f2c8a172de7ccbff064cc87162d014228440111264527a83",
+        "gdelt_20231010": "8b1325a7b5384bdd95e170b2da94800c9b692cf4c87da12235935c94e626b0c2",
+        "gdelt_20231212": "7b10e1fd7c200f32a18aa1ba2e837a9cb38fc41dab6bce0fafb72998f194e455",
+        "gdelt_20260512": "7cf500c2cd89ae33cdc9c68df2dbba51ff9fd75e63586b85a5f8a2e678d1a2e2",
+        "gdelt_20260915": "5d482557a4fbc49a7e8baa224eaac7a5a233d8b4e5294f7e7726838a9f768866",
+        "tranco": "d84f48ff56b914b7029f5d5031ba9c6bce9f7d4593ed4836df6f2d47a7552680",
+        "phishing_database": "be4a179b3ac92b7135595b459c2c9867fe681c12209489dd99517db8407a67c6",
+        "apple_change_password": "e567fecad12efe17363f7e32e18b9b7a53990a6d811c132c36f800e4084681fc",
+        "phishing_database_newer": "19d67cf60f53fa07906dd7c193bd8b1da970cec104631f5e1e91503340ca5367",
+        "gdelt_20260714": "972e26078b0c760df9f545665403cee1def8a39ef21ee1b1e44a8a1295434092",
+        "gdelt_20261110": "d33a4e5d29b1c150a365d4def42c67dec9106a9a44b8d5d92fff3eded2613ac7",
+        "gdelt_20260421": "437cae1834ec9e695bad5d2abec0ea302c84a8efbf0b7e826623b5b6e39656a8",
+        "gdelt_20260616": "f59ba911e2424a1ab27d99562d58574358145ccc75d9048ccd769cf1aad83574",
+        "gdelt_20260818": "05fcda4e24996bde0bba7e53e692be2f3fbffc35051dfbf3ecb16105e5240e57",
+        "gdelt_20260922": "0e665b737741e68079249d322cf49629ebd3a80117c06f1723db9d7c3707b663",
+        "gdelt_20261013": "c9bf9b477e131748fa5be3d61a251a119de0c2edf00c43f301306c7918014d13",
+        "gdelt_20261124": "2da6b26e15e848bd820879b26dda28c2017197cc749f41980eeb4821034d9998",
+        "phishing_database_december": "64249a38021da429380e1e09ed95bdca3a22a204c5561813bfc6068c5438a273",
+        "metamask_50556366": "78ea74a58fdba05ea58397d8f570c8ea5cd03f77faf1d7dc857e38723a8a5427",
+        "metamask_6bfc7ff5": "46e87d4c2e9f1b9205b0da8ca7db96c04f6dfe3a323bd0c75d0bbfe76a7a8245",
+        "phishing_database_domains": "70c6c2e24e6b3484e7ace27b079723e55937bc1f4cbd98bea38a472ec8e37326"
+      },
+      "split_sha256": {
+        "train": "0dcb42c6d31b941b259d331d8a94b102aadebe757cc86f8234028af0b59308e8",
+        "validation": "814409bf3fc81e58844e7e1ad926d21d7d2e831c2e5490cbd440cc1d8f3eda99",
+        "test": "5b1b0f369bd20c0d15b46354143e8233fb4cdbc4ab63e59fe2b47106ec7fdf42"
+      },
+      "additions": {
+        "rows": 1970,
+        "sha256": "4a23d10aa15640da0f0233d4d36de55a9c891cdfc6444b7c331839a9abcc3965"
+      },
+      "additions_v12": {
+        "rows": 34980,
+        "sha256": "73d04cbcc7a76e80a59b9a7f3308e9f749d54fa17fde3aaf888f4824033627b3"
+      },
+      "spent_holdouts": {
+        "rows": 24000,
+        "sha256": {
+          "holdout.csv": "cebde1c5572b7fae86a64ccb407e52dff668307058ff4dedaed3643f156bda6b",
+          "holdout_v12.csv": "add55e9cc2d715f849655fbf59f8a36550d7bb596e6ed6a48914ccbb6ceac493"
+        }
+      },
+      "additions_v15": {
+        "rows": 15000,
+        "sha256": "6fed486eb9d71772191a6c14fc3adbce8c75a2e5a63849544790dd2d8c1c9061"
+      },
+      "long_tail_validation": {
+        "rows": 18291,
+        "sha256": {
+          "holdout_v13.csv": "804facb053485ca8db24548390b5966b4f5740c4c502009989afeb607078b6c7",
+          "longtail_august.csv": "46da9268655afd9f8eb344c2c3927508d161b11c35a2a2063a1be38e12c365bd"
+        }
+      },
+      "bundled_sha256": {
+        "commoncrawl_CC-MAIN-2026-47_random_pages.csv.gz": "68d345b00a1a6e9761a4cf70fa73d4589089d903e041428cabdf130acd6c2c79",
+        "commoncrawl_CC-MAIN-2026-47_signin_pages.csv.gz": "e9fca777fceb8aa9a029c9de78d7e1d80a5891b84e318ef7179d96b3d5428f72",
+        "commoncrawl_CC-MAIN-2026-43_random_pages.csv.gz": "243a964d2a4782a1b89c8beb164487a7692af27bc475f3d1103b7be413f14fc2",
+        "commoncrawl_CC-MAIN-2026-43_idn_pages.csv.gz": "a18fb9e0e548a8e6d4422d7f29a30259802ef265aa179789cc95045f2d634f88",
+        "commoncrawl_CC-MAIN-2026-47_random_pages_v12.csv.gz": "003732a63b4d89d08c2c97c0c050abebff8adc98209562bddc57bc7d23b50613",
+        "commoncrawl_CC-MAIN-2026-47_idn_pages.csv.gz": "393b4f9fe8567dae6b1b91f0c656a819d0dd0879d43fc2e5e31d2f9c838a5cff",
+        "commoncrawl_CC-MAIN-2026-39_random_pages.csv.gz": "175036926445b442074d0e8c6b4a425cb42530d8cf37e07fc00f4928b705b73a",
+        "commoncrawl_CC-MAIN-2026-47_random_pages_v13.csv.gz": "e05b3e13c6bbdcb7712cdc858fe8267cf150f2223469e7b0971d6543cf3d8e4f",
+        "commoncrawl_CC-MAIN-2026-34_random_pages.csv.gz": "ecb29602b20849727534731b5b948c9cf7d815dc72f13f3f049d7cd3e07079b4",
+        "commoncrawl_CC-MAIN-2026-51_random_pages.csv.gz": "ea16fd7be4a64a1f86f15431006fb95bb7a84c23c1adaddebf70e49e8da8c597",
+        "commoncrawl_CC-MAIN-2026-51_random_pages_v15.csv.gz": "18d9a5444bb3b92f04ab757de07ff4e438873f584b66bf240ab89681c4b4b278",
+        "commoncrawl_CC-MAIN-2026-51_sold_endings.csv.gz": "72a2432d0b52a4cd422ff3203d0a75f038f391cb3ac0097519cea4f04b55a092",
+        "cert_polska_warning_list_2026-12-22.csv.gz": "58e85139b9b8a03297b1e1c791410e3fe3829bc024bc7e48c445bec45b22c110",
+        "commoncrawl_CC-MAIN-2026-51_random_pages_v16.csv.gz": "7f0411770f61c9368cfdd832c95c440a47fedc20f07634e1caa9e44ee25a4b9f",
+        "commoncrawl_distrusted_endings_v16.csv.gz": "ae34390205236a49f4b982b0f572441ebf655eea60bbdac2afbe53a3ad95d098",
+        "commoncrawl_distrusted_endings_more_v16.csv.gz": "b458d2c1327ad3602f88c2bb34a3a677d53c642b331234f7dd9bbc2f6aa49eb5"
+      }
+    },
+    "guard": {
+      "group": "legitimate validation URLs on domains outside the Tranco top 1M",
+      "rows": 14202,
+      "max_rate": 0.007674975355583721,
+      "rate": 0.007674975355583721,
+      "plain_threshold": 0.7012158972941964
+    },
+    "long_tail_guard": {
+      "group": "legitimate URLs of both long-tail validation tables together (data/processed/holdout_v13.csv and longtail_august.csv)",
+      "rows": 13859,
+      "high": {
+        "max_rate": 0.015,
+        "rate": 0.014936142578829642,
+        "threshold_alone": 0.8486451247234156,
+        "threshold_without": 0.7180633686352865,
+        "binds": true,
+        "months": {
+          "2026-08": {
+            "rows": 6291,
+            "rate": 0.011921793037672867
+          },
+          "2026-09": {
+            "rows": 6291,
+            "rate": 0.020664441265299635
+          }
+        }
+      },
+      "medium": {
+        "max_rate": 0.1,
+        "rate": 0.09993506024965726,
+        "threshold_alone": 0.4597317200394881,
+        "threshold_without": 0.4145375595900994,
+        "binds": true,
+        "months": {
+          "2026-08": {
+            "rows": 6291,
+            "rate": 0.09871244635193133
+          },
+          "2026-09": {
+            "rows": 6291,
+            "rate": 0.11890001589572405
+          }
+        }
+      }
+    },
+    "validation": {
+      "ranking": {
+        "pr_auc": 0.9429641989552127,
+        "roc_auc": 0.9518037511502693
+      },
+      "operating": {
+        "threshold": 0.8486451247234156,
+        "precision": 0.9895873137179977,
+        "recall": 0.6984694221562943,
+        "f1": 0.8189256492351477,
+        "fpr": 0.0043038774382057965,
+        "tp": 10359,
+        "fp": 109,
+        "fn": 4472,
+        "tn": 25217
+      },
+      "medium_band": {
+        "fpr": 0.03865592671562821,
+        "recall": 0.8125547838985908
+      }
+    },
+    "reputation": {
+      "file": "popular_domains_tranco_JZYLY_top100000.txt",
+      "sha256": "29bce3b2a542a55c2391ac08d28bdad1553ff712f23f545731cc8b863da0840e",
+      "domains": 100000
+    },
+    "model_version": "1.6",
+    "model_file": "phishguard_model.joblib",
+    "model_sha256": "fd8f0087bee5093e63dcd22b5fbe8376d55c61dfc74bb137a00c6676ae1aaf00",
+    "model_bytes": 4588014,
+    "threshold": 0.8486451247234156,
+    "threshold_low": 0.4597317200394881,
+    "calibration": "sigmoid",
+    "features": [
+      "url_length",
+      "host_length",
+      "domain_length",
+      "path_length",
+      "query_length",
+      "longest_token_length",
+      "n_dots",
+      "n_hyphens",
+      "n_underscores",
+      "n_slashes",
+      "n_question_marks",
+      "n_equals",
+      "n_ampersands",
+      "n_at",
+      "n_percent",
+      "n_tildes",
+      "n_digits",
+      "n_letters",
+      "n_other_special",
+      "digit_ratio",
+      "letter_ratio",
+      "host_n_hyphens",
+      "host_n_digits",
+      "host_is_ip",
+      "n_subdomains",
+      "has_punycode",
+      "has_non_ascii",
+      "has_port",
+      "is_hosting_platform",
+      "has_userinfo",
+      "double_slash_in_path",
+      "http_token",
+      "brand_in_subdomain",
+      "brand_in_domain",
+      "brand_in_path",
+      "is_shortener",
+      "email_in_url",
+      "n_suspicious_words_host",
+      "n_suspicious_words_path",
+      "host_entropy",
+      "path_entropy",
+      "consonant_vowel_ratio",
+      "longest_digit_run",
+      "path_depth",
+      "uppercase_ratio",
+      "brand_typo",
+      "popular_main_1k",
+      "popular_main_10k",
+      "popular_main_100k",
+      "sign_in_words_unvouched"
+    ],
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.5",
+    "python_version": "3.12.10"
+  },
+  "validation": {
+    "rows": 40157,
+    "phishing_share": 0.3693253978135817,
+    "ranking": {
+      "pr_auc": 0.9429641989552127,
+      "roc_auc": 0.9518037511502693
+    },
+    "operating": {
+      "threshold": 0.8486451247234156,
+      "precision": 0.9895873137179977,
+      "recall": 0.6984694221562943,
+      "f1": 0.8189256492351477,
+      "fpr": 0.0043038774382057965,
+      "tp": 10359,
+      "fp": 109,
+      "fn": 4472,
+      "tn": 25217
+    },
+    "slices": {
+      "bare": {
+        "rows": 31682,
+        "phishing": 11233,
+        "legitimate": 20449,
+        "recall": 0.6435502537167275,
+        "fpr": 0.004107780331556556
+      },
+      "deep": {
+        "rows": 8475,
+        "phishing": 3598,
+        "legitimate": 4877,
+        "recall": 0.8699277376320178,
+        "fpr": 0.00512610211195407
+      },
+      "legitimate_bare": {
+        "rows": 20449,
+        "phishing": 0,
+        "legitimate": 20449,
+        "recall": null,
+        "fpr": 0.004107780331556556
+      },
+      "legitimate_deep": {
+        "rows": 4877,
+        "phishing": 0,
+        "legitimate": 4877,
+        "recall": null,
+        "fpr": 0.00512610211195407
+      },
+      "legitimate_with_query": {
+        "rows": 267,
+        "phishing": 0,
+        "legitimate": 267,
+        "recall": null,
+        "fpr": 0.026217228464419477
+      },
+      "legitimate_with_subdomain": {
+        "rows": 929,
+        "phishing": 0,
+        "legitimate": 929,
+        "recall": null,
+        "fpr": 0.060279870828848225
+      },
+      "phishing_on_hosting_platform": {
+        "rows": 5647,
+        "phishing": 5647,
+        "legitimate": 0,
+        "recall": 0.9957499557287055,
+        "fpr": null
+      },
+      "phishing_elsewhere": {
+        "rows": 9184,
+        "phishing": 9184,
+        "legitimate": 0,
+        "recall": 0.5156794425087108,
+        "fpr": null
+      },
+      "source:gdelt": {
+        "rows": 4273,
+        "phishing": 0,
+        "legitimate": 4273,
+        "recall": null,
+        "fpr": 0.001404165691551603
+      },
+      "legitimate_deep:gdelt": {
+        "rows": 4273,
+        "phishing": 0,
+        "legitimate": 4273,
+        "recall": null,
+        "fpr": 0.001404165691551603
+      },
+      "source:mendeley": {
+        "rows": 1568,
+        "phishing": 660,
+        "legitimate": 908,
+        "recall": 0.7666666666666667,
+        "fpr": 0.05837004405286344
+      },
+      "legitimate_bare:mendeley": {
+        "rows": 304,
+        "phishing": 0,
+        "legitimate": 304,
+        "recall": null,
+        "fpr": 0.1118421052631579
+      },
+      "legitimate_deep:mendeley": {
+        "rows": 604,
+        "phishing": 0,
+        "legitimate": 604,
+        "recall": null,
+        "fpr": 0.03145695364238411
+      },
+      "phishing:mendeley": {
+        "rows": 660,
+        "phishing": 660,
+        "legitimate": 0,
+        "recall": 0.7666666666666667,
+        "fpr": null
+      },
+      "source:phiusiil": {
+        "rows": 34316,
+        "phishing": 14171,
+        "legitimate": 20145,
+        "recall": 0.6952932044315856,
+        "fpr": 0.002482005460412013
+      },
+      "legitimate_bare:phiusiil": {
+        "rows": 20145,
+        "phishing": 0,
+        "legitimate": 20145,
+        "recall": null,
+        "fpr": 0.002482005460412013
+      },
+      "phishing:phiusiil": {
+        "rows": 14171,
+        "phishing": 14171,
+        "legitimate": 0,
+        "recall": 0.6952932044315856,
+        "fpr": null
+      },
+      "phishing_without_largest_domain": {
+        "rows": 11942,
+        "phishing": 11942,
+        "legitimate": 0,
+        "recall": 0.6255233629207838,
+        "fpr": null,
+        "excluded_domain": "weeblysite.com"
+      }
+    }
+  }
+}

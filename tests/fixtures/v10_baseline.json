@@ -1,0 +1,160 @@
+{
+  "model_version": "1.0",
+  "model_sha256": "57891bcf2eef2a02482cdc8539dc53b013bbccf91e0287f4786b4f32b16abef8",
+  "targeted": {
+    "legit_signin": {
+      "rows": 440,
+      "high": 374,
+      "medium": 28,
+      "low": 38,
+      "errors": 0,
+      "share_high": 0.85,
+      "share_medium_or_high": 0.9136363636363637
+    },
+    "lookalike_tricks": {
+      "rows": 118,
+      "high": 117,
+      "medium": 1,
+      "low": 0,
+      "errors": 0,
+      "share_high": 0.9915254237288136,
+      "share_medium_or_high": 1.0
+    },
+    "hosted_phishing": {
+      "rows": 78,
+      "high": 78,
+      "medium": 0,
+      "low": 0,
+      "errors": 0,
+      "share_high": 1.0,
+      "share_medium_or_high": 1.0
+    }
+  },
+  "challenge": {
+    "rows": 76,
+    "correct": 60
+  },
+  "validation": {
+    "rows": 40157,
+    "pr_auc": 0.9444885783035344,
+    "roc_auc": 0.9521939778127151,
+    "recall": 0.7634684107612434,
+    "precision": 0.9781444367657222,
+    "fpr": 0.009989733870330884,
+    "fpr_medium_or_high": 0.049988154465766405,
+    "confusion": {
+      "tp": 11323,
+      "fp": 253,
+      "fn": 3508,
+      "tn": 25073
+    },
+    "popularity": {
+      "legitimate_ranked": {
+        "rows": 11124,
+        "flagged": 144,
+        "rate": 0.012944983818770227
+      },
+      "legitimate_unranked": {
+        "rows": 14202,
+        "flagged": 109,
+        "rate": 0.007674975355583721
+      },
+      "phishing_ranked": {
+        "rows": 6358,
+        "flagged": 6213,
+        "rate": 0.977194086190626
+      },
+      "phishing_unranked": {
+        "rows": 8473,
+        "flagged": 5110,
+        "rate": 0.6030921751445769
+      }
+    }
+  },
+  "test": {
+    "rows": 41064,
+    "pr_auc": 0.950504633442727,
+    "roc_auc": 0.9555880388348295,
+    "recall": 0.7709281740010117,
+    "precision": 0.9777082832170636,
+    "fpr": 0.011010773130544993,
+    "fpr_medium_or_high": 0.05026140684410647,
+    "confusion": {
+      "tp": 12193,
+      "fp": 278,
+      "fn": 3623,
+      "tn": 24970
+    },
+    "popularity": {
+      "legitimate_ranked": {
+        "rows": 11097,
+        "flagged": 149,
+        "rate": 0.013427052356492745
+      },
+      "legitimate_unranked": {
+        "rows": 14151,
+        "flagged": 129,
+        "rate": 0.009115963536145855
+      },
+      "phishing_ranked": {
+        "rows": 7008,
+        "flagged": 6779,
+        "rate": 0.9673230593607306
+      },
+      "phishing_unranked": {
+        "rows": 8808,
+        "flagged": 5414,
+        "rate": 0.6146684831970936
+      }
+    }
+  },
+  "holdout": {
+    "rows": 12000,
+    "pr_auc": 0.9192976275640409,
+    "roc_auc": 0.9378776827760437,
+    "recall": 0.7626353790613718,
+    "precision": 0.9039850227333511,
+    "fpr": 0.047436575052854126,
+    "fpr_medium_or_high": 0.13517441860465115,
+    "confusion": {
+      "tp": 3380,
+      "fp": 359,
+      "fn": 1052,
+      "tn": 7209
+    },
+    "popularity": {
+      "legitimate_ranked": {
+        "rows": 1300,
+        "flagged": 36,
+        "rate": 0.027692307692307693
+      },
+      "legitimate_unranked": {
+        "rows": 6268,
+        "flagged": 323,
+        "rate": 0.051531589023612
+      },
+      "phishing_ranked": {
+        "rows": 575,
+        "flagged": 553,
+        "rate": 0.9617391304347827
+      },
+      "phishing_unranked": {
+        "rows": 3857,
+        "flagged": 2827,
+        "rate": 0.7329530723360125
+      }
+    }
+  },
+  "frozen_on": "2026-12-02",
+  "thresholds": {
+    "high": 0.6898882263377029,
+    "medium": 0.39940007746539363
+  },
+  "sets_sha256": {
+    "legit_signin": "321952600a1d525d25a10b69632b802462077ebb9b51d94387bf8fbd30af0705",
+    "lookalike_tricks": "65bb67d7c04f0008d2366f856ab0c04d2fa135a8b90d9653a550add61381cd4c",
+    "hosted_phishing": "10490e3ca0f4c65711269d395aeb31439863cfd92806d7fe4a6e0e2e9ef36271",
+    "challenge": "32406702b0dcf60ad7306c12b011c7b24c15da5849d682311c4e888608dc1679",
+    "holdout": "cebde1c5572b7fae86a64ccb407e52dff668307058ff4dedaed3643f156bda6b"
+  }
+}

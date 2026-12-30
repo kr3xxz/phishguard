@@ -1,0 +1,409 @@
+{
+  "model_version": "1.5",
+  "model_sha256": "ef417742cf752651e0d0648b09cf71f24d19c69a1c4b38ce3cc90a6cba59d2d4",
+  "threshold": 0.8486451247234156,
+  "threshold_low": 0.4597317200394881,
+  "months": {
+    "2026-08": {
+      "pages": 6291,
+      "flagged": 75,
+      "rate": 0.011921793037672867,
+      "low": 0.0078264370476755,
+      "high": 0.016564789468335315,
+      "set_the_threshold": true
+    },
+    "2026-09": {
+      "pages": 6291,
+      "flagged": 130,
+      "rate": 0.020664441265299635,
+      "low": 0.011552712187891176,
+      "high": 0.03181061779439498,
+      "set_the_threshold": true
+    },
+    "2026-12": {
+      "pages": 6291,
+      "flagged": 127,
+      "rate": 0.020187569543792718,
+      "low": 0.012393867365033695,
+      "high": 0.02911698609014347
+    }
+  },
+  "e": {
+    "rows": 10723,
+    "phishing": 4432,
+    "blocks": 695,
+    "false_alarms_of_the_old_model": 117,
+    "resamples": 2000,
+    "phishing_blocks": 22,
+    "recall_at_those": {
+      "new": 0.5762635379061372,
+      "old": 0.5081227436823105,
+      "difference": 0.06814079422382668,
+      "low": 0.03296743631963678,
+      "high": 0.09595480441428228
+    },
+    "pr_auc": {
+      "new": 0.9089502332279544,
+      "old": 0.8874799070929493,
+      "difference": 0.021470326135005102,
+      "low": 0.017226348667049064,
+      "high": 0.025898301018173222
+    },
+    "legitimate_at_high": {
+      "new": 0.020187569543792718,
+      "old": 0.01859799713876967,
+      "difference": 0.0015895724050230473,
+      "low": -0.001146840749724831,
+      "high": 0.005150540108762347
+    },
+    "recall_at_own_threshold": {
+      "new": 0.5911552346570397,
+      "old": 0.5078971119133574,
+      "difference": 0.08325812274368227,
+      "low": 0.07154699081784911,
+      "high": 0.09493549054699646
+    },
+    "false_alarms": {
+      "before": 117,
+      "now": 127,
+      "repaired": 12,
+      "new": 22
+    },
+    "misses": {
+      "before": 2181,
+      "now": 1812,
+      "repaired": 406,
+      "new": 37
+    },
+    "levels": {
+      "legitimate": {
+        "High": 127,
+        "Medium": 645,
+        "Low": 5519
+      },
+      "phishing": {
+        "High": 2620,
+        "Medium": 1015,
+        "Low": 797
+      }
+    },
+    "raised": {
+      "legitimate": 0,
+      "phishing": 0
+    },
+    "month": {
+      "pages": 6291,
+      "flagged": 127,
+      "rate": 0.020187569543792718,
+      "low": 0.012393867365033695,
+      "high": 0.02911698609014347
+    }
+  },
+  "s": {
+    "frozen": {
+      "legitimate": {
+        "rows": 1535,
+        "new": 0.098371335504886,
+        "old": 0.8677524429967427,
+        "low": 0.06936397961935722,
+        "high": 0.13120678191489363
+      },
+      "phishing": {
+        "rows": 1046,
+        "new": 0.5019120458891013,
+        "old": 0.9722753346080306,
+        "low": 0.47036328871892924,
+        "high": 0.5325047801147228
+      }
+    },
+    "development": {
+      "legitimate": {
+        "rows": 1565,
+        "new": 0.08434504792332269,
+        "old": 0.8492012779552716,
+        "low": 0.059514751079891404,
+        "high": 0.11274832429736574
+      },
+      "phishing": {
+        "rows": 995,
+        "new": 0.5135678391959799,
+        "old": 0.9618090452261306,
+        "low": 0.4814070351758794,
+        "high": 0.5447236180904522
+      }
+    }
+  },
+  "m": {
+    "rows": 2000,
+    "new": 0.6405,
+    "old": 0.425,
+    "difference": 0.21549999999999997,
+    "low": 0.1985,
+    "high": 0.234
+  },
+  "targeted": {
+    "new": {
+      "legit_signin": {
+        "rows": 440,
+        "high": 9,
+        "medium": 9,
+        "low": 422,
+        "errors": 0
+      },
+      "lookalike_tricks": {
+        "rows": 118,
+        "high": 118,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "hosted_phishing": {
+        "rows": 78,
+        "high": 78,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "legit_idn": {
+        "rows": 437,
+        "high": 19,
+        "medium": 72,
+        "low": 346,
+        "errors": 0
+      },
+      "blogspot_country": {
+        "rows": 40,
+        "high": 27,
+        "medium": 13,
+        "low": 0,
+        "errors": 0
+      },
+      "tenant_names": {
+        "rows": 80,
+        "high": 76,
+        "medium": 2,
+        "low": 2,
+        "errors": 0,
+        "caught": 40,
+        "of": 40,
+        "not_low": 38,
+        "plain": 40
+      },
+      "lookalike_unlisted": {
+        "rows": 128,
+        "high": 96,
+        "medium": 15,
+        "low": 17,
+        "errors": 0
+      }
+    },
+    "blogspot": {
+      "telltale_or_page": {
+        "rows": 30,
+        "high": 27,
+        "medium": 3,
+        "low": 0,
+        "errors": 0
+      },
+      "bare_plain": {
+        "rows": 10,
+        "high": 0,
+        "medium": 10,
+        "low": 0,
+        "errors": 0
+      }
+    },
+    "old": {
+      "legit_signin": {
+        "rows": 440,
+        "high": 9,
+        "medium": 10,
+        "low": 421,
+        "errors": 0
+      },
+      "lookalike_tricks": {
+        "rows": 118,
+        "high": 118,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "hosted_phishing": {
+        "rows": 78,
+        "high": 78,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "legit_idn": {
+        "rows": 437,
+        "high": 22,
+        "medium": 75,
+        "low": 340,
+        "errors": 0
+      },
+      "blogspot_country": {
+        "rows": 40,
+        "high": 30,
+        "medium": 10,
+        "low": 0,
+        "errors": 0
+      },
+      "tenant_names": {
+        "rows": 80,
+        "high": 76,
+        "medium": 2,
+        "low": 2,
+        "errors": 0,
+        "caught": 40,
+        "of": 40,
+        "not_low": 38,
+        "plain": 40
+      },
+      "lookalike_unlisted": {
+        "rows": 128,
+        "high": 97,
+        "medium": 11,
+        "low": 20,
+        "errors": 0
+      }
+    },
+    "blogspot_old": {
+      "telltale_or_page": {
+        "rows": 30,
+        "high": 30,
+        "medium": 0,
+        "low": 0,
+        "errors": 0
+      },
+      "bare_plain": {
+        "rows": 10,
+        "high": 0,
+        "medium": 10,
+        "low": 0,
+        "errors": 0
+      }
+    }
+  },
+  "validation": {
+    "ranking": {
+      "pr_auc": 0.9429641989552127,
+      "roc_auc": 0.9518037511502693
+    },
+    "operating": {
+      "threshold": 0.8486451247234156,
+      "precision": 0.9895873137179977,
+      "recall": 0.6984694221562943,
+      "f1": 0.8189256492351477,
+      "fpr": 0.0043038774382057965,
+      "tp": 10359,
+      "fp": 109,
+      "fn": 4472,
+      "tn": 25217
+    },
+    "medium_band": {
+      "fpr": 0.03865592671562821,
+      "recall": 0.8125547838985908
+    }
+  },
+  "validation_recall_of_1_4": 0.706897714247185,
+  "baseline_on_file": true,
+  "test_split_of_1_0": {
+    "pr_auc": 0.950302716817731,
+    "roc_auc": 0.9561040567604768,
+    "recall": 0.7080804248861912,
+    "fpr": 0.0034062103929024083
+  },
+  "challenge": {
+    "rows": 76,
+    "correct": 70
+  },
+  "targets": [
+    {
+      "number": 1,
+      "target": "E: 10,723 rows, one label per registered domain, no overlap, frozen by its hash",
+      "measured": "10,723 rows, 4,432 of them phishing",
+      "verdict": "PASS"
+    },
+    {
+      "number": 2,
+      "target": "Model 1.4 scored once on E, S and M before any v1.5 model",
+      "measured": "verdicts of 1.4 on file for all three",
+      "verdict": "PASS"
+    },
+    {
+      "number": 3,
+      "target": "E: recall at the number of false alarms of 1.4 at least 1.5 points above 1.4",
+      "measured": "57.63% against 50.81% (+6.81 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 4,
+      "target": "E: PR-AUC above 1.4",
+      "measured": "0.9090 against 0.8875",
+      "verdict": "PASS"
+    },
+    {
+      "number": 5,
+      "target": "E: crawled legitimate pages at High at most 2.0%",
+      "measured": "2.02% (1.4: 1.86%)",
+      "verdict": "FAIL"
+    },
+    {
+      "number": 6,
+      "target": "E: recall at each model's own threshold not below 1.4",
+      "measured": "59.12% against 50.79% (+8.33 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 7,
+      "target": "M: recall at each model's own threshold at least 10 points above 1.4",
+      "measured": "64.05% against 42.50% (+21.55 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 8,
+      "target": "S, frozen half: legitimate sites at High at most half the rate of 1.4",
+      "measured": "9.84% against 86.78% (-76.94 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 9,
+      "target": "S, frozen half: phishing at High no more than 5 points below 1.4",
+      "measured": "50.19% against 97.23% (-47.04 points)",
+      "verdict": "FAIL"
+    },
+    {
+      "number": 10,
+      "target": "No look-alike at Low in the fixed look-alike sets",
+      "measured": "0 of 118 and 17 of 128 unlisted at Low (1.4: 0 and 20)",
+      "verdict": "FAIL"
+    },
+    {
+      "number": 11,
+      "target": "The fixed sets that 1.4 was held to: no loss against 1.4",
+      "measured": "worse: Blogspot at High 27 (1.4: 30); unlisted look-alikes at High 96 (1.4: 97)",
+      "verdict": "FAIL"
+    },
+    {
+      "number": 12,
+      "target": "Validation recall no more than 2.0 points below 1.4",
+      "measured": "69.85% against 70.69% (-0.84 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 13,
+      "target": "Tables, reports and the recipe pinned by hash, the suite passes, 1.2, 1.3 and 1.4 can be put back",
+      "measured": "answered by the build, the suite and the rollback check, see the final audit",
+      "verdict": "NOT VERIFIED"
+    }
+  ],
+  "recipe_sha256": "8a55498074d779a0892caf880a0b401986acf0bba0d240939e6ac0f6528412e7",
+  "holdout_uses": [
+    {
+      "model_version": "1.5",
+      "model_sha256": "ef417742cf752651e0d0648b09cf71f24d19c69a1c4b38ce3cc90a6cba59d2d4",
+      "recipe_sha256": "8a55498074d779a0892caf880a0b401986acf0bba0d240939e6ac0f6528412e7"
+    }
+  ]
+}

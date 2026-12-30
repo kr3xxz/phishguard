@@ -1,0 +1,87 @@
+{
+  "files": {
+    "holdout_v16.csv": {
+      "rows": 10723,
+      "sha256": "3836dfc5552e1591d927814956db968a7d8c424c9ef284bf905e07b2cb08e126"
+    },
+    "distrusted_endings_v16.csv": {
+      "rows": 6331,
+      "sha256": "8c02aa2b1ea44fe4c548873100852cc36b1cb27be033a2c540d2cd5fce4fba91"
+    },
+    "lure_names_v16.csv": {
+      "rows": 1500,
+      "sha256": "36a803e61e7040f96db82ed23003647bd12fe7205c6c845cbb9c54f3aa488d15"
+    }
+  },
+  "crawl": "CC-MAIN-2026-51",
+  "earlier_crawl": "CC-MAIN-2026-43",
+  "phishing_first_listed_from": "2026-12-01",
+  "excluded_domains_of_existing_tables_and_sets": 312707,
+  "excluded_domains_of_other_phishing_lists": 427348,
+  "f": {
+    "seed": 82,
+    "requested_rows": 10723,
+    "rows": 10723,
+    "scale": 1.0,
+    "limited_by": null,
+    "mix": {
+      "phishing": 0.4133171687027884,
+      "phishing_bare": 1.0,
+      "legitimate_bare": 0.9713876967095851,
+      "legitimate_deep_news": 0.0
+    },
+    "targets": {
+      "phishing_bare": 4432,
+      "phishing_deep": 0,
+      "legitimate_bare": 6111,
+      "legitimate_news": 0,
+      "legitimate_mixed": 180
+    },
+    "available": {
+      "phishing_bare": 4432,
+      "phishing_deep": 0,
+      "legitimate_bare": 9442,
+      "legitimate_news": 0,
+      "legitimate_mixed": 8029
+    },
+    "phishing_pool_rows": 4432,
+    "phishing_pool_domains": 4432,
+    "phishing_rows_on_new_domains": 4432,
+    "distinct_domains": 10723,
+    "phishing_domains_available": 10485
+  },
+  "n": {
+    "development": {
+      "sites": 2646,
+      "endings": 127,
+      "home pages": 1251
+    },
+    "frozen": {
+      "sites": 3685,
+      "endings": 139,
+      "home pages": 1842
+    }
+  },
+  "l": {
+    "digit": {
+      "hosts": 60,
+      "rows": 300
+    },
+    "foreign letter": {
+      "hosts": 60,
+      "rows": 300
+    },
+    "hosted lure": {
+      "hosts": 60,
+      "rows": 300
+    },
+    "letter pair": {
+      "hosts": 60,
+      "rows": 300
+    },
+    "typing error": {
+      "hosts": 60,
+      "rows": 300
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "model_version": "1.6",
+    "model_sha256": "ea6935959d0d15a295ebc9f3d32078b9dd2436b8e4464b391841ca9682cb44c7",
+    "recipe_sha256": "4820bff460a07e28950adbe2ddc049db4e568e3b2bda8609577ba840f8bef706"
+  },
+  {
+    "model_version": "1.6",
+    "model_sha256": "fd8f0087bee5093e63dcd22b5fbe8376d55c61dfc74bb137a00c6676ae1aaf00",
+    "recipe_sha256": "699d27a893787211c9e627c8b08cb39695af5a6df9981e89bf5d35b563db5d3d"
+  }
+]

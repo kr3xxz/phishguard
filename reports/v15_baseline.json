@@ -1,0 +1,78 @@
+{
+  "model_version": "1.4",
+  "model_sha256": "9213f87df4fd6b1fe72c02ada228930b48a3aeeb5c68fbe58316dfd8edd49741",
+  "recipe_sha256": "3bceb3c586437d21de62d02056149b6456296d0909cfa50e3a3976bae6680382",
+  "threshold": 0.840333172690138,
+  "threshold_low": 0.45347351356591675,
+  "sets": {
+    "E": {
+      "file": "holdout_v15.csv",
+      "sha256": "1f9e5b26435c4c9a8ece1f30f7f079674051e2c438437b2a875d22021b1cad66",
+      "rows": 10723,
+      "all": {
+        "legitimate": {
+          "rows": 6291,
+          "High": 117,
+          "Medium": 623,
+          "Low": 5551
+        },
+        "phishing": {
+          "rows": 4432,
+          "High": 2251,
+          "Medium": 1209,
+          "Low": 972
+        }
+      },
+      "ranking": {
+        "pr_auc": 0.8874799070929493,
+        "roc_auc": 0.8999277913780904
+      }
+    },
+    "S": {
+      "file": "sold_endings_v15.csv",
+      "sha256": "8182cbb41a41d25789634acc7b18fe8c1a1e17c30a8e5442c3199802b7a6a7db",
+      "rows": 5141,
+      "development": {
+        "legitimate": {
+          "rows": 1565,
+          "High": 1329,
+          "Medium": 199,
+          "Low": 37
+        },
+        "phishing": {
+          "rows": 995,
+          "High": 957,
+          "Medium": 38,
+          "Low": 0
+        }
+      },
+      "frozen": {
+        "legitimate": {
+          "rows": 1535,
+          "High": 1332,
+          "Medium": 174,
+          "Low": 29
+        },
+        "phishing": {
+          "rows": 1046,
+          "High": 1017,
+          "Medium": 29,
+          "Low": 0
+        }
+      }
+    },
+    "M": {
+      "file": "metamask_december_v15.csv",
+      "sha256": "b2e2d5c6e9a530f0ec97a52f647af4c64dd86fe3cb34fbd43bc34e42234b815e",
+      "rows": 2000,
+      "all": {
+        "phishing": {
+          "rows": 2000,
+          "High": 850,
+          "Medium": 556,
+          "Low": 594
+        }
+      }
+    }
+  }
+}

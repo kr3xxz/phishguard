@@ -1,0 +1,66 @@
+{
+  "model_version": "1.6",
+  "model_sha256": "fd8f0087bee5093e63dcd22b5fbe8376d55c61dfc74bb137a00c6676ae1aaf00",
+  "threshold": 0.8486451247234156,
+  "threshold_low": 0.4597317200394881,
+  "scored_with": "the archived source of 1.6",
+  "sets": {
+    "G": {
+      "file": "holdout_v17.csv",
+      "sha256": "2e27af7175ec2dcf1b20a7c630e6b06044d926f75c9834cebf0bdf3c107d3e1c",
+      "rows": 13331,
+      "all": {
+        "legitimate": {
+          "rows": 7278,
+          "High": 628,
+          "Medium": 1356,
+          "Low": 5294
+        },
+        "phishing": {
+          "rows": 6053,
+          "High": 3246,
+          "Medium": 1570,
+          "Low": 1237
+        }
+      },
+      "parts": {
+        "endings": {
+          "legitimate": {
+            "rows": 1278,
+            "High": 426,
+            "Medium": 605,
+            "Low": 247
+          }
+        },
+        "pages": {
+          "legitimate": {
+            "rows": 6000,
+            "High": 202,
+            "Medium": 751,
+            "Low": 5047
+          }
+        },
+        "phishing": {
+          "phishing": {
+            "rows": 6053,
+            "High": 3246,
+            "Medium": 1570,
+            "Low": 1237
+          }
+        }
+      },
+      "phishing_under_the_143_endings": {
+        "phishing": {
+          "rows": 4169,
+          "High": 3163,
+          "Medium": 961,
+          "Low": 45
+        }
+      },
+      "ranking": {
+        "pr_auc": 0.7955866595955411,
+        "roc_auc": 0.8354856026506176
+      }
+    }
+  }
+}

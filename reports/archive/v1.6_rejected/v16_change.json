@@ -1,0 +1,746 @@
+{
+  "model_sha256": "ea6935959d0d15a295ebc9f3d32078b9dd2436b8e4464b391841ca9682cb44c7",
+  "phishing": {
+    "all": {
+      "rows": 4432,
+      "1.6": {
+        "High": 2250,
+        "Medium": 1306,
+        "Low": 876
+      },
+      "1.5": {
+        "High": 2442,
+        "Medium": 1139,
+        "Low": 851
+      },
+      "to High": 198,
+      "from High": 390,
+      "from High to Low": 1,
+      "from Low": 65,
+      "to Low": 90
+    },
+    "under distrusted endings": {
+      "rows": 3111,
+      "1.6": {
+        "High": 2156,
+        "Medium": 871,
+        "Low": 84
+      },
+      "1.5": {
+        "High": 2379,
+        "Medium": 691,
+        "Low": 41
+      },
+      "to High": 165,
+      "from High": 388,
+      "from High to Low": 1,
+      "from Low": 22,
+      "to Low": 65
+    },
+    "under other endings": {
+      "rows": 1321,
+      "1.6": {
+        "High": 94,
+        "Medium": 435,
+        "Low": 792
+      },
+      "1.5": {
+        "High": 63,
+        "Medium": 448,
+        "Low": 810
+      },
+      "to High": 33,
+      "from High": 2,
+      "from High to Low": 0,
+      "from Low": 43,
+      "to Low": 25
+    },
+    "under .casa, .pro and .digital": {
+      "rows": 1000,
+      "1.6": {
+        "High": 426,
+        "Medium": 520,
+        "Low": 54
+      },
+      "1.5": {
+        "High": 733,
+        "Medium": 266,
+        "Low": 1
+      },
+      "to High": 3,
+      "from High": 310,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 53
+    },
+    "under .com, .net and .org": {
+      "rows": 1094,
+      "1.6": {
+        "High": 65,
+        "Medium": 384,
+        "Low": 645
+      },
+      "1.5": {
+        "High": 44,
+        "Medium": 392,
+        "Low": 658
+      },
+      "to High": 23,
+      "from High": 2,
+      "from High to Low": 0,
+      "from Low": 35,
+      "to Low": 22
+    }
+  },
+  "ordinary pages": {
+    "all": {
+      "rows": 6291,
+      "1.6": {
+        "High": 78,
+        "Medium": 558,
+        "Low": 5655
+      },
+      "1.5": {
+        "High": 92,
+        "Medium": 576,
+        "Low": 5623
+      },
+      "to High": 14,
+      "from High": 28,
+      "from High to Low": 2,
+      "from Low": 57,
+      "to Low": 89
+    },
+    "under distrusted endings": {
+      "rows": 158,
+      "1.6": {
+        "High": 42,
+        "Medium": 77,
+        "Low": 39
+      },
+      "1.5": {
+        "High": 59,
+        "Medium": 73,
+        "Low": 26
+      },
+      "to High": 5,
+      "from High": 22,
+      "from High to Low": 2,
+      "from Low": 4,
+      "to Low": 17
+    },
+    "under other endings": {
+      "rows": 6133,
+      "1.6": {
+        "High": 36,
+        "Medium": 481,
+        "Low": 5616
+      },
+      "1.5": {
+        "High": 33,
+        "Medium": 503,
+        "Low": 5597
+      },
+      "to High": 9,
+      "from High": 6,
+      "from High to Low": 0,
+      "from Low": 53,
+      "to Low": 72
+    },
+    "under .casa, .pro and .digital": {
+      "rows": 0,
+      "1.6": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 0,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 0,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "under .com, .net and .org": {
+      "rows": 3703,
+      "1.6": {
+        "High": 27,
+        "Medium": 340,
+        "Low": 3336
+      },
+      "1.5": {
+        "High": 27,
+        "Medium": 352,
+        "Low": 3324
+      },
+      "to High": 5,
+      "from High": 5,
+      "from High to Low": 0,
+      "from Low": 34,
+      "to Low": 46
+    }
+  },
+  "phishing by ending": {
+    "com": {
+      "rows": 688,
+      "1.6": {
+        "High": 46,
+        "Medium": 258,
+        "Low": 384
+      },
+      "1.5": {
+        "High": 31,
+        "Medium": 268,
+        "Low": 389
+      },
+      "to High": 16,
+      "from High": 1,
+      "from High to Low": 0,
+      "from Low": 24,
+      "to Low": 19
+    },
+    "shop": {
+      "rows": 646,
+      "1.6": {
+        "High": 434,
+        "Medium": 203,
+        "Low": 9
+      },
+      "1.5": {
+        "High": 287,
+        "Medium": 331,
+        "Low": 28
+      },
+      "to High": 148,
+      "from High": 1,
+      "from High to Low": 0,
+      "from Low": 19,
+      "to Low": 0
+    },
+    "digital": {
+      "rows": 407,
+      "1.6": {
+        "High": 243,
+        "Medium": 161,
+        "Low": 3
+      },
+      "1.5": {
+        "High": 379,
+        "Medium": 28,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 136,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 3
+    },
+    "casa": {
+      "rows": 312,
+      "1.6": {
+        "High": 40,
+        "Medium": 235,
+        "Low": 37
+      },
+      "1.5": {
+        "High": 160,
+        "Medium": 152,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 120,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 37
+    },
+    "pro": {
+      "rows": 281,
+      "1.6": {
+        "High": 143,
+        "Medium": 124,
+        "Low": 14
+      },
+      "1.5": {
+        "High": 194,
+        "Medium": 86,
+        "Low": 1
+      },
+      "to High": 3,
+      "from High": 54,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 13
+    },
+    "net": {
+      "rows": 246,
+      "1.6": {
+        "High": 18,
+        "Medium": 111,
+        "Low": 117
+      },
+      "1.5": {
+        "High": 11,
+        "Medium": 112,
+        "Low": 123
+      },
+      "to High": 7,
+      "from High": 0,
+      "from High to Low": 0,
+      "from Low": 8,
+      "to Low": 2
+    },
+    "cfd": {
+      "rows": 222,
+      "1.6": {
+        "High": 216,
+        "Medium": 6,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 222,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 6,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "click": {
+      "rows": 187,
+      "1.6": {
+        "High": 174,
+        "Medium": 13,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 186,
+        "Medium": 1,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 12,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "sbs": {
+      "rows": 162,
+      "1.6": {
+        "High": 155,
+        "Medium": 7,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 162,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 7,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "top": {
+      "rows": 162,
+      "1.6": {
+        "High": 160,
+        "Medium": 2,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 162,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 2,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "org": {
+      "rows": 160,
+      "1.6": {
+        "High": 1,
+        "Medium": 15,
+        "Low": 144
+      },
+      "1.5": {
+        "High": 2,
+        "Medium": 12,
+        "Low": 146
+      },
+      "to High": 0,
+      "from High": 1,
+      "from High to Low": 0,
+      "from Low": 3,
+      "to Low": 1
+    },
+    "online": {
+      "rows": 129,
+      "1.6": {
+        "High": 120,
+        "Medium": 9,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 116,
+        "Medium": 13,
+        "Low": 0
+      },
+      "to High": 5,
+      "from High": 1,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "bond": {
+      "rows": 116,
+      "1.6": {
+        "High": 105,
+        "Medium": 11,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 116,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 11,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "live": {
+      "rows": 112,
+      "1.6": {
+        "High": 102,
+        "Medium": 10,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 104,
+        "Medium": 8,
+        "Low": 0
+      },
+      "to High": 3,
+      "from High": 5,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    },
+    "pl": {
+      "rows": 53,
+      "1.6": {
+        "High": 12,
+        "Medium": 6,
+        "Low": 35
+      },
+      "1.5": {
+        "High": 7,
+        "Medium": 9,
+        "Low": 37
+      },
+      "to High": 5,
+      "from High": 0,
+      "from High to Low": 0,
+      "from Low": 2,
+      "to Low": 0
+    },
+    "info": {
+      "rows": 47,
+      "1.6": {
+        "High": 6,
+        "Medium": 15,
+        "Low": 26
+      },
+      "1.5": {
+        "High": 4,
+        "Medium": 19,
+        "Low": 24
+      },
+      "to High": 2,
+      "from High": 0,
+      "from High to Low": 0,
+      "from Low": 1,
+      "to Low": 3
+    },
+    "lat": {
+      "rows": 43,
+      "1.6": {
+        "High": 34,
+        "Medium": 9,
+        "Low": 0
+      },
+      "1.5": {
+        "High": 43,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 9,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 0
+    }
+  },
+  "ordinary sites by ending": {
+    "shop": {
+      "rows": 35,
+      "1.6": {
+        "High": 4,
+        "Medium": 16,
+        "Low": 15
+      },
+      "1.5": {
+        "High": 2,
+        "Medium": 18,
+        "Low": 15
+      },
+      "to High": 3,
+      "from High": 1,
+      "from High to Low": 0,
+      "from Low": 2,
+      "to Low": 2
+    },
+    "digital": {
+      "rows": 98,
+      "1.6": {
+        "High": 13,
+        "Medium": 34,
+        "Low": 51
+      },
+      "1.5": {
+        "High": 57,
+        "Medium": 31,
+        "Low": 10
+      },
+      "to High": 0,
+      "from High": 44,
+      "from High to Low": 17,
+      "from Low": 0,
+      "to Low": 41
+    },
+    "casa": {
+      "rows": 16,
+      "1.6": {
+        "High": 3,
+        "Medium": 7,
+        "Low": 6
+      },
+      "1.5": {
+        "High": 9,
+        "Medium": 6,
+        "Low": 1
+      },
+      "to High": 0,
+      "from High": 6,
+      "from High to Low": 0,
+      "from Low": 0,
+      "to Low": 5
+    },
+    "pro": {
+      "rows": 31,
+      "1.6": {
+        "High": 2,
+        "Medium": 10,
+        "Low": 19
+      },
+      "1.5": {
+        "High": 11,
+        "Medium": 14,
+        "Low": 6
+      },
+      "to High": 0,
+      "from High": 9,
+      "from High to Low": 6,
+      "from Low": 0,
+      "to Low": 13
+    },
+    "cfd": {
+      "rows": 41,
+      "1.6": {
+        "High": 10,
+        "Medium": 16,
+        "Low": 15
+      },
+      "1.5": {
+        "High": 38,
+        "Medium": 3,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 28,
+      "from High to Low": 12,
+      "from Low": 0,
+      "to Low": 15
+    },
+    "click": {
+      "rows": 25,
+      "1.6": {
+        "High": 8,
+        "Medium": 9,
+        "Low": 8
+      },
+      "1.5": {
+        "High": 24,
+        "Medium": 0,
+        "Low": 1
+      },
+      "to High": 0,
+      "from High": 16,
+      "from High to Low": 7,
+      "from Low": 0,
+      "to Low": 7
+    },
+    "sbs": {
+      "rows": 28,
+      "1.6": {
+        "High": 14,
+        "Medium": 3,
+        "Low": 11
+      },
+      "1.5": {
+        "High": 28,
+        "Medium": 0,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 14,
+      "from High to Low": 11,
+      "from Low": 0,
+      "to Low": 11
+    },
+    "top": {
+      "rows": 53,
+      "1.6": {
+        "High": 29,
+        "Medium": 10,
+        "Low": 14
+      },
+      "1.5": {
+        "High": 50,
+        "Medium": 3,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 21,
+      "from High to Low": 11,
+      "from Low": 0,
+      "to Low": 14
+    },
+    "online": {
+      "rows": 65,
+      "1.6": {
+        "High": 31,
+        "Medium": 18,
+        "Low": 16
+      },
+      "1.5": {
+        "High": 44,
+        "Medium": 15,
+        "Low": 6
+      },
+      "to High": 1,
+      "from High": 14,
+      "from High to Low": 4,
+      "from Low": 0,
+      "to Low": 10
+    },
+    "bond": {
+      "rows": 32,
+      "1.6": {
+        "High": 8,
+        "Medium": 13,
+        "Low": 11
+      },
+      "1.5": {
+        "High": 31,
+        "Medium": 1,
+        "Low": 0
+      },
+      "to High": 0,
+      "from High": 23,
+      "from High to Low": 10,
+      "from Low": 0,
+      "to Low": 11
+    },
+    "live": {
+      "rows": 85,
+      "1.6": {
+        "High": 43,
+        "Medium": 20,
+        "Low": 22
+      },
+      "1.5": {
+        "High": 58,
+        "Medium": 17,
+        "Low": 10
+      },
+      "to High": 4,
+      "from High": 19,
+      "from High to Low": 6,
+      "from Low": 0,
+      "to Low": 12
+    },
+    "lat": {
+      "rows": 47,
+      "1.6": {
+        "High": 8,
+        "Medium": 18,
+        "Low": 21
+      },
+      "1.5": {
+        "High": 39,
+        "Medium": 7,
+        "Low": 1
+      },
+      "to High": 0,
+      "from High": 31,
+      "from High to Low": 13,
+      "from Low": 0,
+      "to Low": 20
+    }
+  },
+  "at equal false alarms": {
+    "false alarms": 92,
+    "all": {
+      "rows": 4432,
+      "1.6": 2377,
+      "1.5": 2444
+    },
+    "under distrusted endings": {
+      "rows": 3111,
+      "1.6": 2270,
+      "1.5": 2381
+    },
+    "under other endings": {
+      "rows": 1321,
+      "1.6": 107,
+      "1.5": 63
+    },
+    "under .casa, .pro and .digital": {
+      "rows": 1000,
+      "1.6": 478,
+      "1.5": 734
+    },
+    "under .com, .net and .org": {
+      "rows": 1094,
+      "1.6": 75,
+      "1.5": 44
+    },
+    "without the three endings": {
+      "rows": 3432,
+      "1.6": 1899,
+      "1.5": 1710
+    }
+  }
+}

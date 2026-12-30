@@ -1,0 +1,79 @@
+url,label,category,note
+https://random-verify-acc.github.io/paypal/login,phishing,github.io,named in the v1.1 brief (Definition of Done)
+https://secure-docs-4471.github.io/office365/signin.html,phishing,github.io,invented project name with a brand sign-in page
+https://wallet-connect-app.github.io/metamask/restore/,phishing,github.io,wallet restore lure
+https://acc-review-team.github.io/instagram/appeal-form,phishing,github.io,appeal form lure
+https://k29dja83.github.io/netflix/update-payment.html,phishing,github.io,random project name with a billing page
+https://sites.google.com/view/account-verify-88231/home,phishing,sites.google.com,invented site name
+https://sites.google.com/view/paypal-secure-login-center,phishing,sites.google.com,brand and sign-in words in the site name
+https://sites.google.com/view/m365-password-expiry/sign-in,phishing,sites.google.com,password expiry lure
+https://sites.google.com/site/chaseonlineverify2026/,phishing,sites.google.com,bank name in the site name
+https://sites.google.com/view/dhl-redelivery-fee-pay,phishing,sites.google.com,parcel fee lure
+https://secure-login-7f3a2.web.app/,phishing,web.app,invented project name
+https://paypal-verify-id.web.app/signin,phishing,web.app,brand in the project name
+https://office-auth-portal.web.app/login.html,phishing,web.app,sign-in words in the project name
+https://account-recovery-b91c4.firebaseapp.com/verify,phishing,firebaseapp.com,invented project name
+https://netflix-billing-update.firebaseapp.com/,phishing,firebaseapp.com,brand in the project name
+https://wallet-restore-22a9.web.app/metamask,phishing,web.app,wallet restore lure
+https://apple-id-unlock.netlify.app/signin,phishing,netlify.app,brand in the site name
+https://fancy-otter-381a2c.netlify.app/microsoft/login,phishing,netlify.app,generated site name with a brand in the path
+https://bank-alerts-verify.netlify.app/chase/logon,phishing,netlify.app,bank name in the path
+https://dhl-track-pay.netlify.app/,phishing,netlify.app,parcel fee lure
+https://login-secure-auth.vercel.app/,phishing,vercel.app,sign-in words in the project name
+https://instagram-badge-verify.vercel.app/login,phishing,vercel.app,brand in the project name
+https://coinbase-wallet-sync.vercel.app/signin,phishing,vercel.app,brand in the project name
+https://outlook-web-access-id.vercel.app/owa/auth,phishing,vercel.app,web-mail sign-in path
+https://paypal-limit-removal.pages.dev/,phishing,pages.dev,brand in the project name
+https://a1b2c3d4.account-check.pages.dev/login,phishing,pages.dev,preview subdomain of an invented project
+https://amazon-order-problem.pages.dev/ap/signin,phishing,pages.dev,brand in the project name
+https://m365-sso-login.pages.dev/common/oauth2,phishing,pages.dev,sign-in words in the project name
+https://verify-your-account-now.blogspot.com/,phishing,blogspot.com,invented blog name
+https://paypal-security-center-2026.blogspot.com/p/login.html,phishing,blogspot.com,brand in the blog name
+https://facebook-recover-profile.blogspot.com/2026/11/confirm.html,phishing,blogspot.com,brand in the blog name
+https://netflix-free-renewal.blogspot.com/p/billing.html,phishing,blogspot.com,brand in the blog name
+https://secure-mail-update.weebly.com/,phishing,weebly.com,invented site name
+https://att-yahoo-login-verify.weebly.com/,phishing,weebly.com,two brands in the site name
+https://bt-internet-account.weebly.com/login.html,phishing,weebly.com,provider name in the site name
+https://webmail-quota-upgrade.weebly.com/verify.html,phishing,weebly.com,mailbox quota lure
+https://user48213.wixsite.com/outlook-verify,phishing,wixsite.com,invented user name with a brand in the path
+https://helpdesk7741.wixsite.com/my-site/login,phishing,wixsite.com,invented user name with a login page
+https://admin-notice.wixsite.com/password-expiry,phishing,wixsite.com,password expiry lure
+https://accountverifyteam.wordpress.com/,phishing,wordpress.com,invented blog name
+https://paypalresolutioncentre.wordpress.com/login/,phishing,wordpress.com,brand in the blog name
+https://office365mailupgrade.wordpress.com/2026/11/02/sign-in/,phishing,wordpress.com,brand in the blog name
+https://paypal-verify-3391.000webhostapp.com/login.php,phishing,000webhostapp.com,brand in the site name
+https://instagram-help-form.000webhostapp.com/,phishing,000webhostapp.com,brand in the site name
+https://bank-secure-update.000webhostapp.com/chase/index.php,phishing,000webhostapp.com,bank name in the path
+https://secure-signin-portal.glitch.me/,phishing,glitch.me,sign-in words in the project name
+https://apple-id-recover.glitch.me/login.html,phishing,glitch.me,brand in the project name
+https://login-page.user8841.repl.co/,phishing,repl.co,invented user name
+https://discord-nitro-gift.claimbot.repl.co/login,phishing,repl.co,gift lure
+https://account-verify-center.herokuapp.com/signin,phishing,herokuapp.com,sign-in words in the app name
+https://netflix-update-billing.herokuapp.com/,phishing,herokuapp.com,brand in the app name
+https://a1b2-203-0-113-9.ngrok-free.app/paypal/login,phishing,ngrok,tunnel address with a brand in the path
+https://4f3e2d1c.ngrok.io/facebook/login.php,phishing,ngrok,tunnel address with a brand in the path
+https://docs.google.com/forms/d/e/1FAIpQLSdX9k2mVerifyAccountPayPal0000000000000000000000000/viewform,phishing,google_forms,invented form identifier
+https://docs.google.com/forms/d/e/1FAIpQLSeMailboxQuotaUpgrade111111111111111111111111111/viewform?usp=sf_link,phishing,google_forms,invented form identifier with a share parameter
+https://docs.google.com/presentation/d/e/2PACX-1vInvoiceLoginToView0000000000000000/pub,phishing,google_docs,invented published-slides identifier
+https://drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz012345/view?usp=sharing,phishing,google_drive,invented share link
+https://drive.google.com/uc?export=download&id=1ZyXwVuTsRqPoNmLkJiHgFeDcBa987654,phishing,google_drive,invented download link
+https://forms.office.com/r/A1b2C3d4E5,phishing,office_forms,invented short form link
+https://forms.office.com/Pages/ResponsePage.aspx?id=AbCdEfGhIjKlMnOpQrStUvWxYz0123456789-verify,phishing,office_forms,invented form identifier
+https://onedrive.live.com/redir?resid=ABCDEF1234567890%21123&authkey=%21AbCdEfGhIjK&page=View,phishing,onedrive,invented share link
+https://1drv.ms/w/s!AbCdEfGhIjKlMnOpQr,phishing,onedrive,invented short share link
+https://onedrive.live.com/embed?cid=ABCDEF1234567890&resid=ABCDEF1234567890%21456&authkey=AbCdEfGh,phishing,onedrive,invented embed link
+https://www.dropbox.com/s/a1b2c3d4e5f6g7h/Invoice_Login_Required.pdf?dl=0,phishing,dropbox,invented share link with a lure file name
+https://www.dropbox.com/scl/fi/abcd1234efgh5678/Secure-Document-Sign-In.html?rlkey=xyz&dl=0,phishing,dropbox,invented share link with a sign-in file name
+https://account-verify-team.notion.site/Sign-in-required-0123456789abcdef0123456789abcdef,phishing,notion.site,invented workspace with a sign-in page
+https://secure-doc-view.notion.site/Microsoft-365-Login-a1b2c3d4e5f6,phishing,notion.site,invented workspace with a brand sign-in page
+https://bit.ly/3xVerifyAcct,phishing,shortener,invented short link
+https://tinyurl.com/paypal-secure-login,phishing,shortener,invented short link with a brand
+https://t.co/Ab12Cd34Ef,phishing,shortener,invented short link
+https://is.gd/acctverify,phishing,shortener,invented short link
+https://paypal-login.user-8841.workers.dev/,phishing,workers.dev,brand in the worker name
+https://pub-0123456789abcdef0123456789abcdef.r2.dev/office365/login.html,phishing,r2.dev,invented public bucket with a brand sign-in page
+https://secure-account-update.webflow.io/,phishing,webflow.io,invented site name
+https://microsoft-login-portal.azurewebsites.net/common/login,phishing,azurewebsites.net,brand in the app name
+https://s3.amazonaws.com/secure-docs-bucket-4471/login/index.html,phishing,amazonaws.com,invented bucket with a login page
+https://storage.googleapis.com/acct-verify-bucket/signin.html,phishing,googleapis.com,invented bucket with a sign-in page
+https://firebasestorage.googleapis.com/v0/b/login-verify-7f3a2.appspot.com/o/index.html?alt=media,phishing,googleapis.com,invented storage object

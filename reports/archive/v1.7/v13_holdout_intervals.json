@@ -1,0 +1,28 @@
+{
+ "model_sha256": "459f814752cf091a0144d91423b4ae9de659adadfed6273d45e676ca2f0e1c7c",
+ "baseline_model_sha256": "7a39565073087466a12567c950891ad1f2afc3061941908be16a15b437232e2f",
+ "rows": 12000,
+ "resamples": 2000,
+ "seed": 20261203,
+ "method": "paired bootstrap over the rows of the hold-out, 95% percentile interval",
+ "differences": {
+  "pr_auc": {
+   "difference": -0.0004468222234175201,
+   "low": -0.001153444197218262,
+   "high": 9.023358610509533e-05,
+   "share_of_resamples_above_zero": 0.067
+  },
+  "recall_at_equal_false_alarms": {
+   "difference": 0.001128158844765359,
+   "low": -0.004016378854720523,
+   "high": 0.005136336329021654,
+   "share_of_resamples_above_zero": 0.619
+  },
+  "flagged_share_of_hosts_with_a_subdomain": {
+   "difference": 0.043478260869565216,
+   "low": 0.0222204641350211,
+   "high": 0.06711819879728256,
+   "share_of_resamples_above_zero": 1.0
+  }
+ }
+}

@@ -1,0 +1,119 @@
+url,label,category,note
+http://paypal.com.secure-login.xyz/signin,phishing,brand_in_subdomain,named in the v1.1 brief (Definition of Done)
+https://www.paypal.com.account-review.info/webscr?cmd=_login,phishing,brand_in_subdomain,brand host in front of an invented domain
+http://appleid.apple.com.verify-device.top/signin,phishing,brand_in_subdomain,brand host in front of an invented domain
+https://login.microsoftonline.com.auth-session.click/common/oauth2/authorize,phishing,brand_in_subdomain,real sign-in host name used as a subdomain
+http://accounts.google.com.signin-check.site/ServiceLogin,phishing,brand_in_subdomain,real sign-in host name used as a subdomain
+https://amazon.co.uk.order-problem.online/ap/signin,phishing,brand_in_subdomain,brand with a country ending as a subdomain
+http://netflix.com.billing-update.cc/login,phishing,brand_in_subdomain,brand host in front of an invented domain
+https://secure.chase.com.alerts-center.live/logon,phishing,brand_in_subdomain,bank host in front of an invented domain
+http://www.facebook.com.recover-profile.icu/login.php,phishing,brand_in_subdomain,brand host in front of an invented domain
+https://instagram.com.copyright-appeal.support/accounts/login/,phishing,brand_in_subdomain,brand host in front of an invented domain
+http://bankofamerica.com.secure-msg.buzz/sign-in,phishing,brand_in_subdomain,bank host in front of an invented domain
+https://dropbox.com.shared-file.rest/login,phishing,brand_in_subdomain,brand host in front of an invented domain
+http://linkedin.com.job-offer.work/uas/login,phishing,brand_in_subdomain,brand host in front of an invented domain
+https://wellsfargo.com.online-verify.cam/auth/login,phishing,brand_in_subdomain,bank host in front of an invented domain
+http://dhl.com.parcel-fee.shop/tracking/pay,phishing,brand_in_subdomain,parcel fee lure
+https://steamcommunity.com.trade-offer.link/login/home,phishing,brand_in_subdomain,brand host in front of an invented domain
+http://outlook.office.com.mail-quota.xyz/owa/auth/logon.aspx,phishing,brand_in_subdomain,web-mail host in front of an invented domain
+https://coinbase.com.wallet-restore.app/signin,phishing,brand_in_subdomain,brand host in front of an invented domain
+https://paypa1.com/login,phishing,typosquat,named in the v1.1 brief (digit one for the letter l)
+http://rnicrosoft.com/account/signin,phishing,typosquat,named in the v1.1 brief (r and n for the letter m)
+https://www.g00gle-accounts.com/signin,phishing,typosquat,zeros for the letter o
+http://arnazon.com/ap/signin,phishing,typosquat,r and n for the letter m
+https://www.faceb00k.com/login.php,phishing,typosquat,zeros for the letter o
+http://netfl1x.com/login,phishing,typosquat,digit one for the letter i
+https://app1e.com/id/signin,phishing,typosquat,digit one for the letter l
+http://micros0ft.com/login,phishing,typosquat,zero for the letter o
+https://www.paypall.com/signin,phishing,typosquat,doubled last letter
+http://amaz0n.co/ap/signin,phishing,typosquat,zero for the letter o and a shortened ending
+https://lnstagram.com/accounts/login,phishing,typosquat,letter l for the letter i
+http://twltter.com/login,phishing,typosquat,letter l for the letter i
+https://www.linkedln.com/checkpoint/lg/login,phishing,typosquat,letter l for the letter i
+http://dropb0x.com/login,phishing,typosquat,zero for the letter o
+https://gooogle.com/accounts/signin,phishing,typosquat,one letter too many
+http://www.yah00.com/account/login,phishing,typosquat,zeros for the letter o
+https://chasse.com/logon,phishing,typosquat,one letter too many
+http://wellsfarg0.com/signon,phishing,typosquat,zero for the letter o
+https://bankofamerlca.com/login/sign-in,phishing,typosquat,letter l for the letter i
+http://whatsaap.com/verify,phishing,typosquat,swapped letters
+https://www.githuub.com/login,phishing,typosquat,one letter too many
+http://steampovvered.com/login,phishing,typosquat,two letters v for the letter w
+https://ebaay.com/signin,phishing,typosquat,one letter too many
+http://adobee.com/account/sign-in,phishing,typosquat,one letter too many
+https://coinbasse.com/signin,phishing,typosquat,one letter too many
+http://outlo0k.com/owa/auth,phishing,typosquat,zero for the letter o
+https://pаypal.com/signin,phishing,homograph,Cyrillic a in paypal
+http://аpple.com/id/login,phishing,homograph,Cyrillic a in apple
+https://gооgle.com/accounts/signin,phishing,homograph,two Cyrillic o in google
+http://miсrosoft.com/login,phishing,homograph,Cyrillic s in microsoft
+https://gοogle.com/ServiceLogin,phishing,homograph,Greek omicron in google
+http://nеtflix.com/login,phishing,homograph,Cyrillic e in netflix
+https://appӏe.com/signin,phishing,homograph,Cyrillic palochka for the letter l in apple
+https://xn--pypal-4ve.com/signin,phishing,punycode,punycode spelling of paypal with a Cyrillic a
+http://xn--amzon-5ve.com/ap/signin,phishing,punycode,punycode spelling of amazon with a Cyrillic a
+https://xn--fcebook-2fg.com/login.php,phishing,punycode,punycode spelling of facebook with a Cyrillic a
+http://xn--instgram-46g.com/accounts/login,phishing,punycode,punycode spelling of instagram with a Cyrillic a
+https://xn--microsft-sbh.com/account,phishing,punycode,punycode spelling of microsoft with a Cyrillic o
+http://xn--chs-7cd0a.com/logon,phishing,punycode,punycode spelling of chase with Cyrillic a and e
+https://xn--lnkedin-rog.com/uas/login,phishing,punycode,punycode spelling of linkedin with a Cyrillic i
+https://www.paypal.com@198.51.100.23/signin,phishing,at_trick,real brand before the @ and a documentation IP after it
+http://accounts.google.com@verify-session.top/ServiceLogin,phishing,at_trick,real sign-in host before the @
+https://login.microsoftonline.com@203.0.113.80/common/login,phishing,at_trick,real sign-in host before the @ and a documentation IP after it
+http://www.amazon.com:signin@order-check.site/ap/signin,phishing,at_trick,brand and a fake password before the @
+https://appleid.apple.com@id-restore.online/,phishing,at_trick,real brand host before the @
+http://secure.bankofamerica.com@192.0.2.44/login.php,phishing,at_trick,bank host before the @ and a documentation IP after it
+http://facebook.com@login-confirm.icu/checkpoint,phishing,at_trick,brand before the @
+https://chase.com@secure-auth.live/logon?session=8841,phishing,at_trick,bank before the @
+http://github.com@repo-access.work/login,phishing,at_trick,brand before the @
+https://www.dropbox.com@file-view.rest/s/login,phishing,at_trick,brand before the @
+http://user:pass@paypal.com.verify-id.xyz/,phishing,at_trick,user and password part plus a brand as a subdomain
+http://192.168.1.10/paypal/login.php,phishing,ip_host,named in the v1.1 brief (private IP with a brand and a login page)
+http://198.51.100.7/secure/bankofamerica/signin.html,phishing,ip_host,documentation IP range with a bank name
+https://203.0.113.45/apple-id/verify,phishing,ip_host,documentation IP range with a brand
+http://192.0.2.99:8080/microsoft/login,phishing,ip_host,documentation IP range with a port
+http://10.0.0.15/webmail/outlook/logon.aspx,phishing,ip_host,private IP with a web-mail sign-in path
+https://198.51.100.200/amazon/ap/signin?openid=1,phishing,ip_host,documentation IP range with a brand and a query
+http://203.0.113.5/~user/netflix/update-billing.php,phishing,ip_host,documentation IP range with a user folder
+http://0xC0A80110/paypal/,phishing,ip_host,hexadecimal IP address
+http://3232235786/login,phishing,ip_host,decimal IP address
+http://[2001:db8::1]/facebook/login.php,phishing,ip_host,IPv6 documentation address
+https://192.0.2.150/chase/verify-account.php,phishing,ip_host,documentation IP range with a bank name
+http://172.16.4.21/office365/owa/auth/logon.aspx,phishing,ip_host,private IP with a web-mail sign-in path
+http://198.51.100.88/wp-content/plugins/dhl/tracking.php,phishing,ip_host,documentation IP range with a plug-in folder
+http://a8f3k2j9d7x1q5z0.c4m8n2b6v0.secure-update.xyz/login,phishing,random_subdomain,two random-looking subdomain levels
+https://session-id-9f8e7d6c5b4a3210fedcba.account-check.top/verify,phishing,random_subdomain,long session-like subdomain
+http://xk29dja83kd02lsa9d.q8w7e6r5t4.auth-portal.click/signin,phishing,random_subdomain,two random-looking subdomain levels
+https://login.0a1b2c3d4e5f6a7b8c9d.user-validate.site/,phishing,random_subdomain,hexadecimal subdomain behind a login label
+http://m.id.7hd82kd9s0a1l2k3j4h5.confirm-device.online/secure,phishing,random_subdomain,three subdomain levels with a random one
+https://www.e3b0c44298fc1c149afbf4c8996fb924.wallet-sync.app/restore,phishing,random_subdomain,hash-like subdomain
+http://web.mail.auth.session.token.4821993.mailbox-full.info/owa,phishing,random_subdomain,six subdomain levels
+https://customer.service.center.id.33812.refund-claim.cc/form,phishing,random_subdomain,five subdomain levels
+http://u8273645.a1b2.c3d4.e5f6.portal-access.icu/login.php,phishing,random_subdomain,four short random subdomain levels
+https://secure.login.verify.account.update.id-4471.alerts-team.live/,phishing,random_subdomain,subdomain levels made of sign-in words
+http://secure-paypal-login.verify-center.top/,phishing,brand_words,brand and sign-in words on an unrelated domain
+https://apple-id-unlock.support-desk.online/signin,phishing,brand_words,brand and sign-in words on an unrelated domain
+http://microsoft-365-password-reset.cloud-auth.site/login,phishing,brand_words,brand and sign-in words on an unrelated domain
+https://amazon-prime-renewal.billing-desk.shop/update,phishing,brand_words,brand and billing words on an unrelated domain
+http://netflix-payment-declined.member-help.cc/billing,phishing,brand_words,brand and billing words on an unrelated domain
+https://chase-online-verify.secure-bank.live/logon,phishing,brand_words,bank and sign-in words on an unrelated domain
+http://facebook-security-check.page-appeal.icu/confirm,phishing,brand_words,brand and security words on an unrelated domain
+https://instagram-verified-badge.creator-help.click/login,phishing,brand_words,brand and sign-in words on an unrelated domain
+http://dhl-parcel-redelivery.post-track.info/pay,phishing,brand_words,parcel fee lure
+https://whatsapp-backup-restore.chat-sync.app/verify,phishing,brand_words,brand and verify words on an unrelated domain
+http://metamask-wallet-restore.web3-sync.xyz/unlock,phishing,brand_words,wallet restore lure
+https://www.account-update-paypal.com/signin,phishing,brand_words,brand inside an invented registered domain
+http://login-microsoftonline.net-secure.com/common/oauth2,phishing,brand_words,sign-in host name rebuilt with hyphens
+https://my-netflix-account.info/login,phishing,brand_words,brand inside an invented registered domain
+http://bankofamerica-alerts.online/sign-in/verify,phishing,brand_words,bank inside an invented registered domain
+https://google-drive-shared-doc.view-file.work/signin,phishing,brand_words,brand and document words on an unrelated domain
+http://steam-community-trade.offer-gift.link/login,phishing,brand_words,brand and gift words on an unrelated domain
+https://coinbase-wallet-verify.asset-guard.app/signin,phishing,brand_words,brand and wallet words on an unrelated domain
+http://update-required.site/redirect?url=https://www.paypal.com/signin,phishing,other_trick,real sign-in address carried as a parameter of an invented domain
+https://secure-auth.top//www.apple.com/id/signin,phishing,other_trick,double slash followed by a real brand host in the path
+http://account-check.online:8443/microsoft/login,phishing,other_trick,unusual port with a brand in the path
+https://verify-user.click/login.php?email=victim@example.com&id=amazon,phishing,other_trick,e-mail address and brand in the query
+http://signin-ebay.com.user-auth.buzz/ws/eBayISAPI.dll?SignIn,phishing,other_trick,old brand sign-in path on an invented domain
+https://office365.owa-auth.xyz/owa/auth/logon.aspx?replaceCurrent=1&url=https://outlook.office.com,phishing,other_trick,web-mail sign-in path with the real address as a parameter
+http://www.secure-banking-login.cf/chase/,phishing,other_trick,free ending with a bank name in the path
+https://service-paypal.ml/webapps/mpp/home,phishing,other_trick,free ending with a brand in the domain

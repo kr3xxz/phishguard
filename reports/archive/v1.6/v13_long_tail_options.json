@@ -1,0 +1,619 @@
+{
+  "current": 0.015,
+  "options": [
+    {
+      "limit": 0.01,
+      "threshold": 0.8714116083497366,
+      "threshold_low": 0.45389485044024147,
+      "decided_by": "the long-tail limit",
+      "validation": {
+        "recall": 0.6940867102690311,
+        "fpr": 0.0043038774382057965,
+        "fp": 109,
+        "tp": 10294,
+        "recall_medium_or_high": 0.8170723484593082,
+        "fpr_medium_or_high": 0.03830056068862039
+      },
+      "long_tail": {
+        "rows": 15136,
+        "fp": 151,
+        "fpr": 0.009976215644820296
+      },
+      "targeted": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 8,
+          "medium": 13,
+          "low": 419
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 22,
+          "medium": 88,
+          "low": 327
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 24,
+          "medium": 16,
+          "low": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 93,
+          "medium": 14,
+          "low": 21
+        }
+      },
+      "price": 6.595238095238095,
+      "L": {
+        "fpr": 0.009381606765327696,
+        "fp": 71,
+        "recall": 0.7120938628158845,
+        "tp": 3156,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 69,
+          "rate": 0.010968049594659036
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 65,
+          "rate": 0.010636557028309606
+        }
+      },
+      "H12": {
+        "fpr": 0.010570824524312896,
+        "fp": 80,
+        "recall": 0.7439079422382672,
+        "tp": 3297,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 79,
+          "rate": 0.012557621999682085
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 75,
+          "rate": 0.012272950417280314
+        }
+      }
+    },
+    {
+      "limit": 0.015,
+      "threshold": 0.825843300627136,
+      "threshold_low": 0.45389485044024147,
+      "decided_by": "the long-tail limit",
+      "validation": {
+        "recall": 0.71498887465444,
+        "fpr": 0.00548843086156519,
+        "fp": 139,
+        "tp": 10604,
+        "recall_medium_or_high": 0.8170723484593082,
+        "fpr_medium_or_high": 0.03830056068862039
+      },
+      "long_tail": {
+        "rows": 15136,
+        "fp": 227,
+        "fpr": 0.014997357293868922
+      },
+      "targeted": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 9,
+          "medium": 12,
+          "low": 419
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 28,
+          "medium": 82,
+          "low": 327
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 30,
+          "medium": 10,
+          "low": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 95,
+          "medium": 12,
+          "low": 21
+        }
+      },
+      "price": 3.5375,
+      "L": {
+        "fpr": 0.013742071881606765,
+        "fp": 104,
+        "recall": 0.7477436823104693,
+        "tp": 3314,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 101,
+          "rate": 0.016054681290732793
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 95,
+          "rate": 0.015545737195221732
+        }
+      },
+      "H12": {
+        "fpr": 0.01625264270613108,
+        "fp": 123,
+        "recall": 0.7836191335740073,
+        "tp": 3473,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 122,
+          "rate": 0.019392783341281195
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 114,
+          "rate": 0.018654884634266077
+        }
+      }
+    },
+    {
+      "limit": 0.02,
+      "threshold": 0.7840621897620828,
+      "threshold_low": 0.45389485044024147,
+      "decided_by": "the long-tail limit",
+      "validation": {
+        "recall": 0.7313734744791316,
+        "fpr": 0.006554528942588644,
+        "fp": 166,
+        "tp": 10847,
+        "recall_medium_or_high": 0.8170723484593082,
+        "fpr_medium_or_high": 0.03830056068862039
+      },
+      "long_tail": {
+        "rows": 15136,
+        "fp": 302,
+        "fpr": 0.019952431289640592
+      },
+      "targeted": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 10,
+          "medium": 11,
+          "low": 419
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 35,
+          "medium": 75,
+          "low": 327
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 30,
+          "medium": 10,
+          "low": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 99,
+          "medium": 8,
+          "low": 21
+        }
+      },
+      "price": 2.5135135135135136,
+      "L": {
+        "fpr": 0.018763213530655392,
+        "fp": 142,
+        "recall": 0.7703068592057761,
+        "tp": 3414,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 138,
+          "rate": 0.021936099189318072
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 131,
+          "rate": 0.021436753395516282
+        }
+      },
+      "H12": {
+        "fpr": 0.021141649048625793,
+        "fp": 160,
+        "recall": 0.8077617328519856,
+        "tp": 3580,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 159,
+          "rate": 0.025274201239866477
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 149,
+          "rate": 0.024382261495663558
+        }
+      }
+    },
+    {
+      "limit": 0.025,
+      "threshold": 0.7417884259152564,
+      "threshold_low": 0.45389485044024147,
+      "decided_by": "the long-tail limit",
+      "validation": {
+        "recall": 0.7433079360798328,
+        "fpr": 0.008410329305851694,
+        "fp": 213,
+        "tp": 11024,
+        "recall_medium_or_high": 0.8170723484593082,
+        "fpr_medium_or_high": 0.03830056068862039
+      },
+      "long_tail": {
+        "rows": 15136,
+        "fp": 378,
+        "fpr": 0.024973572938689216
+      },
+      "targeted": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 11,
+          "medium": 10,
+          "low": 419
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 43,
+          "medium": 67,
+          "low": 327
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 30,
+          "medium": 10,
+          "low": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 99,
+          "medium": 8,
+          "low": 21
+        }
+      },
+      "price": 1.5949367088607596,
+      "L": {
+        "fpr": 0.02391649048625793,
+        "fp": 181,
+        "recall": 0.7883574007220217,
+        "tp": 3494,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 177,
+          "rate": 0.028135431568907965
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 166,
+          "rate": 0.027164130256913763
+        }
+      },
+      "H12": {
+        "fpr": 0.026030655391120507,
+        "fp": 197,
+        "recall": 0.8255866425992779,
+        "tp": 3659,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 195,
+          "rate": 0.030996661897949453
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 184,
+          "rate": 0.030109638357061038
+        }
+      }
+    },
+    {
+      "limit": 0.03,
+      "threshold": 0.7194316335025247,
+      "threshold_low": 0.45389485044024147,
+      "decided_by": "the validation split",
+      "validation": {
+        "recall": 0.7492414537118198,
+        "fpr": 0.009594882729211088,
+        "fp": 243,
+        "tp": 11112,
+        "recall_medium_or_high": 0.8170723484593082,
+        "fpr_medium_or_high": 0.03830056068862039
+      },
+      "long_tail": {
+        "rows": 15136,
+        "fp": 440,
+        "fpr": 0.029069767441860465
+      },
+      "targeted": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 12,
+          "medium": 9,
+          "low": 419
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 45,
+          "medium": 65,
+          "low": 327
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 31,
+          "medium": 9,
+          "low": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 100,
+          "medium": 7,
+          "low": 21
+        }
+      },
+      "price": 1.1973684210526316,
+      "L": {
+        "fpr": 0.02774841437632135,
+        "fp": 210,
+        "recall": 0.7973826714801444,
+        "tp": 3534,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 204,
+          "rate": 0.03242727706247019
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 193,
+          "rate": 0.031582392407134674
+        }
+      },
+      "H12": {
+        "fpr": 0.030391120507399578,
+        "fp": 230,
+        "recall": 0.8348375451263538,
+        "tp": 3700,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 228,
+          "rate": 0.036242250834525515
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 216,
+          "rate": 0.035346097201767304
+        }
+      }
+    },
+    {
+      "limit": null,
+      "threshold": 0.7194316335025247,
+      "threshold_low": 0.45389485044024147,
+      "decided_by": "the validation split",
+      "validation": {
+        "recall": 0.7492414537118198,
+        "fpr": 0.009594882729211088,
+        "fp": 243,
+        "tp": 11112,
+        "recall_medium_or_high": 0.8170723484593082,
+        "fpr_medium_or_high": 0.03830056068862039
+      },
+      "long_tail": {
+        "rows": 15136,
+        "fp": 440,
+        "fpr": 0.029069767441860465
+      },
+      "targeted": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 12,
+          "medium": 9,
+          "low": 419
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 45,
+          "medium": 65,
+          "low": 327
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 31,
+          "medium": 9,
+          "low": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 100,
+          "medium": 7,
+          "low": 21
+        }
+      },
+      "price": null,
+      "L": {
+        "fpr": 0.02774841437632135,
+        "fp": 210,
+        "recall": 0.7973826714801444,
+        "tp": 3534,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 204,
+          "rate": 0.03242727706247019
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 193,
+          "rate": 0.031582392407134674
+        }
+      },
+      "H12": {
+        "fpr": 0.030391120507399578,
+        "fp": 230,
+        "recall": 0.8348375451263538,
+        "tp": 3700,
+        "crawled_pages": {
+          "rows": 6291,
+          "flagged": 228,
+          "rate": 0.036242250834525515
+        },
+        "home_pages": {
+          "rows": 6111,
+          "flagged": 216,
+          "rate": 0.035346097201767304
+        }
+      }
+    }
+  ],
+  "priced_on": "H12",
+  "prices": {
+    "validation": 4.063241106719367,
+    "long_tail": [
+      {
+        "limit": 0.01,
+        "price": 6.595238095238095
+      },
+      {
+        "limit": 0.015,
+        "price": 3.5375
+      },
+      {
+        "limit": 0.02,
+        "price": 2.5135135135135136
+      },
+      {
+        "limit": 0.025,
+        "price": 1.5949367088607596
+      },
+      {
+        "limit": 0.03,
+        "price": 1.1973684210526316
+      }
+    ]
+  },
+  "choice": {
+    "current": 0.015,
+    "chosen": 0.015,
+    "moved": false,
+    "closest": null,
+    "validation_price": 4.063241106719367,
+    "price_at_current": 3.5375,
+    "factor": 1.1486193941256162,
+    "reason": "the two prices differ by a factor of 1.15, which is within 1.5: the limit stays"
+  },
+  "model_sha256": "459f814752cf091a0144d91423b4ae9de659adadfed6273d45e676ca2f0e1c7c",
+  "model_version": "1.3"
+}

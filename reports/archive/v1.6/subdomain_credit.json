@@ -1,0 +1,239 @@
+{
+  "seed": 42,
+  "C": 3.0,
+  "train_rows": 192679,
+  "validation_rows": 40157,
+  "guard_max_rate": 0.007674975355583721,
+  "v1.0_validation_recall": 0.7634684107612434,
+  "removed_entries": [
+    "awstrack.me",
+    "bio.site",
+    "blogspot.de",
+    "codeanyapp.com",
+    "creatorlink.net",
+    "linklist.bio",
+    "linkr.bio",
+    "longmusic.com",
+    "myclickfunnels.com",
+    "page.link",
+    "sharepoint.com",
+    "webcindario.com",
+    "webnode.com",
+    "weeblysite.com",
+    "windows.net",
+    "zzux.com"
+  ],
+  "variants": [
+    {
+      "protocol": "full list",
+      "variant": "main+sub",
+      "description": "main and sign-in hosts, and any other subdomain (Phase C as first built)",
+      "pr_auc": 0.9476459751139409,
+      "roc_auc": 0.9558322271724112,
+      "recall": 0.7621198840267008,
+      "fpr": 0.009792308299770987,
+      "unranked_fpr": 0.007674975355583721,
+      "recall_change_vs_v10": -0.0013485267345425545,
+      "removed_platforms": {
+        "phishing_rows": 3710,
+        "caught": 3709,
+        "legitimate_rows": 0,
+        "flagged": 0
+      },
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 4,
+          "medium_or_high": 11
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium_or_high": 118
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium_or_high": 78
+        }
+      },
+      "fit_seconds": 35.3
+    },
+    {
+      "protocol": "full list",
+      "variant": "main, words",
+      "description": "main and sign-in hosts only; sign-in words count on other subdomains",
+      "pr_auc": 0.9462052338276986,
+      "roc_auc": 0.9548619559037935,
+      "recall": 0.7540287236194457,
+      "fpr": 0.009713338071547027,
+      "unranked_fpr": 0.007674975355583721,
+      "recall_change_vs_v10": -0.009439687141797659,
+      "removed_platforms": {
+        "phishing_rows": 3710,
+        "caught": 3708,
+        "legitimate_rows": 0,
+        "flagged": 0
+      },
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 36,
+          "medium_or_high": 81
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 108,
+          "medium_or_high": 113
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 77,
+          "medium_or_high": 77
+        }
+      },
+      "fit_seconds": 39.0
+    },
+    {
+      "protocol": "full list",
+      "variant": "main only",
+      "description": "main and sign-in hosts only; other subdomains: no tier, sign-in words not held against them (released)",
+      "pr_auc": 0.9465070072703292,
+      "roc_auc": 0.9550653051732878,
+      "recall": 0.7569954824354392,
+      "fpr": 0.009989733870330884,
+      "unranked_fpr": 0.007322912265878045,
+      "recall_change_vs_v10": -0.00647292832580415,
+      "removed_platforms": {
+        "phishing_rows": 3710,
+        "caught": 3708,
+        "legitimate_rows": 0,
+        "flagged": 0
+      },
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 15,
+          "medium_or_high": 27
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium_or_high": 118
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium_or_high": 78
+        }
+      },
+      "fit_seconds": 34.4
+    },
+    {
+      "protocol": "training evidence",
+      "variant": "main+sub",
+      "description": "main and sign-in hosts, and any other subdomain (Phase C as first built)",
+      "pr_auc": 0.9414723477330557,
+      "roc_auc": 0.9519410584980684,
+      "recall": 0.7290135526936822,
+      "fpr": 0.009594882729211088,
+      "unranked_fpr": 0.007674975355583721,
+      "recall_change_vs_v10": -0.03445485806756121,
+      "removed_platforms": {
+        "phishing_rows": 3710,
+        "caught": 3218,
+        "legitimate_rows": 0,
+        "flagged": 0
+      },
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 4,
+          "medium_or_high": 11
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium_or_high": 118
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium_or_high": 78
+        }
+      },
+      "fit_seconds": 36.4
+    },
+    {
+      "protocol": "training evidence",
+      "variant": "main, words",
+      "description": "main and sign-in hosts only; sign-in words count on other subdomains",
+      "pr_auc": 0.9454287001819218,
+      "roc_auc": 0.9544556700269775,
+      "recall": 0.7465444002427348,
+      "fpr": 0.009515912500987128,
+      "unranked_fpr": 0.007674975355583721,
+      "recall_change_vs_v10": -0.01692401051850856,
+      "removed_platforms": {
+        "phishing_rows": 3710,
+        "caught": 3597,
+        "legitimate_rows": 0,
+        "flagged": 0
+      },
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 36,
+          "medium_or_high": 81
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 108,
+          "medium_or_high": 113
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 77,
+          "medium_or_high": 77
+        }
+      },
+      "fit_seconds": 39.1
+    },
+    {
+      "protocol": "training evidence",
+      "variant": "main only",
+      "description": "main and sign-in hosts only; other subdomains: no tier, sign-in words not held against them (released)",
+      "pr_auc": 0.9449590610145087,
+      "roc_auc": 0.9539719021680967,
+      "recall": 0.7484323376710943,
+      "fpr": 0.009989733870330884,
+      "unranked_fpr": 0.007393324883819181,
+      "recall_change_vs_v10": -0.015036073090149094,
+      "removed_platforms": {
+        "phishing_rows": 3710,
+        "caught": 3574,
+        "legitimate_rows": 0,
+        "flagged": 0
+      },
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 15,
+          "medium_or_high": 27
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium_or_high": 118
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium_or_high": 78
+        }
+      },
+      "fit_seconds": 35.5
+    }
+  ],
+  "seconds": 287.3
+}

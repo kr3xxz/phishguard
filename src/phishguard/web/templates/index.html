@@ -1,0 +1,185 @@
+{#- One page, no script. What depends on a result is written as attributes of inline SVG (the page
+    may carry no style attribute); how it looks and moves is in the stylesheet. The analysed address
+    is always text: there is no link anywhere on the page. -#}
+{%- macro icon(name, classes="icon") -%}
+<svg class="{{ classes }}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  {%- if name == "search" -%}<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>
+  {%- elif name == "arrow" -%}<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+  {%- elif name == "computer" -%}<rect x="3.5" y="5" width="17" height="11" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/>
+  {%- elif name == "up" -%}<path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/>
+  {%- elif name == "down" -%}<path d="m7 7 10 10"/><path d="M17 8.5V17H8.5"/>
+  {%- elif name == "low" -%}<path pathLength="1" d="M12 3 5 6v5.5c0 4.3 2.9 7.8 7 9.5 4.1-1.7 7-5.2 7-9.5V6l-7-3Z"/><path pathLength="1" d="m9 12 2.2 2.2L15.2 10"/>
+  {%- elif name == "medium" -%}<path pathLength="1" d="M12 4 21.5 20h-19L12 4Z"/><path pathLength="1" d="M12 10v4.5"/><path pathLength="1" d="M12 17.3v.2"/>
+  {%- elif name == "high" -%}<path pathLength="1" d="M8.3 3h7.4L21 8.3v7.4L15.7 21H8.3L3 15.7V8.3L8.3 3Z"/><path pathLength="1" d="M12 7.5v5.5"/><path pathLength="1" d="M12 16.3v.2"/>
+  {%- elif name == "error" -%}<circle pathLength="1" cx="12" cy="12" r="9"/><path pathLength="1" d="m5.8 5.8 12.4 12.4"/>
+  {%- elif name == "read" -%}<path d="M4 7h10"/><path d="M4 12h6"/><path d="M4 17h4"/><circle cx="16" cy="15" r="3.5"/><path d="m18.6 17.6 2.4 2.4"/>
+  {%- elif name == "weigh" -%}<path d="M5 20v-8"/><path d="M12 20V5"/><path d="M19 20v-5"/>
+  {%- elif name == "explain" -%}<path d="M9 7h11"/><path d="M9 12h11"/><path d="M9 17h7"/><path d="M4 7h.1"/><path d="M4 12h.1"/><path d="M4 17h.1"/>
+  {%- endif -%}
+</svg>
+{%- endmacro -%}
+{%- set fresh = not result and not problem -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% if result and not result.error and not problem %}{{ result.risk_level }} risk · {% endif %}PhishGuard</title>
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="{{ 'is-fresh' if fresh else 'has-result' }}">
+<header class="top">
+  <p class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="mark-tile" width="32" height="32" rx="9"/><path class="mark-shield" d="M16 6.5 8 9.7v6.1c0 4.9 3.3 8.6 8 10.2 4.7-1.6 8-5.3 8-10.2V9.7l-8-3.2Z"/><path class="mark-check" d="m12.4 16.1 2.6 2.6 4.7-5"/></svg>
+    PhishGuard
+  </p>
+  <p class="badge">{{ icon("computer") }}Runs on this computer</p>
+</header>
+
+<main>
+  {#- the question of the first visit is one block, so that a wide screen can set the explanation beside it #}
+  {% if fresh %}<div class="start">{% endif %}
+  <div class="hero{% if not fresh %} visually-hidden{% endif %}">
+    <h1>Check a link <span class="accent">before you open it</span></h1>
+    <p class="lead">Paste a web address to see whether its text looks like phishing.</p>
+  </div>
+
+  <form method="post" action="{{ url_for('index') }}" id="check" class="check" autocomplete="off">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label for="url">Web address (URL)</label>
+    <div class="field">
+      {{ icon("search", "icon field-icon") }}
+      <input id="url" name="url" type="text" inputmode="url" enterkeyhint="go" maxlength="{{ max_length }}" value="{{ entered }}"
+             placeholder="example.com/page" required{% if fresh %} autofocus{% endif %} spellcheck="false" autocapitalize="off" autocorrect="off">
+      <button type="submit" class="primary">Check{{ icon("arrow") }}</button>
+    </div>
+  </form>
+
+  {% if problem %}
+  <section id="result" class="card risk-error" role="alert" aria-labelledby="verdict">
+    <div class="verdict">
+      <span class="verdict-icon">{{ icon("error") }}</span>
+      <div class="verdict-text">
+        <p class="level">Not available</p>
+        <h2 id="verdict" tabindex="-1" autofocus>The model cannot be used</h2>
+      </div>
+    </div>
+    <p class="message">{{ problem }}</p>
+  </section>
+  {% elif result and result.error %}
+  <section id="result" class="card risk-error" role="alert" aria-labelledby="verdict">
+    <div class="verdict">
+      <span class="verdict-icon">{{ icon("error") }}</span>
+      <div class="verdict-text">
+        <p class="level">Not analysed</p>
+        <h2 id="verdict" tabindex="-1" autofocus>This input cannot be analysed</h2>
+      </div>
+    </div>
+    <p class="message">{{ result.error }}</p>
+    {% if result.url %}<p class="address"><span class="caption">What was entered</span><code>{{ result.url }}</code></p>{% endif %}
+  </section>
+  {% elif result %}
+  <section id="result" class="card risk-{{ result.risk_level|lower }}" aria-labelledby="verdict">
+    {#- the summary is one block, so that a wide screen can set the reasons beside it #}
+    <div class="summary">
+    <div class="verdict">
+      <span class="verdict-icon">{{ icon(result.risk_level|lower) }}</span>
+      <div class="verdict-text">
+        <p class="level">{{ result.risk_level }} risk</p>
+        <h2 id="verdict" tabindex="-1" autofocus>{% if result.label == "phishing" %}This address looks like phishing{% elif result.risk_level == "Medium" %}Some signs of phishing: look twice{% else %}No strong signs of phishing{% endif %}</h2>
+      </div>
+    </div>
+
+    <p class="address"><span class="caption">Address analysed</span><code>{{ result.url }}</code></p>
+    {% if result.note %}<p class="message">{{ result.note }}</p>{% endif %}
+
+    <div class="probability">
+      <label class="stat-label" for="probability">Probability of phishing</label>
+      <strong class="stat-value">{{ gauge.value }}%</strong>
+      <meter id="probability" class="visually-hidden" min="0" max="100" low="{{ gauge.low }}" high="{{ gauge.high }}" optimum="0" value="{{ gauge.value }}">{{ gauge.value }}%</meter>
+      <svg class="gauge" aria-hidden="true" focusable="false" width="100%" height="56">
+        <rect class="gauge-track" x="0" y="22" width="100%" height="10" rx="5"/>
+        <rect class="gauge-fill" x="0" y="22" width="{{ gauge.value }}%" height="10" rx="5"/>
+        <line class="gauge-cut" x1="{{ gauge.low }}%" y1="20" x2="{{ gauge.low }}%" y2="34"/>
+        <line class="gauge-cut" x1="{{ gauge.high }}%" y1="20" x2="{{ gauge.high }}%" y2="34"/>
+        <circle class="gauge-marker" cx="{{ gauge.value }}%" cy="27" r="7"/>
+        {% for zone in gauge.zones -%}
+        <text class="zone-name{% if zone.name == result.risk_level %} is-active{% endif %}" x="{{ zone.middle }}%" y="12" text-anchor="middle">{{ zone.name }}</text>
+        {% endfor -%}
+        <text class="tick-label" x="{{ gauge.low }}%" y="51" text-anchor="{{ gauge.low_anchor }}"{% if gauge.low_anchor == "end" %} dx="-5"{% endif %}>{{ gauge.low }}%</text>
+        <text class="tick-label" x="{{ gauge.high }}%" y="51" text-anchor="{{ gauge.high_anchor }}"{% if gauge.high_anchor == "start" %} dx="5"{% endif %}>{{ gauge.high }}%</text>
+        <rect class="zone zone-low" x="0" y="16" width="{{ gauge.low }}%" height="22"><title>Low risk: under {{ gauge.low }}%</title></rect>
+        <rect class="zone zone-medium" x="{{ gauge.low }}%" y="16" width="{{ gauge.medium_width }}%" height="22"><title>Medium risk: from {{ gauge.low }}%</title></rect>
+        <rect class="zone zone-high" x="{{ gauge.high }}%" y="16" width="{{ gauge.high_width }}%" height="22"><title>High risk: from {{ gauge.high }}%</title></rect>
+      </svg>
+      <p class="visually-hidden">Medium risk starts at {{ gauge.low }}%, High risk at {{ gauge.high }}%.</p>
+    </div>
+    </div>
+
+    <div class="why">
+      <div class="why-head">
+        <h3 id="why">Why</h3>
+        <p class="why-key" aria-hidden="true"><span>&larr; less risk</span><span>more risk &rarr;</span></p>
+      </div>
+      <ul class="reasons" aria-labelledby="why">
+        {% for reason in result.reasons %}
+        <li class="reason {{ reason.direction }}">
+          <span class="direction">{{ icon("up" if reason.direction == "increases" else "down") }}{{ "increases the risk" if reason.direction == "increases" else "decreases the risk" }}</span>
+          <span class="reason-text">{{ reason.text }}</span>
+          <svg class="strength" aria-hidden="true" focusable="false" width="100%" height="14">
+            <rect class="strength-fill" x="{{ bars[loop.index0].x }}%" y="3" width="{{ bars[loop.index0].width }}%" height="8" rx="3"/>
+            <line class="strength-axis" x1="50%" y1="0" x2="50%" y2="14"/>
+          </svg>
+        </li>
+        {% endfor %}
+      </ul>
+      <p class="why-note">Strongest reason first. A bar shows how much a reason counts next to the strongest one: to the right it raises the risk, to the left it lowers it.</p>
+    </div>
+
+    <p class="note">Model {{ result.model_version }}. "Low risk" means nothing suspicious was found in the text of the address. It does not mean the site is safe.</p>
+  </section>
+  {% endif %}
+
+  {% if not problem %}
+  <section class="examples" aria-labelledby="examples-title">
+    <h2 id="examples-title">{{ "Try another example" if result else "Try an example" }}</h2>
+    <div class="chips">
+      {% for example in examples %}
+      <button type="submit" name="example" value="{{ example.key }}" form="check" formnovalidate class="chip"{% if entered == example.url %} aria-current="true"{% endif %}>{{ example.label }}</button>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  {% if fresh %}</div>{% endif %}
+
+  {% if fresh %}
+  <section class="how" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li>
+        <span class="step-icon">{{ icon("read") }}</span>
+        <h3>It reads the address</h3>
+        <p>As text: its length, its words, its dots, its ending, and spellings that imitate a known name. The page behind it is never opened.</p>
+      </li>
+      <li>
+        <span class="step-icon">{{ icon("weigh") }}</span>
+        <h3>It weighs what it found</h3>
+        <p>A model that was trained on known phishing addresses and on legitimate ones gives a probability and a risk level.</p>
+      </li>
+      <li>
+        <span class="step-icon">{{ icon("explain") }}</span>
+        <h3>It tells you why</h3>
+        <p>You see in plain words what raised the risk and what lowered it, the strongest reason first.</p>
+      </li>
+    </ol>
+  </section>
+  {% endif %}
+</main>
+
+<footer class="foot">
+  <p class="disclaimer">Analysis of the URL text only; the link was not visited. PhishGuard never opens, resolves or contacts the address you enter. It is a learning aid, not a replacement for the protection built into your browser and mail service.</p>
+</footer>
+</body>
+</html>

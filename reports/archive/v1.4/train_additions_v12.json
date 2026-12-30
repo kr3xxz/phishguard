@@ -1,0 +1,140 @@
+{
+  "seed": 42,
+  "rows": 34980,
+  "legitimate_home_pages": 17051,
+  "sizes": {
+    "legitimate_bare": 17051,
+    "legitimate_deep": 4067,
+    "phishing_bare": 9367,
+    "phishing_deep": 3000
+  },
+  "available": {
+    "legitimate_bare": 17051,
+    "legitimate_deep": 30580,
+    "phishing_bare": 74803,
+    "phishing_deep": 217992
+  },
+  "limited_by": null,
+  "subdomain_pages": {
+    "per_site": 3,
+    "available": 1983,
+    "added": 1370
+  },
+  "internationalised": {
+    "phishing_before": 100,
+    "legitimate_before": 1,
+    "phishing_in_the_additions": 58,
+    "legitimate_in_the_additions": 32,
+    "added": 125,
+    "available": 2333
+  },
+  "by_source": {
+    "longtail_crawl": 21118,
+    "longtail_phishing": 12367,
+    "longtail_subdomain": 1370,
+    "longtail_idn": 125
+  },
+  "distinct_domains": 33166,
+  "rules": {
+    "min_pages": 5,
+    "max_home_pages": null,
+    "subdomain_pages_per_site": 3,
+    "mix": {
+      "phishing": 0.3693253978135817,
+      "phishing_bare": 0.757400040455802,
+      "legitimate_bare": 0.8074310984758746
+    }
+  },
+  "sha256": "73d04cbcc7a76e80a59b9a7f3308e9f749d54fa17fde3aaf888f4824033627b3",
+  "excluded_domains": 209635,
+  "phishing_listed_domains": 238294,
+  "pool": {
+    "crawl_rows": 154258,
+    "internationalised_rows": 27400,
+    "phishing_lines": 789054
+  },
+  "shortcut_check": {
+    "old_rules": {
+      "rules": [
+        {
+          "name": "scheme is https",
+          "before": 0.8086973671235579,
+          "after": 0.7853631967108702,
+          "gain": -0.023334170412687705
+        },
+        {
+          "name": "host starts with www.",
+          "before": 0.8022669829093986,
+          "after": 0.7650521174212309,
+          "gain": -0.03721486548816766
+        },
+        {
+          "name": "no slash at all after the host",
+          "before": 0.724567804483104,
+          "after": 0.6264149451592074,
+          "gain": -0.09815285932389661
+        },
+        {
+          "name": "matches https://www.<host> exactly (no path, no slash)",
+          "before": 0.8643028041457553,
+          "after": 0.7815680469474082,
+          "gain": -0.08273475719834711
+        },
+        {
+          "name": "no path, query or fragment (bare homepage)",
+          "before": 0.6200001037995838,
+          "after": 0.6193781049727882,
+          "gain": -0.0006219988267955889
+        },
+        {
+          "name": "host is the registered domain only (no subdomain besides www)",
+          "before": 0.7965216759480794,
+          "after": 0.7809618771935218,
+          "gain": -0.015559798754557597
+        },
+        {
+          "name": "URL is at most 36 characters long",
+          "before": 0.6503199622169515,
+          "after": 0.6463746216929707,
+          "gain": -0.003945340523980878
+        }
+      ],
+      "largest_gain": -0.0006219988267955889,
+      "passed": true
+    },
+    "bare_share": {
+      "legitimate": {
+        "before": 0.7971468192348892,
+        "after": 0.8007829977628635
+      },
+      "phishing": {
+        "before": 0.6764518629242097,
+        "after": 0.6882851369077867
+      },
+      "largest_shift": 0.01183327398357703,
+      "class_gap": {
+        "before": 0.1206949563106795,
+        "after": 0.11249786085507685
+      },
+      "passed": true
+    },
+    "writing_tells": {
+      "rules": [
+        {
+          "name": "non-ASCII letters in the host",
+          "legitimate_rate": 0.0,
+          "phishing_rate": 0.0,
+          "balanced_accuracy": 0.5
+        },
+        {
+          "name": "an explicit port",
+          "legitimate_rate": 0.00026533409985406625,
+          "phishing_rate": 0.004285598770922616,
+          "balanced_accuracy": 0.5020101323355343
+        }
+      ],
+      "passed": true
+    },
+    "passed": true
+  }
+}

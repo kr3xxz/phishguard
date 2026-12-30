@@ -1,0 +1,81 @@
+url,label,category,note
+https://plavorin.blogspot.com/,phishing,bare_plain,invented name without meaning on blogspot.com; bare address
+https://tembruka.blogspot.com/,phishing,bare_plain,invented name without meaning on blogspot.com; bare address
+https://secure-account-update.blogspot.com/,phishing,bare_telltale,tell-tale words in the tenant's name on blogspot.com; bare address
+https://kespalin-app.blogspot.com/login,phishing,with_page,invented tenant on blogspot.com with a sign-in page
+https://ovaleth.wordpress.com/,phishing,bare_plain,invented name without meaning on wordpress.com; bare address
+https://sidramo.wordpress.com/,phishing,bare_plain,invented name without meaning on wordpress.com; bare address
+https://verify-your-wallet.wordpress.com/,phishing,bare_telltale,tell-tale words in the tenant's name on wordpress.com; bare address
+https://runadiel-app.wordpress.com/signin.html,phishing,with_page,invented tenant on wordpress.com with a sign-in page
+https://quorvane.weebly.com/,phishing,bare_plain,invented name without meaning on weebly.com; bare address
+https://belmarix.weebly.com/,phishing,bare_plain,invented name without meaning on weebly.com; bare address
+https://signin-webmail-help.weebly.com/,phishing,bare_telltale,tell-tale words in the tenant's name on weebly.com; bare address
+https://galvumir-app.weebly.com/account/verify,phishing,with_page,invented tenant on weebly.com with a sign-in page
+https://dunvaro.github.io/,phishing,bare_plain,invented name without meaning on github.io; bare address
+https://kespalin.github.io/,phishing,bare_plain,invented name without meaning on github.io; bare address
+https://konto-verifizieren-jetzt.github.io/,phishing,bare_telltale,tell-tale words in the tenant's name on github.io; bare address
+https://ivandrel-app.github.io/wp-login.php,phishing,with_page,invented tenant on github.io with a sign-in page
+https://morvetta.netlify.app/,phishing,bare_plain,invented name without meaning on netlify.app; bare address
+https://runadiel.netlify.app/,phishing,bare_plain,invented name without meaning on netlify.app; bare address
+https://mi-cuenta-verificar.netlify.app/,phishing,bare_telltale,tell-tale words in the tenant's name on netlify.app; bare address
+https://kyrelune-app.netlify.app/secure/update.php?id=7731,phishing,with_page,invented tenant on netlify.app with a sign-in page
+https://fostrena.vercel.app/,phishing,bare_plain,invented name without meaning on vercel.app; bare address
+https://galvumir.vercel.app/,phishing,bare_plain,invented name without meaning on vercel.app; bare address
+https://compte-client-securise.vercel.app/,phishing,bare_telltale,tell-tale words in the tenant's name on vercel.app; bare address
+https://nevabrok-app.vercel.app/auth/session,phishing,with_page,invented tenant on vercel.app with a sign-in page
+https://hebrilos.pages.dev/,phishing,bare_plain,invented name without meaning on pages.dev; bare address
+https://ivandrel.pages.dev/,phishing,bare_plain,invented name without meaning on pages.dev; bare address
+https://login-portal-support.pages.dev/,phishing,bare_telltale,tell-tale words in the tenant's name on pages.dev; bare address
+https://pruvenka-app.pages.dev/index.php?login=1,phishing,with_page,invented tenant on pages.dev with a sign-in page
+https://joskamie.web.app/,phishing,bare_plain,invented name without meaning on web.app; bare address
+https://kyrelune.web.app/,phishing,bare_plain,invented name without meaning on web.app; bare address
+https://password-reset-desk.web.app/,phishing,bare_telltale,tell-tale words in the tenant's name on web.app; bare address
+https://selduvar-app.web.app/portal/signin,phishing,with_page,invented tenant on web.app with a sign-in page
+https://lomatriz.firebaseapp.com/,phishing,bare_plain,invented name without meaning on firebaseapp.com; bare address
+https://nevabrok.firebaseapp.com/,phishing,bare_plain,invented name without meaning on firebaseapp.com; bare address
+https://billing-update-center.firebaseapp.com/,phishing,bare_telltale,tell-tale words in the tenant's name on firebaseapp.com; bare address
+https://umberlos-app.firebaseapp.com/webmail/login.html,phishing,with_page,invented tenant on firebaseapp.com with a sign-in page
+https://orlimeda.herokuapp.com/,phishing,bare_plain,invented name without meaning on herokuapp.com; bare address
+https://pruvenka.herokuapp.com/,phishing,bare_plain,invented name without meaning on herokuapp.com; bare address
+https://account-unlock-team.herokuapp.com/,phishing,bare_telltale,tell-tale words in the tenant's name on herokuapp.com; bare address
+https://wesmalin-app.herokuapp.com/verify/identity,phishing,with_page,invented tenant on herokuapp.com with a sign-in page
+https://rastomil.glitch.me/,phishing,bare_plain,invented name without meaning on glitch.me; bare address
+https://selduvar.glitch.me/,phishing,bare_plain,invented name without meaning on glitch.me; bare address
+https://confirm-identity-now.glitch.me/,phishing,bare_telltale,tell-tale words in the tenant's name on glitch.me; bare address
+https://zeblumar-app.glitch.me/login.php,phishing,with_page,invented tenant on glitch.me with a sign-in page
+https://tilbrane.tumblr.com/,phishing,bare_plain,invented name without meaning on tumblr.com; bare address
+https://umberlos.tumblr.com/,phishing,bare_plain,invented name without meaning on tumblr.com; bare address
+https://wallet-recover-help.tumblr.com/,phishing,bare_telltale,tell-tale words in the tenant's name on tumblr.com; bare address
+https://brenatol-app.tumblr.com/account/recover,phishing,with_page,invented tenant on tumblr.com with a sign-in page
+https://vandrico.godaddysites.com/,phishing,bare_plain,invented name without meaning on godaddysites.com; bare address
+https://wesmalin.godaddysites.com/,phishing,bare_plain,invented name without meaning on godaddysites.com; bare address
+https://secure-banking-alert.godaddysites.com/,phishing,bare_telltale,tell-tale words in the tenant's name on godaddysites.com; bare address
+https://delvorna-app.godaddysites.com/billing/confirm.html,phishing,with_page,invented tenant on godaddysites.com with a sign-in page
+https://yorvatek.webflow.io/,phishing,bare_plain,invented name without meaning on webflow.io; bare address
+https://zeblumar.webflow.io/,phishing,bare_plain,invented name without meaning on webflow.io; bare address
+https://update-payment-info.webflow.io/,phishing,bare_telltale,tell-tale words in the tenant's name on webflow.io; bare address
+https://farnuvel-app.webflow.io/user/signin,phishing,with_page,invented tenant on webflow.io with a sign-in page
+https://arkovien.square.site/,phishing,bare_plain,invented name without meaning on square.site; bare address
+https://brenatol.square.site/,phishing,bare_plain,invented name without meaning on square.site; bare address
+https://verify-mailbox-quota.square.site/,phishing,bare_telltale,tell-tale words in the tenant's name on square.site; bare address
+https://holvanti-app.square.site/sso/start,phishing,with_page,invented tenant on square.site with a sign-in page
+https://caldumir.azurewebsites.net/,phishing,bare_plain,invented name without meaning on azurewebsites.net; bare address
+https://delvorna.azurewebsites.net/,phishing,bare_plain,invented name without meaning on azurewebsites.net; bare address
+https://suspended-account-fix.azurewebsites.net/,phishing,bare_telltale,tell-tale words in the tenant's name on azurewebsites.net; bare address
+https://jandovir-app.azurewebsites.net/password/reset,phishing,with_page,invented tenant on azurewebsites.net with a sign-in page
+https://elbristo.workers.dev/,phishing,bare_plain,invented name without meaning on workers.dev; bare address
+https://farnuvel.workers.dev/,phishing,bare_plain,invented name without meaning on workers.dev; bare address
+https://invoice-view-secure.workers.dev/,phishing,bare_telltale,tell-tale words in the tenant's name on workers.dev; bare address
+https://lestamir-app.workers.dev/client/login.aspx,phishing,with_page,invented tenant on workers.dev with a sign-in page
+https://gristamo.repl.co/,phishing,bare_plain,invented name without meaning on repl.co; bare address
+https://holvanti.repl.co/,phishing,bare_plain,invented name without meaning on repl.co; bare address
+https://logon-office-portal.repl.co/,phishing,bare_telltale,tell-tale words in the tenant's name on repl.co; bare address
+https://tembruka-app.repl.co/auth/login?next=home,phishing,with_page,invented tenant on repl.co with a sign-in page
+https://istremal.webnode.page/,phishing,bare_plain,invented name without meaning on webnode.page; bare address
+https://jandovir.webnode.page/,phishing,bare_plain,invented name without meaning on webnode.page; bare address
+https://authenticate-device.webnode.page/,phishing,bare_telltale,tell-tale words in the tenant's name on webnode.page; bare address
+https://sidramo-app.webnode.page/secure-login,phishing,with_page,invented tenant on webnode.page with a sign-in page
+https://kolbrune.jimdosite.com/,phishing,bare_plain,invented name without meaning on jimdosite.com; bare address
+https://lestamir.jimdosite.com/,phishing,bare_plain,invented name without meaning on jimdosite.com; bare address
+https://credential-check-desk.jimdosite.com/,phishing,bare_telltale,tell-tale words in the tenant's name on jimdosite.com; bare address
+https://belmarix-app.jimdosite.com/customer/account,phishing,with_page,invented tenant on jimdosite.com with a sign-in page

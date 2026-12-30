@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "requested_rows": 12000,
+  "rows": 12000,
+  "scale": 1.0,
+  "limited_by": null,
+  "mix": {
+    "phishing": 0.3693253978135817,
+    "phishing_bare": 0.757400040455802,
+    "legitimate_bare": 0.8074310984758746,
+    "legitimate_deep_news": 0.8761533729751897
+  },
+  "targets": {
+    "phishing_bare": 3357,
+    "phishing_deep": 1075,
+    "legitimate_bare": 6111,
+    "legitimate_news": 1277,
+    "legitimate_mixed": 180
+  },
+  "available": {
+    "phishing_bare": 7763,
+    "phishing_deep": 13236,
+    "legitimate_bare": 8699,
+    "legitimate_news": 1849,
+    "legitimate_mixed": 7269
+  },
+  "phishing_pool_rows": 58809,
+  "phishing_pool_domains": 23880,
+  "phishing_rows_on_new_domains": 26722,
+  "distinct_domains": 11298,
+  "sha256": "add55e9cc2d715f849655fbf59f8a36550d7bb596e6ed6a48914ccbb6ceac493",
+  "excluded_domains_of_training_validation_and_the_v11_hold_out": 170350,
+  "excluded_domains_of_the_older_phishing_file": 220041
+}

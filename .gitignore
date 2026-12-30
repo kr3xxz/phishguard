@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Data is downloaded and rebuilt by `phishguard data`; never commit it
+data/raw/
+data/processed/
+# The list of widely used domains is derived from the Tranco list, which contains data under
+# CC BY-NC and CC BY-SA terms: it is rebuilt by `phishguard data` and not shipped
+data/reference/
+
+# The trained model is a build product (models/metadata.json stays tracked)
+models/*.joblib
+models/archive/*.joblib
+
+# Scratch space for the fresh-clone test, pytest temporary files and temporary tools
+scratch/
+
+# Tool caches kept inside the project (matplotlib font cache)
+.cache/
+
+# Hand-over notes and records of earlier work sessions stay on this machine; the helper scripts in
+# docs/handover/tools/ belong to the project
+docs/handover/*
+!docs/handover/tools/
+docs/handover/tools/handover_*
+
+# CERT Polska's warning list may be used as a block list, but it is not ours to publish again
+# (scripts/build_certpl_snapshot.py)
+bundled/cert_polska_warning_list_*.csv.gz

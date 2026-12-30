@@ -1,0 +1,79 @@
+{
+ "rows": {
+  "base (1.7)": {
+   "validation recall": 0.6947609736363023,
+   "validation fpr": 0.0039090262970859985,
+   "test recall": 0.7059939301972686,
+   "test fpr": 0.0025348542458808617,
+   "EFG phishing High": 0.5567473352550781,
+   "G endings High": 0.21205007824726135,
+   "G endings M/H": 0.5054773082942097,
+   "G pages High": 0.0265,
+   "older High": 0.737514017079272
+  },
+  "C1 listed": {
+   "validation recall": 0.6966489110646619,
+   "validation fpr": 0.0039090262970859985,
+   "test recall": 0.7064997470915528,
+   "test fpr": 0.0025744613434727504,
+   "EFG phishing High": 0.5567473352550781,
+   "G endings High": 0.21205007824726135,
+   "G endings M/H": 0.5054773082942097,
+   "G pages High": 0.0265,
+   "older High": 0.738074700250151
+  },
+  "C2 July-November": {
+   "validation recall": 0.6940192839323039,
+   "validation fpr": 0.003830056068862039,
+   "test recall": 0.704855842185129,
+   "test fpr": 0.002376425855513308,
+   "EFG phishing High": 0.5555406583093115,
+   "G endings High": 0.09624413145539906,
+   "G endings M/H": 0.34194053208137715,
+   "G pages High": 0.021333333333333333,
+   "older High": 0.736694557060295
+  },
+  "C1+C2": {
+   "validation recall": 0.6959072213606635,
+   "validation fpr": 0.003830056068862039,
+   "test recall": 0.7053616590794133,
+   "test fpr": 0.0024160329531051966,
+   "EFG phishing High": 0.5555406583093115,
+   "G endings High": 0.09624413145539906,
+   "G endings M/H": 0.34194053208137715,
+   "G pages High": 0.021333333333333333,
+   "older High": 0.738074700250151
+  }
+ },
+ "sizes": {
+  "validation": 40157,
+  "test": 41064,
+  "EFG phishing": 14917,
+  "G endings": 1278,
+  "G pages": 6000,
+  "older": 23186
+ },
+ "conditions": {
+  "C1 listed": {
+   "a validation recall >= 1.7": true,
+   "b test recall >= 1.7": true,
+   "c December phishing High at most 0.3 points below 1.7": true,
+   "d G endings High not above 1.7": true,
+   "e older phishing High at most 0.2 points below 1.7": true
+  },
+  "C2 July-November": {
+   "a validation recall >= 1.7": false,
+   "b test recall >= 1.7": false,
+   "c December phishing High at most 0.3 points below 1.7": true,
+   "d G endings High not above 1.7": true,
+   "e older phishing High at most 0.2 points below 1.7": true
+  },
+  "C1+C2": {
+   "a validation recall >= 1.7": true,
+   "b test recall >= 1.7": false,
+   "c December phishing High at most 0.3 points below 1.7": true,
+   "d G endings High not above 1.7": true,
+   "e older phishing High at most 0.2 points below 1.7": true
+  }
+ }
+}

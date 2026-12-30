@@ -1,0 +1,129 @@
+url,label,category,note
+https://wikipedіa.org/,phishing,foreign_letter,'wikipedia' with a letter of another alphabet (written spelling); bare address
+https://wikipedіa.org/login,phishing,foreign_letter,'wikipedia' with a letter of another alphabet (written spelling); sign-in path
+https://xn--bking-jyea.com/,phishing,foreign_letter,'booking' with a letter of another alphabet (wire spelling); bare address
+https://xn--bking-jyea.com/signin,phishing,foreign_letter,'booking' with a letter of another alphabet (wire spelling); sign-in path
+https://wаlmart.com/,phishing,foreign_letter,'walmart' with a letter of another alphabet (written spelling); bare address
+https://wаlmart.com/account/login,phishing,foreign_letter,'walmart' with a letter of another alphabet (written spelling); sign-in path
+https://xn--alibba-6nf.com/,phishing,foreign_letter,'alibaba' with a letter of another alphabet (wire spelling); bare address
+https://xn--alibba-6nf.com/konto/anmelden,phishing,foreign_letter,'alibaba' with a letter of another alphabet (wire spelling); sign-in path
+https://zalаndo.de/,phishing,foreign_letter,'zalando' with a letter of another alphabet (written spelling); bare address
+https://zalаndo.de/secure/login.php,phishing,foreign_letter,'zalando' with a letter of another alphabet (written spelling); sign-in path
+https://xn--rddit-zwe.com/,phishing,foreign_letter,'reddit' with a letter of another alphabet (wire spelling); bare address
+https://xn--rddit-zwe.com/auth,phishing,foreign_letter,'reddit' with a letter of another alphabet (wire spelling); sign-in path
+https://pintеrest.com/,phishing,foreign_letter,'pinterest' with a letter of another alphabet (written spelling); bare address
+https://pintеrest.com/login,phishing,foreign_letter,'pinterest' with a letter of another alphabet (written spelling); sign-in path
+https://xn--sprkasse-26g.de/,phishing,foreign_letter,'sparkasse' with a letter of another alphabet (wire spelling); bare address
+https://xn--sprkasse-26g.de/signin,phishing,foreign_letter,'sparkasse' with a letter of another alphabet (wire spelling); sign-in path
+https://cоmmerzbank.de/,phishing,foreign_letter,'commerzbank' with a letter of another alphabet (written spelling); bare address
+https://cоmmerzbank.de/account/login,phishing,foreign_letter,'commerzbank' with a letter of another alphabet (written spelling); sign-in path
+https://xn--rbobank-2fg.nl/,phishing,foreign_letter,'rabobank' with a letter of another alphabet (wire spelling); bare address
+https://xn--rbobank-2fg.nl/konto/anmelden,phishing,foreign_letter,'rabobank' with a letter of another alphabet (wire spelling); sign-in path
+https://yаndex.ru/,phishing,foreign_letter,'yandex' with a letter of another alphabet (written spelling); bare address
+https://yаndex.ru/secure/login.php,phishing,foreign_letter,'yandex' with a letter of another alphabet (written spelling); sign-in path
+https://xn--lufthnsa-i9f.com/,phishing,foreign_letter,'lufthansa' with a letter of another alphabet (wire spelling); bare address
+https://xn--lufthnsa-i9f.com/auth,phishing,foreign_letter,'lufthansa' with a letter of another alphabet (wire spelling); sign-in path
+https://expеdia.com/,phishing,foreign_letter,'expedia' with a letter of another alphabet (written spelling); bare address
+https://expеdia.com/login,phishing,foreign_letter,'expedia' with a letter of another alphabet (written spelling); sign-in path
+https://xn--vodfone-4fg.de/,phishing,foreign_letter,'vodafone' with a letter of another alphabet (wire spelling); bare address
+https://xn--vodfone-4fg.de/signin,phishing,foreign_letter,'vodafone' with a letter of another alphabet (wire spelling); sign-in path
+https://b00king.com/,phishing,digit_swap,'booking' with a digit in place of a letter; bare address
+https://b00king.com/login,phishing,digit_swap,'booking' with a digit in place of a letter; sign-in path
+https://wa1mart.com/,phishing,digit_swap,'walmart' with a digit in place of a letter; bare address
+https://wa1mart.com/signin,phishing,digit_swap,'walmart' with a digit in place of a letter; sign-in path
+https://a1iexpress.com/,phishing,digit_swap,'aliexpress' with a digit in place of a letter; bare address
+https://a1iexpress.com/account/login,phishing,digit_swap,'aliexpress' with a digit in place of a letter; sign-in path
+https://za1ando.de/,phishing,digit_swap,'zalando' with a digit in place of a letter; bare address
+https://za1ando.de/konto/anmelden,phishing,digit_swap,'zalando' with a digit in place of a letter; sign-in path
+https://c1oudflare.com/,phishing,digit_swap,'cloudflare' with a digit in place of a letter; bare address
+https://c1oudflare.com/secure/login.php,phishing,digit_swap,'cloudflare' with a digit in place of a letter; sign-in path
+https://k1arna.com/,phishing,digit_swap,'klarna' with a digit in place of a letter; bare address
+https://k1arna.com/auth,phishing,digit_swap,'klarna' with a digit in place of a letter; sign-in path
+https://p0stbank.de/,phishing,digit_swap,'postbank' with a digit in place of a letter; bare address
+https://p0stbank.de/login,phishing,digit_swap,'postbank' with a digit in place of a letter; sign-in path
+https://n0rdea.com/,phishing,digit_swap,'nordea' with a digit in place of a letter; bare address
+https://n0rdea.com/signin,phishing,digit_swap,'nordea' with a digit in place of a letter; sign-in path
+https://sh0pee.com/,phishing,digit_swap,'shopee' with a digit in place of a letter; bare address
+https://sh0pee.com/account/login,phishing,digit_swap,'shopee' with a digit in place of a letter; sign-in path
+https://f1ipkart.com/,phishing,digit_swap,'flipkart' with a digit in place of a letter; bare address
+https://f1ipkart.com/konto/anmelden,phishing,digit_swap,'flipkart' with a digit in place of a letter; sign-in path
+https://te1ekom.de/,phishing,digit_swap,'telekom' with a digit in place of a letter; bare address
+https://te1ekom.de/secure/login.php,phishing,digit_swap,'telekom' with a digit in place of a letter; sign-in path
+https://carref0ur.fr/,phishing,digit_swap,'carrefour' with a digit in place of a letter; bare address
+https://carref0ur.fr/auth,phishing,digit_swap,'carrefour' with a digit in place of a letter; sign-in path
+https://vvalmart.com/,phishing,letter_pair,'walmart' with two letters in place of one; bare address
+https://vvalmart.com/login,phishing,letter_pair,'walmart' with two letters in place of one; sign-in path
+https://sarnsung.com/,phishing,letter_pair,'samsung' with two letters in place of one; bare address
+https://sarnsung.com/signin,phishing,letter_pair,'samsung' with two letters in place of one; sign-in path
+https://cornmerzbank.de/,phishing,letter_pair,'commerzbank' with two letters in place of one; bare address
+https://cornmerzbank.de/account/login,phishing,letter_pair,'commerzbank' with two letters in place of one; sign-in path
+https://rnailchimp.com/,phishing,letter_pair,'mailchimp' with two letters in place of one; bare address
+https://rnailchimp.com/konto/anmelden,phishing,letter_pair,'mailchimp' with two letters in place of one; sign-in path
+https://vvestpac.com.au/,phishing,letter_pair,'westpac' with two letters in place of one; bare address
+https://vvestpac.com.au/secure/login.php,phishing,letter_pair,'westpac' with two letters in place of one; sign-in path
+https://svvedbank.se/,phishing,letter_pair,'swedbank' with two letters in place of one; bare address
+https://svvedbank.se/auth,phishing,letter_pair,'swedbank' with two letters in place of one; sign-in path
+https://ernirates.com/,phishing,letter_pair,'emirates' with two letters in place of one; bare address
+https://ernirates.com/login,phishing,letter_pair,'emirates' with two letters in place of one; sign-in path
+https://tvvitch.tv/,phishing,letter_pair,'twitch' with two letters in place of one; bare address
+https://tvvitch.tv/signin,phishing,letter_pair,'twitch' with two letters in place of one; sign-in path
+https://rnoneygram.com/,phishing,letter_pair,'moneygram' with two letters in place of one; bare address
+https://rnoneygram.com/account/login,phishing,letter_pair,'moneygram' with two letters in place of one; sign-in path
+https://vvikipedia.org/,phishing,letter_pair,'wikipedia' with two letters in place of one; bare address
+https://vvikipedia.org/konto/anmelden,phishing,letter_pair,'wikipedia' with two letters in place of one; sign-in path
+https://wikipedai.org/,phishing,typo,'wikipedia' with one typing error; bare address
+https://wikipedai.org/login,phishing,typo,'wikipedia' with one typing error; sign-in path
+https://bookinng.com/,phishing,typo,'booking' with one typing error; bare address
+https://bookinng.com/signin,phishing,typo,'booking' with one typing error; sign-in path
+https://wallmart.com/,phishing,typo,'walmart' with one typing error; bare address
+https://wallmart.com/account/login,phishing,typo,'walmart' with one typing error; sign-in path
+https://aliexpres.com/,phishing,typo,'aliexpress' with one typing error; bare address
+https://aliexpres.com/konto/anmelden,phishing,typo,'aliexpress' with one typing error; sign-in path
+https://zalanddo.de/,phishing,typo,'zalando' with one typing error; bare address
+https://zalanddo.de/secure/login.php,phishing,typo,'zalando' with one typing error; sign-in path
+https://alegro.pl/,phishing,typo,'allegro' with one typing error; bare address
+https://alegro.pl/auth,phishing,typo,'allegro' with one typing error; sign-in path
+https://rakutten.co.jp/,phishing,typo,'rakuten' with one typing error; bare address
+https://rakutten.co.jp/login,phishing,typo,'rakuten' with one typing error; sign-in path
+https://samsumg.com/,phishing,typo,'samsung' with one typing error; bare address
+https://samsumg.com/signin,phishing,typo,'samsung' with one typing error; sign-in path
+https://cloudfalre.com/,phishing,typo,'cloudflare' with one typing error; bare address
+https://cloudfalre.com/account/login,phishing,typo,'cloudflare' with one typing error; sign-in path
+https://pintrest.com/,phishing,typo,'pinterest' with one typing error; bare address
+https://pintrest.com/konto/anmelden,phishing,typo,'pinterest' with one typing error; sign-in path
+https://sparkase.de/,phishing,typo,'sparkasse' with one typing error; bare address
+https://sparkase.de/secure/login.php,phishing,typo,'sparkasse' with one typing error; sign-in path
+https://unicredti.it/,phishing,typo,'unicredit' with one typing error; bare address
+https://unicredti.it/auth,phishing,typo,'unicredit' with one typing error; sign-in path
+https://scotiabnak.com/,phishing,typo,'scotiabank' with one typing error; bare address
+https://scotiabnak.com/login,phishing,typo,'scotiabank' with one typing error; sign-in path
+https://hostingerr.com/,phishing,typo,'hostinger' with one typing error; bare address
+https://hostingerr.com/signin,phishing,typo,'hostinger' with one typing error; sign-in path
+https://swisscomm.ch/,phishing,typo,'swisscom' with one typing error; bare address
+https://swisscomm.ch/account/login,phishing,typo,'swisscom' with one typing error; sign-in path
+https://mediamarkkt.de/,phishing,typo,'mediamarkt' with one typing error; bare address
+https://mediamarkkt.de/konto/anmelden,phishing,typo,'mediamarkt' with one typing error; sign-in path
+https://trivaggo.com/,phishing,typo,'trivago' with one typing error; bare address
+https://trivaggo.com/secure/login.php,phishing,typo,'trivago' with one typing error; sign-in path
+https://ryanairr.com/,phishing,typo,'ryanair' with one typing error; bare address
+https://ryanairr.com/auth,phishing,typo,'ryanair' with one typing error; sign-in path
+https://deliverooo.co.uk/,phishing,typo,'deliveroo' with one typing error; bare address
+https://deliverooo.co.uk/login,phishing,typo,'deliveroo' with one typing error; sign-in path
+https://payoneeer.com/,phishing,typo,'payoneer' with one typing error; bare address
+https://payoneeer.com/signin,phishing,typo,'payoneer' with one typing error; sign-in path
+https://nordwаld-kredit.de/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://nordwаld-kredit.de/login,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://xn--min-kundenportal-8fn.de/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://xn--min-kundenportal-8fn.de/signin,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://clientе-espace.fr/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://clientе-espace.fr/account/login,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://xn--banc-digital-net-pkn.es/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://xn--banc-digital-net-pkn.es/konto/anmelden,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://sеrvizio-clienti.it/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://sеrvizio-clienti.it/secure/login.php,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://xn--kundnservice-online-orp.at/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://xn--kundnservice-online-orp.at/auth,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://myаccess-portal.com/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://myаccess-portal.com/login,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path
+https://xn--hlpdesk-center-0vl.net/,phishing,mixed_alphabet,made-up name with one letter of another alphabet; bare address
+https://xn--hlpdesk-center-0vl.net/signin,phishing,mixed_alphabet,made-up name with one letter of another alphabet; sign-in path

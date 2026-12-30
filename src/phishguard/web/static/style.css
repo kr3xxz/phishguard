@@ -1,0 +1,1345 @@
+/* PhishGuard: the one stylesheet of the local page.
+
+   Nothing is loaded from anywhere: no font, no image, no other sheet. The page has no script, so
+   everything that moves is CSS, plays once and ends. Where something is drawn for a result (the
+   meter, the bars of the reasons) is written by the server as attributes of inline SVG; this file
+   only says how it looks and how it arrives. Every animation starts from a state it names and ends
+   in the plain style of the element, so a browser that plays none of them shows the finished page.
+   The last block switches all motion off for readers who asked their system for less of it.
+
+   Colours: text is at least 4.5 to 1 against what it stands on and marks at least 3 to 1, in both
+   themes (tests/test_web_v131.py measures it). The three risk colours were chosen so that readers
+   who see colours differently can tell them apart, and they are never the only sign: a level
+   always has its name and its own icon, and text never wears a risk colour. */
+
+:root {
+  color-scheme: light dark;
+
+  --page: #f4f5fa;
+  --surface: #ffffff;
+  --inset: #f3f4f9;
+  --ink: #151726;
+  --ink-2: #565b70;
+  --line: #e1e4ee;
+  --edge: #80859d;
+  --accent: #6a4ce2;
+  --accent-strong: #5a3ccf;
+  --on-accent: #ffffff;
+  --accent-wash: #efecfd;
+  --low: #00947a;
+  --medium: #c58700;
+  --high: #d93a3b;
+  --on-status: #ffffff;
+  --low-wash: #d2efe8;
+  --medium-wash: #f6e6bf;
+  --high-wash: #f9d9d9;
+
+  --ring: rgb(106 76 226 / 0.28);
+  --glow: rgb(106 76 226 / 0.14);
+  --veil: rgb(21 23 38 / 0.08);
+  --pulse: rgb(217 58 59 / 0.42);
+  --shadow-1: 0 1px 2px rgb(21 23 38 / 0.05), 0 6px 20px rgb(21 23 38 / 0.06);
+  --shadow-2: 0 2px 6px rgb(21 23 38 / 0.05), 0 18px 44px rgb(21 23 38 / 0.1);
+
+  --font: system-ui, -apple-system, "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
+  --radius: 18px;
+  --radius-s: 12px;
+  --gutter: clamp(1rem, 4vw, 4rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0c0e16;
+    --surface: #161925;
+    --inset: #1f2333;
+    --ink: #eceef7;
+    --ink-2: #a4a9bd;
+    --line: #2b3045;
+    --edge: #6c7290;
+    --accent: #9887ef;
+    --accent-strong: #ab9df3;
+    --on-accent: #0e0b1f;
+    --accent-wash: #272143;
+    --low: #00a386;
+    --medium: #cf9000;
+    --high: #e5484d;
+    --on-status: #0c0e16;
+    --low-wash: #15443b;
+    --medium-wash: #4b3c12;
+    --high-wash: #56272a;
+
+    --ring: rgb(152 135 239 / 0.36);
+    --glow: rgb(152 135 239 / 0.16);
+    --veil: rgb(236 238 247 / 0.1);
+    --pulse: rgb(229 72 77 / 0.5);
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 20px rgb(0 0 0 / 0.25);
+    --shadow-2: 0 2px 6px rgb(0 0 0 / 0.4), 0 18px 44px rgb(0 0 0 / 0.4);
+  }
+}
+
+/* ------------------------------------------------------------------------------------------------
+   the page
+   ------------------------------------------------------------------------------------------------ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+/* a soft light behind the top of the page */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  height: 26rem;
+  background: radial-gradient(ellipse 70% 100% at 50% 0%, var(--glow), transparent 72%);
+  pointer-events: none;
+}
+
+.top,
+main,
+.foot {
+  width: min(100% - 2rem, 44rem);
+  margin-inline: auto;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* there for a screen reader, not shown: this wins over whatever else the element is */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+
+.icon {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ------------------------------------------------------------------------------------------------
+   top line and headline
+   ------------------------------------------------------------------------------------------------ */
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.15rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.mark {
+  width: 1.9rem;
+  height: 1.9rem;
+}
+
+.mark-tile {
+  fill: var(--accent);
+}
+
+.mark-shield {
+  fill: var(--on-accent);
+}
+
+.mark-check {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem 0.3rem 0.55rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.badge .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.hero {
+  padding: clamp(2rem, 7vw, 3.75rem) 0 1.6rem;
+}
+
+h1 {
+  max-width: 14em;
+  font-size: clamp(2rem, 1.25rem + 3.4vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+h1 .accent {
+  color: var(--accent);
+}
+
+.lead {
+  max-width: 34rem;
+  margin-top: 0.85rem;
+  color: var(--ink-2);
+  font-size: clamp(1.02rem, 0.97rem + 0.3vw, 1.15rem);
+  text-wrap: pretty;
+}
+
+/* ------------------------------------------------------------------------------------------------
+   the form
+   ------------------------------------------------------------------------------------------------ */
+
+/* after a check the headline is not shown, and the form moves up to make room for the result */
+.has-result .check {
+  margin-top: 1.9rem;
+}
+
+.check label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.4rem 0.4rem 0.95rem;
+  border: 1.5px solid var(--edge);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-1);
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.field:focus-within {
+  border-color: var(--accent);
+  box-shadow:
+    0 0 0 4px var(--ring),
+    var(--shadow-1);
+}
+
+.field-icon {
+  color: var(--ink-2);
+  transition: color 0.18s ease;
+}
+
+.field:focus-within .field-icon {
+  color: var(--accent);
+}
+
+.field input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0;
+  border: 0;
+  outline: 0; /* the field shows the focus, as a ring around the whole of it */
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 1rem;
+}
+
+.field input::placeholder {
+  color: var(--ink-2);
+  opacity: 1;
+}
+
+.primary {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.72rem 1.15rem;
+  border: 0;
+  border-radius: 11px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.2s var(--ease-out),
+    box-shadow 0.2s ease;
+}
+
+.primary .icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  transition: transform 0.25s var(--ease-out);
+}
+
+.primary:hover {
+  background: var(--accent-strong);
+  box-shadow: 0 6px 16px var(--ring);
+  transform: translateY(-1px);
+}
+
+.primary:hover .icon {
+  transform: translateX(3px);
+}
+
+.primary:active {
+  box-shadow: none;
+  transform: translateY(0) scale(0.97);
+}
+
+/* ------------------------------------------------------------------------------------------------
+   examples
+   ------------------------------------------------------------------------------------------------ */
+
+.examples {
+  margin-top: 1.25rem;
+}
+
+.examples h2 {
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+
+.chip {
+  padding: 0.42rem 0.85rem;
+  border: 1px solid var(--edge);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.2s var(--ease-out);
+}
+
+.chip:hover {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  transform: translateY(-1px);
+}
+
+.chip:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.chip[aria-current="true"] {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+/* ------------------------------------------------------------------------------------------------
+   the result
+   ------------------------------------------------------------------------------------------------ */
+
+.card {
+  --status: var(--ink-2);
+  --status-wash: var(--inset);
+  position: relative;
+  margin-top: 1.6rem;
+  padding: clamp(1.15rem, 4.5vw, 1.9rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+  overflow: hidden;
+}
+
+/* a line in the colour of the level along the top edge */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: var(--status);
+}
+
+.risk-low {
+  --status: var(--low);
+  --status-wash: var(--low-wash);
+}
+
+.risk-medium {
+  --status: var(--medium);
+  --status-wash: var(--medium-wash);
+}
+
+.risk-high {
+  --status: var(--high);
+  --status-wash: var(--high-wash);
+}
+
+.verdict {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.verdict-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 15px;
+  background: var(--status);
+  color: var(--on-status);
+}
+
+.verdict-icon .icon {
+  width: 1.7rem;
+  height: 1.7rem;
+}
+
+.risk-error .verdict-icon {
+  color: var(--surface);
+}
+
+.level {
+  color: var(--ink-2);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.verdict h2 {
+  margin-top: 0.1rem;
+  font-size: clamp(1.25rem, 1.05rem + 1vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+
+/* the verdict takes the focus after a check, so that a screen reader starts there; it is not a control */
+.verdict h2:focus {
+  outline: 0;
+}
+
+.message {
+  margin-top: 1rem;
+}
+
+.address {
+  margin-top: 1.2rem;
+}
+
+.caption {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--ink-2);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.address code {
+  display: block;
+  max-height: 7.6rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--inset);
+  font-family: var(--mono);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+/* the probability: one number, and a meter that is cut where the levels change */
+
+.probability {
+  margin-top: 1.5rem;
+}
+
+.stat-label {
+  display: block;
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.stat-value {
+  display: block;
+  font-size: clamp(2.5rem, 1.8rem + 3.2vw, 3.1rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+.gauge {
+  display: block;
+  margin-top: 0.35rem;
+  overflow: visible;
+}
+
+.gauge-track {
+  fill: var(--status-wash);
+}
+
+.gauge-fill {
+  fill: var(--status);
+}
+
+.gauge-cut {
+  stroke: var(--surface);
+  stroke-width: 2px;
+}
+
+.gauge-marker {
+  fill: var(--status);
+  stroke: var(--surface);
+  stroke-width: 2.5px;
+}
+
+.zone-name,
+.tick-label {
+  fill: var(--ink-2);
+  font-size: 0.74rem;
+}
+
+.zone-name {
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.zone-name.is-active {
+  fill: var(--ink);
+  font-weight: 700;
+}
+
+.tick-label {
+  font-variant-numeric: tabular-nums;
+}
+
+.zone {
+  fill: transparent;
+  transition: fill 0.15s ease;
+}
+
+.zone:hover {
+  fill: var(--veil);
+}
+
+/* the reasons: a sentence each, and a bar that points the way the reason pulls */
+
+.why {
+  margin-top: 1.7rem;
+}
+
+.why-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0 0.6rem;
+}
+
+.why h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+.why-key {
+  display: flex;
+  justify-content: space-between;
+  width: 9rem;
+  color: var(--ink-2);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.reasons {
+  position: relative;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+/* the line that all bars start from: one line down the list, in the middle of the column of bars */
+.reasons::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 5.1rem; /* the padding of a row (0.6rem) and half of its column of bars (9rem) */
+  bottom: 0;
+  width: 1px;
+  background: var(--edge);
+}
+
+.reason {
+  --pull: var(--high);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 9rem;
+  align-items: center;
+  gap: 0.2rem 1rem;
+  padding: 0.8rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+  transition: background-color 0.15s ease;
+}
+
+.reason.decreases {
+  --pull: var(--low);
+}
+
+.reason:hover {
+  background: var(--inset);
+}
+
+.direction {
+  display: inline-flex;
+  grid-column: 1;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--ink-2);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.direction .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--pull);
+  stroke-width: 2.6;
+}
+
+.reason-text {
+  grid-column: 1;
+  overflow-wrap: anywhere;
+}
+
+.strength {
+  display: block;
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  overflow: visible;
+}
+
+.strength-fill {
+  fill: var(--pull);
+}
+
+/* on a wide screen the list draws the line; on a narrow one every bar has its own piece of it */
+.strength-axis {
+  display: none;
+  stroke: var(--edge);
+  stroke-width: 1px;
+}
+
+.why-note,
+.note {
+  color: var(--ink-2);
+  font-size: 0.85rem;
+}
+
+.why-note {
+  max-width: 44rem;
+  margin-top: 0.7rem;
+  padding: 0 0.6rem;
+}
+
+.note {
+  margin-top: 1.3rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: var(--radius-s);
+  background: var(--inset);
+}
+
+/* ------------------------------------------------------------------------------------------------
+   how it works (first visit), and the line at the foot
+   ------------------------------------------------------------------------------------------------ */
+
+.how {
+  margin-top: 2.6rem;
+}
+
+.how h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  padding: 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition:
+    border-color 0.2s ease,
+    transform 0.25s var(--ease-out),
+    box-shadow 0.25s ease;
+}
+
+.steps li:hover {
+  border-color: var(--edge);
+  box-shadow: var(--shadow-1);
+  transform: translateY(-2px);
+}
+
+.step-icon {
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 11px;
+  background: var(--accent-wash);
+  color: var(--accent);
+}
+
+.steps h3 {
+  margin-top: 0.8rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.steps p {
+  margin-top: 0.3rem;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
+
+.foot {
+  margin-top: 2.6rem;
+  padding: 1.1rem 0 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.disclaimer {
+  max-width: 44rem; /* the length of a line that the page of 1.3.1 had, however wide the window */
+  color: var(--ink-2);
+  font-size: 0.85rem;
+}
+
+/* ------------------------------------------------------------------------------------------------
+   motion: how things arrive. Each plays once.
+   ------------------------------------------------------------------------------------------------ */
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.985);
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+/* the outline of an icon is drawn; the shapes carry pathLength 1, so one dash is the whole of it */
+@keyframes draw {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* the meter fills up to the probability and its marker travels with the end of the fill */
+@keyframes fill {
+  from {
+    width: 0;
+  }
+}
+
+@keyframes travel {
+  from {
+    cx: 0;
+  }
+}
+
+/* a bar that points left grows away from the middle, like one that points right */
+@keyframes fill-left {
+  from {
+    x: 50%;
+    width: 0;
+  }
+}
+
+/* High risk: one ring that widens and is gone. It does not repeat and nothing flashes. */
+@keyframes ring {
+  from {
+    box-shadow:
+      0 0 0 0 var(--pulse),
+      var(--shadow-2);
+  }
+
+  to {
+    box-shadow:
+      0 0 0 1.2rem transparent,
+      var(--shadow-2);
+  }
+}
+
+/* the first visit: the page builds from the top */
+.is-fresh .top {
+  animation: fade 0.7s ease-out backwards;
+}
+
+.is-fresh .hero {
+  animation: rise 0.8s var(--ease-out) 0.05s backwards;
+}
+
+.is-fresh .check {
+  animation: rise 0.8s var(--ease-out) 0.16s backwards;
+}
+
+.is-fresh .examples {
+  animation: rise 0.8s var(--ease-out) 0.27s backwards;
+}
+
+.is-fresh .how h2 {
+  animation: fade 0.8s ease-out 0.4s backwards;
+}
+
+.is-fresh .steps li {
+  animation: rise 0.8s var(--ease-out) 0.42s backwards;
+}
+
+.is-fresh .steps li:nth-child(2) {
+  animation-delay: 0.5s;
+}
+
+.is-fresh .steps li:nth-child(3) {
+  animation-delay: 0.58s;
+}
+
+.is-fresh .foot {
+  animation: fade 0.9s ease-out 0.6s backwards;
+}
+
+/* a result: the page around it stands still, the card arrives and then explains itself in order */
+.card {
+  animation: card-in 0.65s var(--ease-out) backwards;
+}
+
+.risk-high {
+  animation:
+    card-in 0.65s var(--ease-out) backwards,
+    ring 1.3s ease-out 0.5s backwards;
+}
+
+.verdict-icon {
+  animation: pop 0.55s var(--ease-spring) 0.18s backwards;
+}
+
+.verdict-icon :is(path, circle) {
+  animation: draw 0.75s var(--ease-out) 0.38s backwards;
+}
+
+.verdict-text {
+  animation: rise 0.6s var(--ease-out) 0.2s backwards;
+}
+
+.message,
+.address {
+  animation: rise 0.6s var(--ease-out) 0.28s backwards;
+}
+
+.probability {
+  animation: rise 0.6s var(--ease-out) 0.36s backwards;
+}
+
+.gauge-fill {
+  animation: fill 1.1s var(--ease-out) 0.55s backwards;
+}
+
+.gauge-marker {
+  animation: travel 1.1s var(--ease-out) 0.55s backwards;
+}
+
+/* The line that the bars start from is not animated: it is made anew whenever the window crosses the narrow
+   width, and an animation with a delay would then hide it again for a moment. It arrives with the card. */
+.why-head {
+  animation: fade 0.6s ease-out 0.5s backwards;
+}
+
+.reason {
+  animation: rise 0.55s var(--ease-out) 0.56s backwards;
+}
+
+.reason:nth-child(2) {
+  animation-delay: 0.63s;
+}
+
+.reason:nth-child(3) {
+  animation-delay: 0.7s;
+}
+
+.reason:nth-child(4) {
+  animation-delay: 0.77s;
+}
+
+.reason:nth-child(n + 5) {
+  animation-delay: 0.84s;
+}
+
+.strength-fill {
+  animation: fill 0.8s var(--ease-out) 0.8s backwards;
+}
+
+.decreases .strength-fill {
+  animation-name: fill-left;
+}
+
+.reason:nth-child(2) .strength-fill {
+  animation-delay: 0.87s;
+}
+
+.reason:nth-child(3) .strength-fill {
+  animation-delay: 0.94s;
+}
+
+.reason:nth-child(4) .strength-fill {
+  animation-delay: 1.01s;
+}
+
+.reason:nth-child(n + 5) .strength-fill {
+  animation-delay: 1.08s;
+}
+
+.why-note,
+.note {
+  animation: fade 0.7s ease-out 1.1s backwards;
+}
+
+/* ------------------------------------------------------------------------------------------------
+   narrow screens
+   ------------------------------------------------------------------------------------------------ */
+
+@media (max-width: 40rem) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .steps li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 0.85rem;
+  }
+
+  .step-icon {
+    grid-row: 1 / span 2;
+  }
+
+  .steps h3 {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 34rem) {
+  .badge {
+    padding: 0.3rem 0.6rem 0.3rem 0.5rem;
+  }
+
+  .field {
+    padding-left: 0.8rem;
+  }
+
+  .field-icon {
+    display: none;
+  }
+
+  /* the bar of a reason goes under its sentence, across the whole card */
+  .why-key {
+    width: 100%;
+  }
+
+  .reason {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .reasons::before {
+    display: none;
+  }
+
+  .strength {
+    grid-row: auto;
+    grid-column: 1;
+    margin-top: 0.35rem;
+  }
+
+  .strength-axis {
+    display: inline;
+  }
+}
+
+@media (pointer: coarse) {
+  .chip {
+    min-height: 2.75rem;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------------
+   a wide window: the page uses the screen. Nothing here applies under 68rem, so the column above
+   and the layout for a phone stay as they are. The order of the elements is never changed, only
+   where a block stands, and lines of text keep a length that can be read.
+   ------------------------------------------------------------------------------------------------ */
+
+@media (min-width: 68rem) {
+  /* the type grows a little with the screen; it never falls under the size the reader has set */
+  html {
+    font-size: clamp(100%, 87.5% + 0.2vw, 118.75%);
+  }
+
+  .top,
+  main,
+  .foot {
+    width: min(100% - 2 * var(--gutter), 110rem);
+  }
+
+  .top {
+    padding-top: 1.5rem;
+  }
+
+  body::before {
+    height: 36rem;
+  }
+
+  /* the first visit: the question on the left, how it works on the right, in the middle of the height */
+  .is-fresh main {
+    display: grid;
+    grid-template-columns: minmax(0, 13fr) minmax(0, 9fr);
+    align-content: center;
+    align-items: center;
+    column-gap: clamp(3rem, 6vw, 7rem);
+    padding-block: 2rem;
+  }
+
+  .hero {
+    padding-top: 0;
+  }
+
+  h1 {
+    font-size: clamp(3.1rem, 1.5rem + 2.3vw, 4.6rem);
+  }
+
+  .lead {
+    max-width: 36rem;
+    font-size: 1.2rem;
+  }
+
+  .is-fresh .check {
+    max-width: 52rem;
+  }
+
+  .is-fresh .field {
+    padding: 0.55rem 0.55rem 0.55rem 1.15rem;
+    border-radius: 18px;
+  }
+
+  .is-fresh .field input {
+    padding: 0.8rem 0;
+    font-size: 1.08rem;
+  }
+
+  .is-fresh .primary {
+    padding: 0.85rem 1.4rem;
+    border-radius: 13px;
+  }
+
+  /* four examples that do not fit in one row stand two and two, not three and one */
+  .is-fresh .examples {
+    container-type: inline-size;
+  }
+
+  @container (max-width: 44rem) {
+    .chips {
+      display: grid;
+      grid-template-columns: repeat(2, max-content);
+    }
+  }
+
+  .how {
+    justify-self: end;
+    width: 100%;
+    max-width: 40rem;
+    margin-top: 0;
+  }
+
+  /* the three steps under each other, each with its icon at the side */
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .steps li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 1rem;
+    padding: 1.15rem 1.25rem;
+  }
+
+  .step-icon {
+    grid-row: 1 / span 2;
+  }
+
+  .steps h3 {
+    margin-top: 0;
+  }
+
+  /* a result: the field across the top, and one card with the verdict on the left and the reasons on the right */
+  .card {
+    --split: clamp(2rem, 3.2vw, 3.75rem);
+    padding: clamp(1.6rem, 2.2vw, 2.4rem);
+  }
+
+  .card:not(.risk-error) {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: var(--split);
+  }
+
+  .summary {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .why {
+    grid-row: 1 / span 2;
+    grid-column: 2;
+    margin-top: 0;
+    padding-left: var(--split);
+    border-left: 1px solid var(--line);
+  }
+
+  /* the note stands under the summary; it holds nothing that can take the focus */
+  .note {
+    grid-row: 2;
+    grid-column: 1;
+    align-self: end;
+  }
+
+  .risk-error {
+    max-width: 48rem;
+  }
+
+  .foot {
+    margin-top: 2rem;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------------
+   paper, and systems that set their own colours
+   ------------------------------------------------------------------------------------------------ */
+
+@media print {
+  body::before,
+  .badge,
+  .check,
+  .examples,
+  .how {
+    display: none;
+  }
+
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .address code {
+    max-height: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .field,
+  .chip,
+  .primary,
+  .card,
+  .steps li,
+  .verdict-icon {
+    border: 1px solid CanvasText;
+  }
+
+  .field:focus-within {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .card::before {
+    background: CanvasText;
+  }
+
+  .verdict-icon {
+    background: Canvas;
+    color: CanvasText;
+  }
+
+  .mark-tile {
+    fill: CanvasText;
+  }
+
+  .mark-shield {
+    fill: Canvas;
+  }
+
+  .mark-check {
+    stroke: CanvasText;
+  }
+
+  .gauge-track {
+    fill: Canvas;
+    stroke: CanvasText;
+    stroke-width: 1px;
+  }
+
+  .gauge-fill,
+  .gauge-marker,
+  .strength-fill {
+    fill: Highlight;
+  }
+
+  .gauge-cut,
+  .gauge-marker {
+    stroke: Canvas;
+  }
+
+  .zone-name,
+  .tick-label {
+    fill: CanvasText;
+  }
+
+  .strength-axis {
+    stroke: CanvasText;
+  }
+
+  .reasons::before {
+    background: CanvasText;
+  }
+
+  .direction .icon {
+    color: CanvasText;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------------
+   less motion, for readers who asked for it: nothing moves, and everything is simply there
+   ------------------------------------------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

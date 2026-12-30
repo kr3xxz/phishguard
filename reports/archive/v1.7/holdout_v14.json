@@ -1,0 +1,37 @@
+{
+  "seed": 56,
+  "requested_rows": 12000,
+  "rows": 12000,
+  "scale": 1.0,
+  "limited_by": null,
+  "mix": {
+    "phishing": 0.3693253978135817,
+    "phishing_bare": 0.757400040455802,
+    "legitimate_bare": 0.8074310984758746,
+    "legitimate_deep_news": 0.8761533729751897
+  },
+  "targets": {
+    "phishing_bare": 3357,
+    "phishing_deep": 1075,
+    "legitimate_bare": 6111,
+    "legitimate_news": 1277,
+    "legitimate_mixed": 180
+  },
+  "available": {
+    "phishing_bare": 65608,
+    "phishing_deep": 222622,
+    "legitimate_bare": 34672,
+    "legitimate_news": 2814,
+    "legitimate_mixed": 27141
+  },
+  "phishing_pool_rows": 829871,
+  "phishing_pool_domains": 238294,
+  "phishing_rows_on_new_domains": 378219,
+  "distinct_domains": 11632,
+  "filename": "holdout_v14.csv",
+  "sha256": "d68c06c286fdf5fae4f2503787f8b68179e272ea2f490d0f560861f16bf7ab3e",
+  "source_limitation": "The legitimate pool is from the November 2026 Common Crawl material bundled for v1.3. News rows come from the pinned GDELT files already present in the project. Both pinned phishing files supply candidate URLs, with registered-domain exclusion applied to every existing table and set. It is not a later-month crawl.",
+  "bundle": "commoncrawl_CC-MAIN-2026-47_random_pages_v13.csv.gz",
+  "known_domains_excluded": 254232,
+  "older_phishing_domains_in_pool": 220041
+}

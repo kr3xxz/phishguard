@@ -1,0 +1,61 @@
+{
+  "model_version": "1.3",
+  "model_sha256": "459f814752cf091a0144d91423b4ae9de659adadfed6273d45e676ca2f0e1c7c",
+  "holdout_sha256": "d68c06c286fdf5fae4f2503787f8b68179e272ea2f490d0f560861f16bf7ab3e",
+  "calibration": {
+    "sigmoid": {
+      "log_loss": 0.2346929877158035,
+      "brier": 0.07053745608545506,
+      "pr_auc": 0.9446002899215159
+    },
+    "isotonic": {
+      "log_loss": 0.23484537891592394,
+      "brier": 0.07043763763810536,
+      "pr_auc": 0.9431852990694798
+    },
+    "decision": {
+      "default": "sigmoid",
+      "candidate": "isotonic",
+      "margin": 0.001,
+      "log_loss_improvement_isotonic": -0.0001523912001204497,
+      "pr_auc_change_isotonic": -0.0014149908520361132,
+      "isotonic_allowed": false,
+      "decision": "sigmoid"
+    }
+  },
+  "threshold_drift": {
+    "slices": {
+      "validation": {
+        "false_positives": 139,
+        "legitimate_rows": 25326,
+        "rate": 0.00548843086156519,
+        "wilson_95_low": 0.004650510217674207,
+        "wilson_95_high": 0.0064763442191721615
+      },
+      "v1.4 holdout": {
+        "false_positives": 103,
+        "legitimate_rows": 7568,
+        "rate": 0.013609936575052854,
+        "wilson_95_low": 0.011235304010594548,
+        "wilson_95_high": 0.016478094369695457
+      },
+      "source:commoncrawl": {
+        "false_positives": 100,
+        "legitimate_rows": 6291,
+        "rate": 0.015895724050230486,
+        "wilson_95_low": 0.01308735869299352,
+        "wilson_95_high": 0.019294943570562256
+      },
+      "source:gdelt_2026": {
+        "false_positives": 3,
+        "legitimate_rows": 1277,
+        "rate": 0.0023492560689115116,
+        "wilson_95_low": 0.0007992736705903945,
+        "wilson_95_high": 0.0068843149210495325
+      }
+    },
+    "month_status": "NOT VERIFIED",
+    "month_reason": "No later pinned crawl month is present. The v1.4 Common Crawl pool is November 2026."
+  },
+  "source_limitation": "The legitimate pool is from the November 2026 Common Crawl material bundled for v1.3. News rows come from the pinned GDELT files already present in the project. Both pinned phishing files supply candidate URLs, with registered-domain exclusion applied to every existing table and set. It is not a later-month crawl."
+}

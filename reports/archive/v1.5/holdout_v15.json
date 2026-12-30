@@ -1,0 +1,67 @@
+{
+  "files": {
+    "holdout_v15.csv": {
+      "rows": 10723,
+      "phishing": 4432,
+      "sha256": "1f9e5b26435c4c9a8ece1f30f7f079674051e2c438437b2a875d22021b1cad66"
+    },
+    "sold_endings_v15.csv": {
+      "rows": 5141,
+      "phishing": 2041,
+      "sha256": "8182cbb41a41d25789634acc7b18fe8c1a1e17c30a8e5442c3199802b7a6a7db"
+    },
+    "metamask_december_v15.csv": {
+      "rows": 2000,
+      "phishing": 2000,
+      "sha256": "b2e2d5c6e9a530f0ec97a52f647af4c64dd86fe3cb34fbd43bc34e42234b815e"
+    }
+  },
+  "crawl": "CC-MAIN-2026-51",
+  "phishing_first_listed_from": "2026-12-01",
+  "cert_polska_list_from": "2026-06-22",
+  "cert_polska_list_to": "2026-12-22",
+  "excluded_domains_of_existing_tables_and_sets": 279843,
+  "excluded_domains_of_other_phishing_lists": 322521,
+  "e": {
+    "seed": 64,
+    "requested_rows": 10723,
+    "rows": 10723,
+    "scale": 1.0,
+    "limited_by": null,
+    "mix": {
+      "phishing": 0.4133171687027884,
+      "phishing_bare": 1.0,
+      "legitimate_bare": 0.9713876967095851,
+      "legitimate_deep_news": 0.0
+    },
+    "targets": {
+      "phishing_bare": 4432,
+      "phishing_deep": 0,
+      "legitimate_bare": 6111,
+      "legitimate_news": 0,
+      "legitimate_mixed": 180
+    },
+    "available": {
+      "phishing_bare": 4432,
+      "phishing_deep": 0,
+      "legitimate_bare": 9650,
+      "legitimate_news": 0,
+      "legitimate_mixed": 7574
+    },
+    "phishing_pool_rows": 4432,
+    "phishing_pool_domains": 4432,
+    "phishing_rows_on_new_domains": 4432,
+    "distinct_domains": 10723,
+    "phishing_domains_available": 14917
+  },
+  "s": {
+    "development_legitimate": 1565,
+    "development_phishing": 995,
+    "frozen_legitimate": 1535,
+    "frozen_phishing": 1046
+  },
+  "metamask_commits": [
+    "50556366f8a8024b6b70acb14bca91f3be8c151b",
+    "6bfc7ff50226838053d068465c57e59d012e8a40"
+  ]
+}

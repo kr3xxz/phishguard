@@ -1,0 +1,11 @@
+﻿[train] 192,679 training URLs (1,970 of them v1.1 additions) and 40,157 validation URLs loaded (25 s)
+[train] cross-validation {'C': 1.0}: PR-AUC 0.9473, recall at 1% FPR 0.7613 (60 s)
+[train] cross-validation {'C': 3.0}: PR-AUC 0.9476, recall at 1% FPR 0.7671 (26 s)
+[train] cross-validation {'C': 10.0}: PR-AUC 0.9450, recall at 1% FPR 0.7618 (40 s)
+[train] best parameters: {'C': 3.0}
+[train] calibration: sigmoid; thresholds: phishing >= 0.7137, medium >= 0.3986
+[train] guard: 0.7675% of 14,202 legitimate URLs on unranked domains flagged (limit 0.7675%; threshold without the guard 0.7116)
+[train] total training time 213 s
+[train] model saved: phishguard_model.joblib (3,992,807 bytes, SHA-256 65165e57b9288fca...)
+[train] report written to D:\DOWNLOAD\New folder\phishguard\reports\training.md
+

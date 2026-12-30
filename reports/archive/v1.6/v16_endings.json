@@ -1,0 +1,6583 @@
+{
+ "names": 400,
+ "seed": 72,
+ "releases": [
+  "1.5"
+ ],
+ "endings tried": 597,
+ "endings at 5% or more": {
+  "1.5": 143
+ },
+ "endings at 50% or more": {
+  "1.5": 63
+ },
+ "endings": {
+  "ab.ca": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0525
+   }
+  },
+  "ac": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.2275
+   }
+  },
+  "ac.at": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ac.bd": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.03
+   }
+  },
+  "ac.cn": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.1525
+   }
+  },
+  "ac.id": {
+   "training": {
+    "phishing": 24,
+    "ordinary": 63
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "ac.il": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "ac.in": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 71
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "ac.ir": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 14
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "ac.jp": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 89
+   },
+   "crawled ordinary sites in the spent tables": 2,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ac.ke": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "ac.kr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "ac.nz": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "ac.rs": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "ac.th": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0975
+   }
+  },
+  "ac.tz": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "ac.uk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 197
+   },
+   "crawled ordinary sites in the spent tables": 3,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ac.za": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 16
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ac.zw": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "academy": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.4525
+   }
+  },
+  "ad": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1175
+   }
+  },
+  "ae": {
+   "training": {
+    "phishing": 32,
+    "ordinary": 83
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0375
+   }
+  },
+  "aero": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "africa": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.08
+   }
+  },
+  "ag": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.28
+   }
+  },
+  "agency": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 43
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0375
+   }
+  },
+  "ai": {
+   "training": {
+    "phishing": 23,
+    "ordinary": 127
+   },
+   "crawled ordinary sites in the spent tables": 26,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "al": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 14
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0825
+   }
+  },
+  "am": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 59
+   },
+   "crawled ordinary sites in the spent tables": 7,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.085
+   }
+  },
+  "app": {
+   "training": {
+    "phishing": 572,
+    "ordinary": 122
+   },
+   "crawled ordinary sites in the spent tables": 14,
+   "1.5": {
+    "high": 0.075,
+    "medium or high": 0.6225
+   }
+  },
+  "art": {
+   "training": {
+    "phishing": 44,
+    "ordinary": 57
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.135
+   }
+  },
+  "as": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.015,
+    "medium or high": 0.1325
+   }
+  },
+  "asia": {
+   "training": {
+    "phishing": 60,
+    "ordinary": 38
+   },
+   "crawled ordinary sites in the spent tables": 15,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.2425
+   }
+  },
+  "asn.au": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 18
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "asso.fr": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0775
+   }
+  },
+  "at": {
+   "training": {
+    "phishing": 131,
+    "ordinary": 521
+   },
+   "crawled ordinary sites in the spent tables": 75,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.045
+   }
+  },
+  "au": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 34
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "autos": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 16,
+   "1.5": {
+    "high": 0.7725,
+    "medium or high": 1.0
+   }
+  },
+  "ax": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.235
+   }
+  },
+  "az": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 45
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "ba": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 36
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0275
+   }
+  },
+  "bank": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1575
+   }
+  },
+  "bar": {
+   "training": {
+    "phishing": 33,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.41,
+    "medium or high": 0.99
+   }
+  },
+  "bc.ca": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0475
+   }
+  },
+  "be": {
+   "training": {
+    "phishing": 64,
+    "ordinary": 696
+   },
+   "crawled ordinary sites in the spent tables": 126,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "beauty": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1625
+   }
+  },
+  "beer": {
+   "training": {
+    "phishing": 46,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.4,
+    "medium or high": 0.9825
+   }
+  },
+  "bel.tr": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 43
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "best": {
+   "training": {
+    "phishing": 30,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.55,
+    "medium or high": 0.99
+   }
+  },
+  "bet": {
+   "training": {
+    "phishing": 21,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.6325,
+    "medium or high": 0.9925
+   }
+  },
+  "bg": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 124
+   },
+   "crawled ordinary sites in the spent tables": 8,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "bi": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "bid": {
+   "training": {
+    "phishing": 24,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.7,
+    "medium or high": 1.0
+   }
+  },
+  "bio": {
+   "training": {
+    "phishing": 14,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0925,
+    "medium or high": 0.775
+   }
+  },
+  "biz": {
+   "training": {
+    "phishing": 232,
+    "ordinary": 149
+   },
+   "crawled ordinary sites in the spent tables": 43,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.5525
+   }
+  },
+  "biz.id": {
+   "training": {
+    "phishing": 117,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.795,
+    "medium or high": 1.0
+   }
+  },
+  "bj": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.06
+   }
+  },
+  "black": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0725,
+    "medium or high": 0.7275
+   }
+  },
+  "blog": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1625
+   }
+  },
+  "blue": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.6025
+   }
+  },
+  "bm": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0275
+   }
+  },
+  "boats": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.07,
+    "medium or high": 0.6825
+   }
+  },
+  "bond": {
+   "training": {
+    "phishing": 196,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9925,
+    "medium or high": 1.0
+   }
+  },
+  "br": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 2,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "build": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.225
+   }
+  },
+  "business": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0925,
+    "medium or high": 0.7775
+   }
+  },
+  "buzz": {
+   "training": {
+    "phishing": 121,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9925,
+    "medium or high": 1.0
+   }
+  },
+  "by": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 76
+   },
+   "crawled ordinary sites in the spent tables": 12,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0575
+   }
+  },
+  "bz": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.085,
+    "medium or high": 0.7375
+   }
+  },
+  "ca": {
+   "training": {
+    "phishing": 140,
+    "ordinary": 1301
+   },
+   "crawled ordinary sites in the spent tables": 116,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "ca.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "cam": {
+   "training": {
+    "phishing": 34,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.8525,
+    "medium or high": 1.0
+   }
+  },
+  "capital": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1475,
+    "medium or high": 0.885
+   }
+  },
+  "care": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.2625
+   }
+  },
+  "casa": {
+   "training": {
+    "phishing": 33,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.455,
+    "medium or high": 0.985
+   }
+  },
+  "cash": {
+   "training": {
+    "phishing": 23,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.34,
+    "medium or high": 0.97
+   }
+  },
+  "casino": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.33
+   }
+  },
+  "cat": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 79
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0275
+   }
+  },
+  "cc": {
+   "training": {
+    "phishing": 808,
+    "ordinary": 82
+   },
+   "crawled ordinary sites in the spent tables": 24,
+   "1.5": {
+    "high": 0.23,
+    "medium or high": 0.8875
+   }
+  },
+  "cd": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.145
+   }
+  },
+  "ce.gov.br": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "center": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 18
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1275
+   }
+  },
+  "cf": {
+   "training": {
+    "phishing": 939,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 1.0,
+    "medium or high": 1.0
+   }
+  },
+  "cfd": {
+   "training": {
+    "phishing": 369,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9875,
+    "medium or high": 1.0
+   }
+  },
+  "ch": {
+   "training": {
+    "phishing": 60,
+    "ordinary": 884
+   },
+   "crawled ordinary sites in the spent tables": 119,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "chat": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0425,
+    "medium or high": 0.5725
+   }
+  },
+  "church": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 11,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0275
+   }
+  },
+  "ci": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.3125
+   }
+  },
+  "city": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.12
+   }
+  },
+  "cl": {
+   "training": {
+    "phishing": 141,
+    "ordinary": 121
+   },
+   "crawled ordinary sites in the spent tables": 29,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.2325
+   }
+  },
+  "claims": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2825,
+    "medium or high": 0.9375
+   }
+  },
+  "click": {
+   "training": {
+    "phishing": 443,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.935,
+    "medium or high": 1.0
+   }
+  },
+  "cloud": {
+   "training": {
+    "phishing": 199,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.42,
+    "medium or high": 0.9875
+   }
+  },
+  "club": {
+   "training": {
+    "phishing": 360,
+    "ordinary": 59
+   },
+   "crawled ordinary sites in the spent tables": 22,
+   "1.5": {
+    "high": 0.155,
+    "medium or high": 0.8475
+   }
+  },
+  "cm": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1225,
+    "medium or high": 0.765
+   }
+  },
+  "cn": {
+   "training": {
+    "phishing": 870,
+    "ordinary": 245
+   },
+   "crawled ordinary sites in the spent tables": 45,
+   "1.5": {
+    "high": 0.0525,
+    "medium or high": 0.4875
+   }
+  },
+  "co": {
+   "training": {
+    "phishing": 452,
+    "ordinary": 450
+   },
+   "crawled ordinary sites in the spent tables": 50,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.335
+   }
+  },
+  "co.bw": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 15,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.165
+   }
+  },
+  "co.id": {
+   "training": {
+    "phishing": 32,
+    "ordinary": 56
+   },
+   "crawled ordinary sites in the spent tables": 9,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.12
+   }
+  },
+  "co.il": {
+   "training": {
+    "phishing": 19,
+    "ordinary": 186
+   },
+   "crawled ordinary sites in the spent tables": 42,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "co.in": {
+   "training": {
+    "phishing": 69,
+    "ordinary": 151
+   },
+   "crawled ordinary sites in the spent tables": 19,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.05
+   }
+  },
+  "co.jp": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 770
+   },
+   "crawled ordinary sites in the spent tables": 85,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "co.ke": {
+   "training": {
+    "phishing": 22,
+    "ordinary": 28
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.42
+   }
+  },
+  "co.kr": {
+   "training": {
+    "phishing": 49,
+    "ordinary": 182
+   },
+   "crawled ordinary sites in the spent tables": 28,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.07
+   }
+  },
+  "co.nz": {
+   "training": {
+    "phishing": 37,
+    "ordinary": 333
+   },
+   "crawled ordinary sites in the spent tables": 36,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "co.rs": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.065
+   }
+  },
+  "co.th": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 40
+   },
+   "crawled ordinary sites in the spent tables": 9,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "co.tz": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.15
+   }
+  },
+  "co.ug": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "co.uk": {
+   "training": {
+    "phishing": 312,
+    "ordinary": 3447
+   },
+   "crawled ordinary sites in the spent tables": 408,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "co.za": {
+   "training": {
+    "phishing": 104,
+    "ordinary": 258
+   },
+   "crawled ordinary sites in the spent tables": 33,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1425
+   }
+  },
+  "co.zm": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1025
+   }
+  },
+  "co.zw": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 14
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.295
+   }
+  },
+  "codes": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.185
+   }
+  },
+  "com": {
+   "training": {
+    "phishing": 28442,
+    "ordinary": 69796
+   },
+   "crawled ordinary sites in the spent tables": 6037,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.1075
+   }
+  },
+  "com.ar": {
+   "training": {
+    "phishing": 79,
+    "ordinary": 254
+   },
+   "crawled ordinary sites in the spent tables": 19,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.04
+   }
+  },
+  "com.au": {
+   "training": {
+    "phishing": 249,
+    "ordinary": 1824
+   },
+   "crawled ordinary sites in the spent tables": 145,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "com.bd": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.11
+   }
+  },
+  "com.bo": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.06,
+    "medium or high": 0.6525
+   }
+  },
+  "com.br": {
+   "training": {
+    "phishing": 477,
+    "ordinary": 1190
+   },
+   "crawled ordinary sites in the spent tables": 142,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0475
+   }
+  },
+  "com.cm": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1225,
+    "medium or high": 0.8025
+   }
+  },
+  "com.cn": {
+   "training": {
+    "phishing": 312,
+    "ordinary": 156
+   },
+   "crawled ordinary sites in the spent tables": 9,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.1375
+   }
+  },
+  "com.co": {
+   "training": {
+    "phishing": 41,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 11,
+   "1.5": {
+    "high": 0.0475,
+    "medium or high": 0.61
+   }
+  },
+  "com.cy": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "com.do": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 8,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.16
+   }
+  },
+  "com.ec": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.2175
+   }
+  },
+  "com.es": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.015,
+    "medium or high": 0.265
+   }
+  },
+  "com.gh": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0475
+   }
+  },
+  "com.gt": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "com.hk": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 40
+   },
+   "crawled ordinary sites in the spent tables": 7,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0375
+   }
+  },
+  "com.hr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.045
+   }
+  },
+  "com.kz": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0625,
+    "medium or high": 0.7425
+   }
+  },
+  "com.mt": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "com.mx": {
+   "training": {
+    "phishing": 71,
+    "ordinary": 174
+   },
+   "crawled ordinary sites in the spent tables": 14,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0525
+   }
+  },
+  "com.my": {
+   "training": {
+    "phishing": 23,
+    "ordinary": 51
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0925
+   }
+  },
+  "com.na": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "com.ng": {
+   "training": {
+    "phishing": 24,
+    "ordinary": 27
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.155
+   }
+  },
+  "com.np": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.295
+   }
+  },
+  "com.pe": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.19
+   }
+  },
+  "com.ph": {
+   "training": {
+    "phishing": 37,
+    "ordinary": 27
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.07
+   }
+  },
+  "com.pk": {
+   "training": {
+    "phishing": 30,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0875,
+    "medium or high": 0.7575
+   }
+  },
+  "com.pl": {
+   "training": {
+    "phishing": 24,
+    "ordinary": 60
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0475
+   }
+  },
+  "com.py": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.02,
+    "medium or high": 0.3125
+   }
+  },
+  "com.sa": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 3,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "com.sg": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 77
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0375
+   }
+  },
+  "com.tn": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.015,
+    "medium or high": 0.2475
+   }
+  },
+  "com.tr": {
+   "training": {
+    "phishing": 85,
+    "ordinary": 251
+   },
+   "crawled ordinary sites in the spent tables": 25,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0375
+   }
+  },
+  "com.tw": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 94
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "com.ua": {
+   "training": {
+    "phishing": 34,
+    "ordinary": 85
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0825
+   }
+  },
+  "com.uy": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "com.ve": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0525,
+    "medium or high": 0.645
+   }
+  },
+  "com.vn": {
+   "training": {
+    "phishing": 20,
+    "ordinary": 22
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1375
+   }
+  },
+  "community": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2775,
+    "medium or high": 0.96
+   }
+  },
+  "company": {
+   "training": {
+    "phishing": 21,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2475,
+    "medium or high": 0.945
+   }
+  },
+  "coop": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 38
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "courses": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1375
+   }
+  },
+  "cr": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.175,
+    "medium or high": 0.86
+   }
+  },
+  "cu": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.1075
+   }
+  },
+  "cv": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.1425
+   }
+  },
+  "cw": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.06
+   }
+  },
+  "cx": {
+   "training": {
+    "phishing": 20,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0575,
+    "medium or high": 0.52
+   }
+  },
+  "cymru": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "cyou": {
+   "training": {
+    "phishing": 194,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.44,
+    "medium or high": 0.99
+   }
+  },
+  "cz": {
+   "training": {
+    "phishing": 50,
+    "ordinary": 765
+   },
+   "crawled ordinary sites in the spent tables": 113,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "dance": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 28
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "date": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.3675,
+    "medium or high": 0.985
+   }
+  },
+  "de": {
+   "training": {
+    "phishing": 519,
+    "ordinary": 3743
+   },
+   "crawled ordinary sites in the spent tables": 528,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.035
+   }
+  },
+  "delivery": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.29,
+    "medium or high": 0.975
+   }
+  },
+  "design": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 57
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.03
+   }
+  },
+  "dev": {
+   "training": {
+    "phishing": 61,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 21,
+   "1.5": {
+    "high": 0.0675,
+    "medium or high": 0.59
+   }
+  },
+  "digital": {
+   "training": {
+    "phishing": 108,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.7425,
+    "medium or high": 1.0
+   }
+  },
+  "dk": {
+   "training": {
+    "phishing": 36,
+    "ordinary": 582
+   },
+   "crawled ordinary sites in the spent tables": 67,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "do": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.085
+   }
+  },
+  "download": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.455,
+    "medium or high": 0.99
+   }
+  },
+  "dz": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 27
+   },
+   "crawled ordinary sites in the spent tables": 2,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "earth": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.3725
+   }
+  },
+  "ec": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.07
+   }
+  },
+  "edu": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 862
+   },
+   "crawled ordinary sites in the spent tables": 16,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "edu.ar": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 28
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "edu.au": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 58
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "edu.bd": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 37
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "edu.bi": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "edu.br": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0325
+   }
+  },
+  "edu.cn": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 44
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "edu.co": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1325
+   }
+  },
+  "edu.ec": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.12
+   }
+  },
+  "edu.hk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "edu.in": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.17
+   }
+  },
+  "edu.it": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "edu.lb": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "edu.mx": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.015,
+    "medium or high": 0.265
+   }
+  },
+  "edu.my": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "edu.ng": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "edu.np": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.045
+   }
+  },
+  "edu.om": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.03
+   }
+  },
+  "edu.pe": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.5325
+   }
+  },
+  "edu.ph": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0275
+   }
+  },
+  "edu.pk": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0325
+   }
+  },
+  "edu.pl": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "edu.rs": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "edu.sg": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 14
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "edu.tr": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "edu.tw": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "edu.vn": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.03
+   }
+  },
+  "education": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 34
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ee": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 131
+   },
+   "crawled ordinary sites in the spent tables": 30,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "email": {
+   "training": {
+    "phishing": 40,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.3775,
+    "medium or high": 0.975
+   }
+  },
+  "energy": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1575
+   }
+  },
+  "es": {
+   "training": {
+    "phishing": 106,
+    "ordinary": 644
+   },
+   "crawled ordinary sites in the spent tables": 69,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "eti.br": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 26
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "eu": {
+   "training": {
+    "phishing": 254,
+    "ordinary": 782
+   },
+   "crawled ordinary sites in the spent tables": 114,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.065
+   }
+  },
+  "eus": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "events": {
+   "training": {
+    "phishing": 44,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.52,
+    "medium or high": 0.99
+   }
+  },
+  "exchange": {
+   "training": {
+    "phishing": 32,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.515,
+    "medium or high": 0.99
+   }
+  },
+  "family": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.035,
+    "medium or high": 0.525
+   }
+  },
+  "fi": {
+   "training": {
+    "phishing": 41,
+    "ordinary": 287
+   },
+   "crawled ordinary sites in the spent tables": 52,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0325
+   }
+  },
+  "fi.it": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.085
+   }
+  },
+  "finance": {
+   "training": {
+    "phishing": 148,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.835,
+    "medium or high": 1.0
+   }
+  },
+  "fit": {
+   "training": {
+    "phishing": 41,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.735,
+    "medium or high": 1.0
+   }
+  },
+  "fl.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "fm": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 58
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "fo": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 9,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.155
+   }
+  },
+  "forum": {
+   "training": {
+    "phishing": 17,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.31,
+    "medium or high": 0.9875
+   }
+  },
+  "fot.br": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0525
+   }
+  },
+  "foundation": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.25
+   }
+  },
+  "fr": {
+   "training": {
+    "phishing": 290,
+    "ordinary": 1647
+   },
+   "crawled ordinary sites in the spent tables": 192,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "fun": {
+   "training": {
+    "phishing": 233,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9625,
+    "medium or high": 1.0
+   }
+  },
+  "fund": {
+   "training": {
+    "phishing": 20,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.65,
+    "medium or high": 0.9925
+   }
+  },
+  "fyi": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1325
+   }
+  },
+  "ga": {
+   "training": {
+    "phishing": 922,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9975,
+    "medium or high": 1.0
+   }
+  },
+  "gal": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 10,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.095
+   }
+  },
+  "game": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "games": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.26
+   }
+  },
+  "gc.ca": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gd": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0425,
+    "medium or high": 0.4825
+   }
+  },
+  "ge": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0775
+   }
+  },
+  "gg": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.3975
+   }
+  },
+  "global": {
+   "training": {
+    "phishing": 15,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.0375,
+    "medium or high": 0.565
+   }
+  },
+  "go.cr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "go.id": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 32
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "go.jp": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 60
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "go.ke": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "go.kr": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "go.th": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 16
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "go.tz": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "go.ug": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 22
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "gob.ar": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gob.bo": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.04
+   }
+  },
+  "gob.ec": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gob.mx": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 36
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gob.pa": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "gob.pe": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "gob.sv": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "google": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "gouv.fr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 573
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.ae": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.al": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 78
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.az": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.bb": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.bd": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.bn": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.br": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.bt": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.cn": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 47
+   },
+   "crawled ordinary sites in the spent tables": 8,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.co": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 3,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.gr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.hk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.in": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 86
+   },
+   "crawled ordinary sites in the spent tables": 2,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.it": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.lb": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.lk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.mm": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "gov.mv": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.my": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 26
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.ng": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 25
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.np": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.pg": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.ph": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 25
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "gov.pk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.pl": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.rs": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.sa": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "gov.sg": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 36
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.tr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.tw": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.ua": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 1,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.uk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 211
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.vn": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gov.za": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "govt.nz": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 62
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "gp": {
+   "training": {
+    "phishing": 52,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.915,
+    "medium or high": 1.0
+   }
+  },
+  "gq": {
+   "training": {
+    "phishing": 467,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9975,
+    "medium or high": 1.0
+   }
+  },
+  "gr": {
+   "training": {
+    "phishing": 59,
+    "ordinary": 378
+   },
+   "crawled ordinary sites in the spent tables": 43,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "gr.jp": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "green": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.475
+   }
+  },
+  "group": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1325,
+    "medium or high": 0.8825
+   }
+  },
+  "gs": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.035,
+    "medium or high": 0.4025
+   }
+  },
+  "guide": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 21
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "guru": {
+   "training": {
+    "phishing": 27,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.37
+   }
+  },
+  "gv.at": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "hair": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.105
+   }
+  },
+  "health": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 24,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.1575
+   }
+  },
+  "help": {
+   "training": {
+    "phishing": 57,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.345,
+    "medium or high": 0.975
+   }
+  },
+  "herts.sch.uk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "hk": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 12,
+   "1.5": {
+    "high": 0.02,
+    "medium or high": 0.2375
+   }
+  },
+  "hl.cn": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.04,
+    "medium or high": 0.55
+   }
+  },
+  "hn": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.385
+   }
+  },
+  "homes": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.565,
+    "medium or high": 0.9925
+   }
+  },
+  "host": {
+   "training": {
+    "phishing": 22,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9275,
+    "medium or high": 1.0
+   }
+  },
+  "house": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1875
+   }
+  },
+  "hr": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 144
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ht": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.695,
+    "medium or high": 0.9975
+   }
+  },
+  "hu": {
+   "training": {
+    "phishing": 52,
+    "ordinary": 280
+   },
+   "crawled ordinary sites in the spent tables": 56,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "icu": {
+   "training": {
+    "phishing": 677,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9975,
+    "medium or high": 1.0
+   }
+  },
+  "id": {
+   "training": {
+    "phishing": 48,
+    "ordinary": 51
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.02,
+    "medium or high": 0.18
+   }
+  },
+  "id.au": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1725
+   }
+  },
+  "id.vn": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.3325
+   }
+  },
+  "ie": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 417
+   },
+   "crawled ordinary sites in the spent tables": 28,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "il.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "im": {
+   "training": {
+    "phishing": 22,
+    "ordinary": 31
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.14
+   }
+  },
+  "in": {
+   "training": {
+    "phishing": 384,
+    "ordinary": 422
+   },
+   "crawled ordinary sites in the spent tables": 75,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.285
+   }
+  },
+  "in.th": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1425
+   }
+  },
+  "in.ua": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 26
+   },
+   "crawled ordinary sites in the spent tables": 2,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "ind.in": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.47
+   }
+  },
+  "info": {
+   "training": {
+    "phishing": 1043,
+    "ordinary": 734
+   },
+   "crawled ordinary sites in the spent tables": 53,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.375
+   }
+  },
+  "info.pl": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0725,
+    "medium or high": 0.74
+   }
+  },
+  "ink": {
+   "training": {
+    "phishing": 95,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.7475,
+    "medium or high": 1.0
+   }
+  },
+  "institute": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.1525
+   }
+  },
+  "int": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 28
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "io": {
+   "training": {
+    "phishing": 345,
+    "ordinary": 386
+   },
+   "crawled ordinary sites in the spent tables": 10,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1325
+   }
+  },
+  "io.vn": {
+   "training": {
+    "phishing": 22,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.3775,
+    "medium or high": 0.9925
+   }
+  },
+  "ir": {
+   "training": {
+    "phishing": 140,
+    "ordinary": 160
+   },
+   "crawled ordinary sites in the spent tables": 27,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.2325
+   }
+  },
+  "is": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 69
+   },
+   "crawled ordinary sites in the spent tables": 3,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.065
+   }
+  },
+  "it": {
+   "training": {
+    "phishing": 182,
+    "ordinary": 1749
+   },
+   "crawled ordinary sites in the spent tables": 207,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "je": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.045,
+    "medium or high": 0.43
+   }
+  },
+  "jp": {
+   "training": {
+    "phishing": 69,
+    "ordinary": 704
+   },
+   "crawled ordinary sites in the spent tables": 72,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "k12.ca.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "k12.in.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "k12.nj.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "kg": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.0575,
+    "medium or high": 0.5475
+   }
+  },
+  "kharkov.ua": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "kiev.ua": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.095
+   }
+  },
+  "kommune.no": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 41
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "kr": {
+   "training": {
+    "phishing": 14,
+    "ordinary": 49
+   },
+   "crawled ordinary sites in the spent tables": 19,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.095
+   }
+  },
+  "ky": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0775
+   }
+  },
+  "kz": {
+   "training": {
+    "phishing": 29,
+    "ordinary": 77
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.115
+   }
+  },
+  "la": {
+   "training": {
+    "phishing": 15,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.055,
+    "medium or high": 0.6375
+   }
+  },
+  "land": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 19,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.3275
+   }
+  },
+  "lat": {
+   "training": {
+    "phishing": 110,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9575,
+    "medium or high": 1.0
+   }
+  },
+  "lc": {
+   "training": {
+    "phishing": 39,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.92,
+    "medium or high": 1.0
+   }
+  },
+  "lg.jp": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 46
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "li": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.2875
+   }
+  },
+  "lib.oh.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "life": {
+   "training": {
+    "phishing": 127,
+    "ordinary": 14
+   },
+   "crawled ordinary sites in the spent tables": 21,
+   "1.5": {
+    "high": 0.3925,
+    "medium or high": 0.9825
+   }
+  },
+  "limanowa.pl": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "link": {
+   "training": {
+    "phishing": 104,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.52,
+    "medium or high": 0.9875
+   }
+  },
+  "live": {
+   "training": {
+    "phishing": 677,
+    "ordinary": 21
+   },
+   "crawled ordinary sites in the spent tables": 11,
+   "1.5": {
+    "high": 0.665,
+    "medium or high": 0.995
+   }
+  },
+  "lk": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 40
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.05
+   }
+  },
+  "llc": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.04,
+    "medium or high": 0.5025
+   }
+  },
+  "lol": {
+   "training": {
+    "phishing": 130,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.5025,
+    "medium or high": 0.9875
+   }
+  },
+  "london": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1925
+   }
+  },
+  "love": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2025,
+    "medium or high": 0.9075
+   }
+  },
+  "lt": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 165
+   },
+   "crawled ordinary sites in the spent tables": 15,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0275
+   }
+  },
+  "ltd": {
+   "training": {
+    "phishing": 47,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.45,
+    "medium or high": 0.9825
+   }
+  },
+  "lu": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 65
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "luxe": {
+   "training": {
+    "phishing": 33,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.845,
+    "medium or high": 1.0
+   }
+  },
+  "lv": {
+   "training": {
+    "phishing": 17,
+    "ordinary": 58
+   },
+   "crawled ordinary sites in the spent tables": 7,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0525
+   }
+  },
+  "ly": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.09,
+    "medium or high": 0.75
+   }
+  },
+  "ma": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 41
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.065
+   }
+  },
+  "market": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.04,
+    "medium or high": 0.5275
+   }
+  },
+  "marketing": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 48
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "markets": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1125,
+    "medium or high": 0.8025
+   }
+  },
+  "md": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0575
+   }
+  },
+  "me": {
+   "training": {
+    "phishing": 264,
+    "ordinary": 145
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0525,
+    "medium or high": 0.5075
+   }
+  },
+  "me.uk": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.12
+   }
+  },
+  "media": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 18,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.1975
+   }
+  },
+  "melbourne": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "mi.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "mil": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 36
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "mk": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.04
+   }
+  },
+  "ml": {
+   "training": {
+    "phishing": 897,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 1.0,
+    "medium or high": 1.0
+   }
+  },
+  "mn": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.1925
+   }
+  },
+  "mn.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 14
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "mo.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.045
+   }
+  },
+  "mobi": {
+   "training": {
+    "phishing": 26,
+    "ordinary": 25
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.3125
+   }
+  },
+  "moe": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.065
+   }
+  },
+  "mom": {
+   "training": {
+    "phishing": 43,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.865,
+    "medium or high": 1.0
+   }
+  },
+  "money": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1275,
+    "medium or high": 0.86
+   }
+  },
+  "monster": {
+   "training": {
+    "phishing": 41,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.6975,
+    "medium or high": 1.0
+   }
+  },
+  "ms": {
+   "training": {
+    "phishing": 14,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.6675,
+    "medium or high": 0.9975
+   }
+  },
+  "mu": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.4825
+   }
+  },
+  "muni.il": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "mx": {
+   "training": {
+    "phishing": 48,
+    "ordinary": 124
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.075
+   }
+  },
+  "my": {
+   "training": {
+    "phishing": 29,
+    "ordinary": 69
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0475
+   }
+  },
+  "my.id": {
+   "training": {
+    "phishing": 470,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.8375,
+    "medium or high": 1.0
+   }
+  },
+  "na": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.085
+   }
+  },
+  "name": {
+   "training": {
+    "phishing": 22,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.035,
+    "medium or high": 0.505
+   }
+  },
+  "ne.jp": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "net": {
+   "training": {
+    "phishing": 2254,
+    "ordinary": 3981
+   },
+   "crawled ordinary sites in the spent tables": 359,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.1525
+   }
+  },
+  "net.au": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 36
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.07
+   }
+  },
+  "net.br": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 29
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "net.cn": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.5025,
+    "medium or high": 0.99
+   }
+  },
+  "net.nz": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1325
+   }
+  },
+  "net.pe": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 23
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "net.ph": {
+   "training": {
+    "phishing": 22,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.23
+   }
+  },
+  "net.pl": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.07,
+    "medium or high": 0.74
+   }
+  },
+  "network": {
+   "training": {
+    "phishing": 76,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.12,
+    "medium or high": 0.8575
+   }
+  },
+  "news": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 50
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.055
+   }
+  },
+  "nf": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.935,
+    "medium or high": 1.0
+   }
+  },
+  "ng": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 26
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.1975
+   }
+  },
+  "ngo": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.08
+   }
+  },
+  "nhs.uk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 52
+   },
+   "crawled ordinary sites in the spent tables": 12,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "nic.in": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 18
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "nieruchomosci.pl": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.4225
+   }
+  },
+  "ninja": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1225
+   }
+  },
+  "nj.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "nl": {
+   "training": {
+    "phishing": 178,
+    "ordinary": 1886
+   },
+   "crawled ordinary sites in the spent tables": 214,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "no": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 330
+   },
+   "crawled ordinary sites in the spent tables": 79,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "nrw": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "nsw.edu.au": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "nu": {
+   "training": {
+    "phishing": 19,
+    "ordinary": 46
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.13
+   }
+  },
+  "ny.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "nyc": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "nz": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 9,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.15
+   }
+  },
+  "oh.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.02
+   }
+  },
+  "on.ca": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 22
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "one": {
+   "training": {
+    "phishing": 108,
+    "ordinary": 25
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.11,
+    "medium or high": 0.83
+   }
+  },
+  "onl": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.035,
+    "medium or high": 0.405
+   }
+  },
+  "online": {
+   "training": {
+    "phishing": 490,
+    "ordinary": 25
+   },
+   "crawled ordinary sites in the spent tables": 24,
+   "1.5": {
+    "high": 0.6025,
+    "medium or high": 0.9975
+   }
+  },
+  "or.id": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0925
+   }
+  },
+  "or.jp": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 160
+   },
+   "crawled ordinary sites in the spent tables": 18,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "or.ke": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0425
+   }
+  },
+  "or.kr": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 16
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.495
+   }
+  },
+  "or.th": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.035
+   }
+  },
+  "or.tz": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0525
+   }
+  },
+  "or.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "org": {
+   "training": {
+    "phishing": 1721,
+    "ordinary": 13975
+   },
+   "crawled ordinary sites in the spent tables": 702,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "org.ar": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 16
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "org.au": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 297
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "org.br": {
+   "training": {
+    "phishing": 14,
+    "ordinary": 65
+   },
+   "crawled ordinary sites in the spent tables": 18,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "org.cn": {
+   "training": {
+    "phishing": 19,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.2175
+   }
+  },
+  "org.co": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "org.hk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "org.il": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 44
+   },
+   "crawled ordinary sites in the spent tables": 6,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "org.in": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1325
+   }
+  },
+  "org.mx": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.095
+   }
+  },
+  "org.my": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.09
+   }
+  },
+  "org.np": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1275
+   }
+  },
+  "org.nz": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 80
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "org.pk": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.485
+   }
+  },
+  "org.pl": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 8,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "org.rs": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "org.sg": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.03
+   }
+  },
+  "org.tr": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 30
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "org.tw": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "org.ua": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0725
+   }
+  },
+  "org.uk": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 985
+   },
+   "crawled ordinary sites in the spent tables": 11,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "org.uy": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.065
+   }
+  },
+  "org.ve": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "org.za": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 39
+   },
+   "crawled ordinary sites in the spent tables": 14,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.015
+   }
+  },
+  "ovh": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.2425
+   }
+  },
+  "page": {
+   "training": {
+    "phishing": 14,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.995,
+    "medium or high": 1.0
+   }
+  },
+  "paris": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.07
+   }
+  },
+  "party": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.36
+   }
+  },
+  "pe": {
+   "training": {
+    "phishing": 21,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.5125
+   }
+  },
+  "ph": {
+   "training": {
+    "phishing": 69,
+    "ordinary": 30
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.0825
+   }
+  },
+  "pi.gov.br": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "pics": {
+   "training": {
+    "phishing": 31,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.3525,
+    "medium or high": 0.9825
+   }
+  },
+  "pink": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.42,
+    "medium or high": 0.9875
+   }
+  },
+  "pk": {
+   "training": {
+    "phishing": 36,
+    "ordinary": 27
+   },
+   "crawled ordinary sites in the spent tables": 2,
+   "1.5": {
+    "high": 0.04,
+    "medium or high": 0.4525
+   }
+  },
+  "pl": {
+   "training": {
+    "phishing": 293,
+    "ordinary": 731
+   },
+   "crawled ordinary sites in the spent tables": 127,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0575
+   }
+  },
+  "plus": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.07
+   }
+  },
+  "pm": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.07,
+    "medium or high": 0.6775
+   }
+  },
+  "police.uk": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0225
+   }
+  },
+  "press": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 4,
+   "1.5": {
+    "high": 0.02,
+    "medium or high": 0.34
+   }
+  },
+  "pro": {
+   "training": {
+    "phishing": 356,
+    "ordinary": 28
+   },
+   "crawled ordinary sites in the spent tables": 43,
+   "1.5": {
+    "high": 0.395,
+    "medium or high": 0.99
+   }
+  },
+  "ps": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.3025
+   }
+  },
+  "pt": {
+   "training": {
+    "phishing": 50,
+    "ordinary": 259
+   },
+   "crawled ordinary sites in the spent tables": 29,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "pub": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.3375
+   }
+  },
+  "pw": {
+   "training": {
+    "phishing": 75,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.775,
+    "medium or high": 1.0
+   }
+  },
+  "qa": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 9,
+   "1.5": {
+    "high": 0.02,
+    "medium or high": 0.21
+   }
+  },
+  "qc.ca": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 29
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "qld.edu.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "qld.gov.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 42
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "qpon": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2,
+    "medium or high": 0.925
+   }
+  },
+  "quest": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.6775
+   }
+  },
+  "re": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 29,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.3075
+   }
+  },
+  "ren": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0275,
+    "medium or high": 0.2775
+   }
+  },
+  "res.in": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "rest": {
+   "training": {
+    "phishing": 21,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.605,
+    "medium or high": 0.99
+   }
+  },
+  "review": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 5,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.155
+   }
+  },
+  "rip": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.2625
+   }
+  },
+  "ro": {
+   "training": {
+    "phishing": 73,
+    "ordinary": 429
+   },
+   "crawled ordinary sites in the spent tables": 10,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "rocks": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1675
+   }
+  },
+  "rs": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 76
+   },
+   "crawled ordinary sites in the spent tables": 11,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.05
+   }
+  },
+  "rs.gov.br": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 27
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "ru": {
+   "training": {
+    "phishing": 877,
+    "ordinary": 1428
+   },
+   "crawled ordinary sites in the spent tables": 259,
+   "1.5": {
+    "high": 0.015,
+    "medium or high": 0.135
+   }
+  },
+  "run": {
+   "training": {
+    "phishing": 31,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2825,
+    "medium or high": 0.9525
+   }
+  },
+  "rw": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0225,
+    "medium or high": 0.2025
+   }
+  },
+  "sa": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0325,
+    "medium or high": 0.31
+   }
+  },
+  "sa.gov.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 31
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "sale": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0775,
+    "medium or high": 0.71
+   }
+  },
+  "sbs": {
+   "training": {
+    "phishing": 426,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9975,
+    "medium or high": 1.0
+   }
+  },
+  "sc": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.2375
+   }
+  },
+  "sch.id": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.08,
+    "medium or high": 0.8275
+   }
+  },
+  "school.nz": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0325
+   }
+  },
+  "science": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1525
+   }
+  },
+  "scot": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 13
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "se": {
+   "training": {
+    "phishing": 47,
+    "ordinary": 716
+   },
+   "crawled ordinary sites in the spent tables": 100,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "services": {
+   "training": {
+    "phishing": 19,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.16
+   }
+  },
+  "sg": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 56
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0425
+   }
+  },
+  "sh": {
+   "training": {
+    "phishing": 58,
+    "ordinary": 9
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.5225,
+    "medium or high": 0.9975
+   }
+  },
+  "shop": {
+   "training": {
+    "phishing": 561,
+    "ordinary": 64
+   },
+   "crawled ordinary sites in the spent tables": 39,
+   "1.5": {
+    "high": 0.2375,
+    "medium or high": 0.9175
+   }
+  },
+  "si": {
+   "training": {
+    "phishing": 16,
+    "ordinary": 134
+   },
+   "crawled ordinary sites in the spent tables": 13,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "site": {
+   "training": {
+    "phishing": 363,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 22,
+   "1.5": {
+    "high": 0.8975,
+    "medium or high": 1.0
+   }
+  },
+  "sk": {
+   "training": {
+    "phishing": 26,
+    "ordinary": 188
+   },
+   "crawled ordinary sites in the spent tables": 60,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "ski": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "skin": {
+   "training": {
+    "phishing": 15,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.7125,
+    "medium or high": 1.0
+   }
+  },
+  "sn": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.21
+   }
+  },
+  "so": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.085
+   }
+  },
+  "social": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.025
+   }
+  },
+  "software": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.1625
+   }
+  },
+  "solutions": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.09,
+    "medium or high": 0.795
+   }
+  },
+  "space": {
+   "training": {
+    "phishing": 107,
+    "ordinary": 48
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0375,
+    "medium or high": 0.53
+   }
+  },
+  "sr": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.145
+   }
+  },
+  "st": {
+   "training": {
+    "phishing": 17,
+    "ordinary": 12
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0525,
+    "medium or high": 0.58
+   }
+  },
+  "store": {
+   "training": {
+    "phishing": 99,
+    "ordinary": 43
+   },
+   "crawled ordinary sites in the spent tables": 15,
+   "1.5": {
+    "high": 0.055,
+    "medium or high": 0.66
+   }
+  },
+  "stream": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.7725,
+    "medium or high": 1.0
+   }
+  },
+  "studio": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 42
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0125
+   }
+  },
+  "study": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.6625,
+    "medium or high": 1.0
+   }
+  },
+  "su": {
+   "training": {
+    "phishing": 45,
+    "ordinary": 25
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1225,
+    "medium or high": 0.7225
+   }
+  },
+  "support": {
+   "training": {
+    "phishing": 45,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.825,
+    "medium or high": 1.0
+   }
+  },
+  "surf": {
+   "training": {
+    "phishing": 18,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.7025,
+    "medium or high": 1.0
+   }
+  },
+  "systems": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.6625
+   }
+  },
+  "tas.gov.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 16
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "tc": {
+   "training": {
+    "phishing": 15,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.6125,
+    "medium or high": 0.995
+   }
+  },
+  "team": {
+   "training": {
+    "phishing": 62,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.57,
+    "medium or high": 0.995
+   }
+  },
+  "tech": {
+   "training": {
+    "phishing": 62,
+    "ordinary": 103
+   },
+   "crawled ordinary sites in the spent tables": 29,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.16
+   }
+  },
+  "technology": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1775
+   }
+  },
+  "tel": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.1825
+   }
+  },
+  "tirol": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "tk": {
+   "training": {
+    "phishing": 385,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.9,
+    "medium or high": 1.0
+   }
+  },
+  "tl": {
+   "training": {
+    "phishing": 13,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.755,
+    "medium or high": 1.0
+   }
+  },
+  "tm": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.04,
+    "medium or high": 0.3975
+   }
+  },
+  "tn": {
+   "training": {
+    "phishing": 15,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1225,
+    "medium or high": 0.8
+   }
+  },
+  "to": {
+   "training": {
+    "phishing": 71,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.14,
+    "medium or high": 0.8375
+   }
+  },
+  "today": {
+   "training": {
+    "phishing": 26,
+    "ordinary": 20
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.46
+   }
+  },
+  "tokyo": {
+   "training": {
+    "phishing": 25,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.2575
+   }
+  },
+  "tools": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.2075
+   }
+  },
+  "top": {
+   "training": {
+    "phishing": 2685,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 1.0,
+    "medium or high": 1.0
+   }
+  },
+  "tr": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.0825
+   }
+  },
+  "trade": {
+   "training": {
+    "phishing": 49,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.945,
+    "medium or high": 1.0
+   }
+  },
+  "travel": {
+   "training": {
+    "phishing": 1,
+    "ordinary": 33
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.01
+   }
+  },
+  "tv": {
+   "training": {
+    "phishing": 35,
+    "ordinary": 210
+   },
+   "crawled ordinary sites in the spent tables": 7,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0375
+   }
+  },
+  "tw": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.1725
+   }
+  },
+  "tx.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0175
+   }
+  },
+  "ua": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 27
+   },
+   "crawled ordinary sites in the spent tables": 8,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.0625
+   }
+  },
+  "ug": {
+   "training": {
+    "phishing": 11,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.785,
+    "medium or high": 1.0
+   }
+  },
+  "uk": {
+   "training": {
+    "phishing": 46,
+    "ordinary": 72
+   },
+   "crawled ordinary sites in the spent tables": 29,
+   "1.5": {
+    "high": 0.01,
+    "medium or high": 0.115
+   }
+  },
+  "uno": {
+   "training": {
+    "phishing": 6,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0125,
+    "medium or high": 0.1775
+   }
+  },
+  "us": {
+   "training": {
+    "phishing": 444,
+    "ordinary": 327
+   },
+   "crawled ordinary sites in the spent tables": 21,
+   "1.5": {
+    "high": 0.04,
+    "medium or high": 0.4625
+   }
+  },
+  "uy": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.025,
+    "medium or high": 0.1975
+   }
+  },
+  "uz": {
+   "training": {
+    "phishing": 12,
+    "ordinary": 11
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.03,
+    "medium or high": 0.2675
+   }
+  },
+  "va.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "vc": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 8,
+   "1.5": {
+    "high": 0.0375,
+    "medium or high": 0.4325
+   }
+  },
+  "vg": {
+   "training": {
+    "phishing": 10,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.605,
+    "medium or high": 0.9925
+   }
+  },
+  "vic.edu.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 7
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0025
+   }
+  },
+  "vic.gov.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 38
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "video": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.05,
+    "medium or high": 0.6425
+   }
+  },
+  "vip": {
+   "training": {
+    "phishing": 339,
+    "ordinary": 10
+   },
+   "crawled ordinary sites in the spent tables": 7,
+   "1.5": {
+    "high": 0.6275,
+    "medium or high": 0.9925
+   }
+  },
+  "vn": {
+   "training": {
+    "phishing": 75,
+    "ordinary": 89
+   },
+   "crawled ordinary sites in the spent tables": 30,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.135
+   }
+  },
+  "vu": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0725,
+    "medium or high": 0.6775
+   }
+  },
+  "wa.edu.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 6
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.005
+   }
+  },
+  "wa.gov.au": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 33
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0
+   }
+  },
+  "wales": {
+   "training": {
+    "phishing": 2,
+    "ordinary": 15
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.06
+   }
+  },
+  "wang": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.035,
+    "medium or high": 0.4975
+   }
+  },
+  "warszawa.pl": {
+   "training": {
+    "phishing": 7,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.005,
+    "medium or high": 0.3025
+   }
+  },
+  "waw.pl": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 4
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.12
+   }
+  },
+  "web.id": {
+   "training": {
+    "phishing": 44,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1975,
+    "medium or high": 0.9275
+   }
+  },
+  "website": {
+   "training": {
+    "phishing": 62,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.705,
+    "medium or high": 1.0
+   }
+  },
+  "wi.us": {
+   "training": {
+    "phishing": 0,
+    "ordinary": 8
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0,
+    "medium or high": 0.0075
+   }
+  },
+  "wiki": {
+   "training": {
+    "phishing": 42,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.38,
+    "medium or high": 0.9975
+   }
+  },
+  "win": {
+   "training": {
+    "phishing": 53,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.945,
+    "medium or high": 1.0
+   }
+  },
+  "work": {
+   "training": {
+    "phishing": 89,
+    "ordinary": 5
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.3125,
+    "medium or high": 0.9675
+   }
+  },
+  "works": {
+   "training": {
+    "phishing": 3,
+    "ordinary": 2
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0025,
+    "medium or high": 0.1225
+   }
+  },
+  "world": {
+   "training": {
+    "phishing": 90,
+    "ordinary": 18
+   },
+   "crawled ordinary sites in the spent tables": 20,
+   "1.5": {
+    "high": 0.2075,
+    "medium or high": 0.935
+   }
+  },
+  "ws": {
+   "training": {
+    "phishing": 212,
+    "ordinary": 17
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.2,
+    "medium or high": 0.8825
+   }
+  },
+  "wtf": {
+   "training": {
+    "phishing": 8,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0725,
+    "medium or high": 0.685
+   }
+  },
+  "xin": {
+   "training": {
+    "phishing": 38,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.3525,
+    "medium or high": 0.98
+   }
+  },
+  "xn--p1acf": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 3
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.2
+   }
+  },
+  "xn--p1ai": {
+   "training": {
+    "phishing": 21,
+    "ordinary": 19
+   },
+   "crawled ordinary sites in the spent tables": 26,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.15
+   }
+  },
+  "xyz": {
+   "training": {
+    "phishing": 3165,
+    "ordinary": 24
+   },
+   "crawled ordinary sites in the spent tables": 19,
+   "1.5": {
+    "high": 0.96,
+    "medium or high": 1.0
+   }
+  },
+  "yachts": {
+   "training": {
+    "phishing": 5,
+    "ordinary": 0
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0175,
+    "medium or high": 0.29
+   }
+  },
+  "yoga": {
+   "training": {
+    "phishing": 4,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.0075,
+    "medium or high": 0.1525
+   }
+  },
+  "zone": {
+   "training": {
+    "phishing": 9,
+    "ordinary": 1
+   },
+   "crawled ordinary sites in the spent tables": 0,
+   "1.5": {
+    "high": 0.1875,
+    "medium or high": 0.9075
+   }
+  }
+ }
+}

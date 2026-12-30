@@ -1,0 +1,2065 @@
+{
+  "split": "test",
+  "model_version": "1.2",
+  "model_sha256": "7a39565073087466a12567c950891ad1f2afc3061941908be16a15b437232e2f",
+  "threshold": 0.763729058856893,
+  "threshold_low": 0.45427361219871426,
+  "calibration": "sigmoid",
+  "max_fpr": 0.01,
+  "rows": 41064,
+  "phishing_share": 0.38515488018702515,
+  "ranking": {
+    "pr_auc": 0.9483635606160115,
+    "roc_auc": 0.9548232882862199
+  },
+  "operating": {
+    "threshold": 0.763729058856893,
+    "precision": 0.9865794907088782,
+    "recall": 0.7250885179564998,
+    "f1": 0.8358600583090379,
+    "fpr": 0.006178707224334601,
+    "tp": 11468,
+    "fp": 156,
+    "fn": 4348,
+    "tn": 25092
+  },
+  "slices": {
+    "bare": {
+      "rows": 30980,
+      "phishing": 10585,
+      "legitimate": 20395,
+      "recall": 0.6251299008030231,
+      "fpr": 0.006325079676391273
+    },
+    "deep": {
+      "rows": 10084,
+      "phishing": 5231,
+      "legitimate": 4853,
+      "recall": 0.92735614605238,
+      "fpr": 0.0055635689264372555
+    },
+    "legitimate_bare": {
+      "rows": 20395,
+      "phishing": 0,
+      "legitimate": 20395,
+      "recall": null,
+      "fpr": 0.006325079676391273
+    },
+    "legitimate_deep": {
+      "rows": 4853,
+      "phishing": 0,
+      "legitimate": 4853,
+      "recall": null,
+      "fpr": 0.0055635689264372555
+    },
+    "legitimate_with_query": {
+      "rows": 315,
+      "phishing": 0,
+      "legitimate": 315,
+      "recall": null,
+      "fpr": 0.006349206349206349
+    },
+    "legitimate_with_subdomain": {
+      "rows": 852,
+      "phishing": 0,
+      "legitimate": 852,
+      "recall": null,
+      "fpr": 0.05868544600938967
+    },
+    "phishing_on_hosting_platform": {
+      "rows": 5095,
+      "phishing": 5095,
+      "legitimate": 0,
+      "recall": 0.9990186457311089,
+      "fpr": null
+    },
+    "phishing_elsewhere": {
+      "rows": 10721,
+      "phishing": 10721,
+      "legitimate": 0,
+      "recall": 0.5949071914933308,
+      "fpr": null
+    },
+    "source:gdelt": {
+      "rows": 4388,
+      "phishing": 0,
+      "legitimate": 4388,
+      "recall": null,
+      "fpr": 0.0011394712853236098
+    },
+    "legitimate_deep:gdelt": {
+      "rows": 4388,
+      "phishing": 0,
+      "legitimate": 4388,
+      "recall": null,
+      "fpr": 0.0011394712853236098
+    },
+    "source:mendeley": {
+      "rows": 1474,
+      "phishing": 757,
+      "legitimate": 717,
+      "recall": 0.8163804491413474,
+      "fpr": 0.03905160390516039
+    },
+    "legitimate_bare:mendeley": {
+      "rows": 252,
+      "phishing": 0,
+      "legitimate": 252,
+      "recall": null,
+      "fpr": 0.023809523809523808
+    },
+    "legitimate_deep:mendeley": {
+      "rows": 465,
+      "phishing": 0,
+      "legitimate": 465,
+      "recall": null,
+      "fpr": 0.047311827956989246
+    },
+    "phishing:mendeley": {
+      "rows": 757,
+      "phishing": 757,
+      "legitimate": 0,
+      "recall": 0.8163804491413474,
+      "fpr": null
+    },
+    "source:phiusiil": {
+      "rows": 35202,
+      "phishing": 15059,
+      "legitimate": 20143,
+      "recall": 0.7204993691480178,
+      "fpr": 0.006106339671349849
+    },
+    "legitimate_bare:phiusiil": {
+      "rows": 20143,
+      "phishing": 0,
+      "legitimate": 20143,
+      "recall": null,
+      "fpr": 0.006106339671349849
+    },
+    "phishing:phiusiil": {
+      "rows": 15059,
+      "phishing": 15059,
+      "legitimate": 0,
+      "recall": 0.7204993691480178,
+      "fpr": null
+    },
+    "phishing_without_largest_domain": {
+      "rows": 12233,
+      "phishing": 12233,
+      "legitimate": 0,
+      "recall": 0.6445679718793428,
+      "fpr": null,
+      "excluded_domain": "repl.co"
+    }
+  },
+  "medium_band": {
+    "fpr": 0.0388149556400507,
+    "recall": 0.8161355589276682,
+    "levels": {
+      "legitimate": {
+        "Low": 0.9611850443599493,
+        "Medium": 0.03263624841571609,
+        "High": 0.006178707224334601
+      },
+      "phishing": {
+        "Low": 0.18386444107233182,
+        "Medium": 0.09104704097116843,
+        "High": 0.7250885179564998
+      }
+    }
+  },
+  "errors": {
+    "threshold": 0.763729058856893,
+    "false_positives": {
+      "count": 156,
+      "worst": [
+        {
+          "url": "hxxps://www[.]05top[.]tk",
+          "probability": 0.9894447711681135,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://swap[.]gg/r/h1z1swap",
+          "probability": 0.9873887161631899,
+          "source": "mendeley",
+          "pattern": "legitimate deep page"
+        },
+        {
+          "url": "hxxps://www[.]akkicris[.]site",
+          "probability": 0.9865042289359307,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxp://clioadams[.]azurewebsites[.]net/Account/Login?ReturnUrl=%2F",
+          "probability": 0.9849792601747047,
+          "source": "mendeley",
+          "pattern": "legitimate page with sign-in or account words"
+        },
+        {
+          "url": "hxxps://docs[.]oracle[.]com/cd/E11035_01/wls100/client/thinclient[.]html",
+          "probability": 0.9840027313166586,
+          "source": "mendeley",
+          "pattern": "legitimate deep page on a subdomain"
+        },
+        {
+          "url": "hxxps://www[.]625[.]uk[.]com",
+          "probability": 0.9815158045478581,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]equalpaydaychi[.]xyz",
+          "probability": 0.980573000613411,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://www[.]nuevaguia[.]xyz",
+          "probability": 0.9789938597156203,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://www[.]pwt[.]wroc[.]pl",
+          "probability": 0.9784781383128227,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]ipac[.]ac[.]ru",
+          "probability": 0.978291157647235,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://linuxmint[.]com[.]ru/",
+          "probability": 0.9759000919922062,
+          "source": "mendeley",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]rummygo[.]live",
+          "probability": 0.9738510252185621,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://www[.]awf[.]wroc[.]pl",
+          "probability": 0.9737213997207009,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]proxynova[.]com",
+          "probability": 0.9729650067216549,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://www[.]probloggertips[.]xyz",
+          "probability": 0.9720171514865361,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://www[.]suck[.]uk[.]com",
+          "probability": 0.9702872238766512,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]grb[.]uk[.]com",
+          "probability": 0.9683099820870854,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]bloodstock[.]uk[.]com",
+          "probability": 0.9671378811165529,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://www[.]update[.]ph",
+          "probability": 0.9656877383761867,
+          "source": "phiusiil",
+          "pattern": "legitimate page with sign-in or account words"
+        },
+        {
+          "url": "hxxps://www[.]cutt[.]ly",
+          "probability": 0.9649140265971664,
+          "source": "phiusiil",
+          "pattern": "legitimate bare domain whose name or ending the model distrusts"
+        },
+        {
+          "url": "hxxps://docs[.]oracle[.]com/cd/A97630_01/server[.]920/a96521/dba[.]htm",
+          "probability": 0.964140955301392,
+          "source": "mendeley",
+          "pattern": "legitimate deep page on a subdomain"
+        },
+        {
+          "url": "hxxps://www[.]sparkasse-nea[.]de/de/home[.]html",
+          "probability": 0.9639275693620111,
+          "source": "mendeley",
+          "pattern": "legitimate deep page"
+        },
+        {
+          "url": "hxxps://www[.]ue[.]wroc[.]pl",
+          "probability": 0.9632359175688312,
+          "source": "phiusiil",
+          "pattern": "legitimate site on a hosting platform"
+        },
+        {
+          "url": "hxxps://docs[.]oracle[.]com/cd/B14099_09/web[.]1012/b15901/xactions001[.]htm",
+          "probability": 0.9584428565578546,
+          "source": "mendeley",
+          "pattern": "legitimate deep page on a subdomain"
+        },
+        {
+          "url": "hxxps://topreviews[.]s3[.]amazonaws[.]com/reviews/169/traditional-jewish-desserts[.]html",
+          "probability": 0.9537137622683075,
+          "source": "mendeley",
+          "pattern": "legitimate site on a hosting platform"
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "legitimate bare domain whose name or ending the model distrusts",
+          "count": 81,
+          "share": 0.5192307692307693,
+          "example": "hxxps://www[.]05top[.]tk"
+        },
+        {
+          "pattern": "legitimate site on a hosting platform",
+          "count": 32,
+          "share": 0.20512820512820512,
+          "example": "hxxps://www[.]625[.]uk[.]com"
+        },
+        {
+          "pattern": "legitimate page with sign-in or account words",
+          "count": 14,
+          "share": 0.08974358974358974,
+          "example": "hxxp://clioadams[.]azurewebsites[.]net/Account/Login?ReturnUrl=%2F"
+        },
+        {
+          "pattern": "legitimate deep page on a subdomain",
+          "count": 13,
+          "share": 0.08333333333333333,
+          "example": "hxxps://docs[.]oracle[.]com/cd/E11035_01/wls100/client/thinclient[.]html"
+        },
+        {
+          "pattern": "legitimate deep page",
+          "count": 11,
+          "share": 0.07051282051282051,
+          "example": "hxxps://swap[.]gg/r/h1z1swap"
+        },
+        {
+          "pattern": "legitimate home page on a subdomain",
+          "count": 4,
+          "share": 0.02564102564102564,
+          "example": "hxxps://www[.]uy1[.]uninet[.]cm"
+        },
+        {
+          "pattern": "legitimate URL with a query string",
+          "count": 1,
+          "share": 0.00641025641025641,
+          "example": "hxxps://www[.]zestbeauty[.]com/?SID=mdusd9esm3hqpsbrgd4el8dah6"
+        }
+      ]
+    },
+    "false_negatives": {
+      "count": 4348,
+      "worst": [
+        {
+          "url": "hxxps://www[.]alaskausa[.]org/verify/update",
+          "probability": 0.000656661446367108,
+          "source": "mendeley",
+          "pattern": "deep URL on an ordinary-looking domain"
+        },
+        {
+          "url": "hxxp://www[.]mrbasic[.]com",
+          "probability": 0.001544288975204235,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]anonymouse[.]org",
+          "probability": 0.004286185665347466,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]lojasparavoce[.]pl/product-page/lavadora-brastemp-12kg-com-ciclo-tira-manchas-advanced-e-ciclo-antibolinha-tit%c3%a2n/",
+          "probability": 0.00504387953367954,
+          "source": "phiusiil",
+          "pattern": "deep URL on an ordinary-looking domain"
+        },
+        {
+          "url": "hxxp://www[.]cama[.]it",
+          "probability": 0.005312869284947192,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]homeresearch[.]ch",
+          "probability": 0.0058625551046577835,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]cinecast[.]ca",
+          "probability": 0.006336123743936158,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]publiccouncil[.]org",
+          "probability": 0.007195628888390255,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]ontologos[.]org",
+          "probability": 0.007255530877760441,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]smithtony[.]co[.]uk",
+          "probability": 0.008352144975483321,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]womenup[.]cz",
+          "probability": 0.008373893393231833,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]lawfoundation[.]on[.]ca",
+          "probability": 0.008950478393109673,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]amyu[.]org",
+          "probability": 0.009977953669491463,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]reneetten[.]nl",
+          "probability": 0.010780067290285501,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]shop[.]fm",
+          "probability": 0.011179391301780384,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]procareinsurance[.]gr",
+          "probability": 0.011325445709202218,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]mefound[.]com",
+          "probability": 0.01138855172055826,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]nergy[.]ca",
+          "probability": 0.011591001986267507,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]crabdance[.]com",
+          "probability": 0.011674701602401047,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]wikaba[.]com",
+          "probability": 0.011758853735426521,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxps://bit[.]do/EN9NET",
+          "probability": 0.012155307005185188,
+          "source": "mendeley",
+          "pattern": "deep URL on an ordinary-looking domain"
+        },
+        {
+          "url": "hxxp://www[.]3pimath[.]org",
+          "probability": 0.012322914026777283,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxp://www[.]michma[.]org",
+          "probability": 0.012844841804192412,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        },
+        {
+          "url": "hxxps://snip[.]ly/www[.]netflix[.]com-signIn-account/?userid=UidAq0Y3",
+          "probability": 0.013283755976332409,
+          "source": "mendeley",
+          "pattern": "deep URL on an ordinary-looking domain"
+        },
+        {
+          "url": "hxxp://www[.]angelbridge[.]jp",
+          "probability": 0.013370729228016257,
+          "source": "phiusiil",
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)"
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "bare ordinary-looking domain (nothing after the host, no subdomain)",
+          "count": 3207,
+          "share": 0.7375804967801288,
+          "example": "hxxp://www[.]mrbasic[.]com"
+        },
+        {
+          "pattern": "bare host with a subdomain",
+          "count": 756,
+          "share": 0.17387304507819687,
+          "example": "hxxps://account[.]jpamz[.]work[.]gd/"
+        },
+        {
+          "pattern": "deep URL on an ordinary-looking domain",
+          "count": 380,
+          "share": 0.08739650413983441,
+          "example": "hxxps://www[.]alaskausa[.]org/verify/update"
+        },
+        {
+          "pattern": "phishing on a hosting platform",
+          "count": 5,
+          "share": 0.0011499540018399263,
+          "example": "hxxp://bankofus[.]blogspot[.]se/"
+        }
+      ]
+    }
+  },
+  "challenge": {
+    "rows": 76,
+    "correct": 70,
+    "accuracy": 0.9210526315789473,
+    "by_label": {
+      "phishing": {
+        "rows": 32,
+        "correct": 32
+      },
+      "legitimate": {
+        "rows": 44,
+        "correct": 38
+      }
+    },
+    "by_category": {
+      "ip_host": {
+        "rows": 6,
+        "correct": 6
+      },
+      "at_trick": {
+        "rows": 2,
+        "correct": 2
+      },
+      "brand_in_subdomain": {
+        "rows": 7,
+        "correct": 7
+      },
+      "brand_in_domain": {
+        "rows": 2,
+        "correct": 2
+      },
+      "lookalike": {
+        "rows": 5,
+        "correct": 5
+      },
+      "punycode": {
+        "rows": 3,
+        "correct": 3
+      },
+      "homograph": {
+        "rows": 2,
+        "correct": 2
+      },
+      "free_hosting": {
+        "rows": 3,
+        "correct": 3
+      },
+      "suspicious_words": {
+        "rows": 2,
+        "correct": 2
+      },
+      "homepage": {
+        "rows": 3,
+        "correct": 3
+      },
+      "deep_page": {
+        "rows": 8,
+        "correct": 8
+      },
+      "university": {
+        "rows": 5,
+        "correct": 5
+      },
+      "government": {
+        "rows": 3,
+        "correct": 3
+      },
+      "long_query": {
+        "rows": 12,
+        "correct": 9
+      },
+      "real_login": {
+        "rows": 9,
+        "correct": 8
+      },
+      "shortener": {
+        "rows": 4,
+        "correct": 2
+      }
+    },
+    "misses": [
+      {
+        "url": "hxxps://docs[.]google[.]com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9985242972876625,
+        "risk_level": "High",
+        "category": "long_query",
+        "note": "shared document with a long identifier",
+        "correct": false
+      },
+      {
+        "url": "hxxps://outlook[.]office[.]com/mail/inbox/id/AAQkADk0ZjY%3D",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9813690382413598,
+        "risk_level": "High",
+        "category": "long_query",
+        "note": "web mail with an encoded identifier",
+        "correct": false
+      },
+      {
+        "url": "hxxps://www[.]dropbox[.]com/s/abcd1234efgh567/Report[.]pdf?dl=0",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9817192606269732,
+        "risk_level": "High",
+        "category": "long_query",
+        "note": "shared file link pattern",
+        "correct": false
+      },
+      {
+        "url": "hxxps://store[.]steampowered[.]com/app/730/CounterStrike_2/",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9559388528630061,
+        "risk_level": "High",
+        "category": "real_login",
+        "note": "store page on a brand subdomain",
+        "correct": false
+      },
+      {
+        "url": "hxxps://bit[.]ly/",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.991470320813921,
+        "risk_level": "High",
+        "category": "shortener",
+        "note": "home page of a link shortener",
+        "correct": false
+      },
+      {
+        "url": "hxxps://tinyurl[.]com/app",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9992659448430327,
+        "risk_level": "High",
+        "category": "shortener",
+        "note": "own page of a link shortener",
+        "correct": false
+      }
+    ],
+    "items": [
+      {
+        "url": "hxxp://192[.]168[.]1[.]10/paypal/login[.]php",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999988461621079,
+        "risk_level": "High",
+        "category": "ip_host",
+        "note": "private IP with a brand and a login page (example from the build prompt)",
+        "correct": true
+      },
+      {
+        "url": "hxxp://203[.]0[.]113[.]45/secure/bankofamerica/signin[.]html",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999987719826434,
+        "risk_level": "High",
+        "category": "ip_host",
+        "note": "documentation IP range with a bank name",
+        "correct": true
+      },
+      {
+        "url": "hxxp://198[.]51[.]100[.]23:8080/update/account/verify[.]php?id=83921",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999869761467981,
+        "risk_level": "High",
+        "category": "ip_host",
+        "note": "documentation IP with a port and three phishing words",
+        "correct": true
+      },
+      {
+        "url": "hxxp://0xC0A80101/login",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9995785690666089,
+        "risk_level": "High",
+        "category": "ip_host",
+        "note": "hexadecimal IP address",
+        "correct": true
+      },
+      {
+        "url": "hxxp://3232235777/webscr/login",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999558468587318,
+        "risk_level": "High",
+        "category": "ip_host",
+        "note": "decimal IP address",
+        "correct": true
+      },
+      {
+        "url": "hxxp://[2001:db8::1]/secure/login[.]php",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999975674158788,
+        "risk_level": "High",
+        "category": "ip_host",
+        "note": "IPv6 documentation address",
+        "correct": true
+      },
+      {
+        "url": "hxxp://paypal[.]com@198[.]51[.]100[.]77/login",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999998983255559,
+        "risk_level": "High",
+        "category": "at_trick",
+        "note": "brand before the @ and the real host is an IP",
+        "correct": true
+      },
+      {
+        "url": "hxxp://www[.]microsoft[.]com@account-verify-center[.]example-login[.]xyz/signin",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.999999959618216,
+        "risk_level": "High",
+        "category": "at_trick",
+        "note": "real brand domain used as the user part",
+        "correct": true
+      },
+      {
+        "url": "hxxps://paypal[.]com[.]secure-login[.]xyz/",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999995835515869,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "example from the build prompt",
+        "correct": true
+      },
+      {
+        "url": "hxxps://appleid[.]apple[.]com[.]verify-account-id[.]top/signin/",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.999999951975676,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "full brand host name as a subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://login[.]microsoftonline[.]com[.]office365-auth[.]site/common/oauth2",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999999944025624,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "real login host name as a subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxp://amazon[.]account-check-center[.]info/ap/signin?openid=1",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9995140382088763,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "brand as the first label",
+        "correct": true
+      },
+      {
+        "url": "hxxps://secure-chase-online[.]verify-user-id[.]club/login[.]php",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999995531701971,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "bank name inside a hyphenated subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxp://ebay[.]com-item-payment[.]auction-secure[.]icu/ws/eBayISAPI[.]dll?SignIn",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.99999984997653,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "brand followed by .com- in the subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]example-shop[.]com[.]account-suspended[.]buzz/unlock?session=8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999973916949778,
+        "risk_level": "High",
+        "category": "brand_in_subdomain",
+        "note": "no known brand but the same structure with a long session token",
+        "correct": true
+      },
+      {
+        "url": "hxxps://netflix-billing-update[.]com/account/payment",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9993436635456294,
+        "risk_level": "High",
+        "category": "brand_in_domain",
+        "note": "brand inside the registered domain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://metamask-wallet-restore[.]io/seed-phrase",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9992891779021517,
+        "risk_level": "High",
+        "category": "brand_in_domain",
+        "note": "wallet brand inside the registered domain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://signin[.]amaz0n-prime-renewal[.]com/ap/signin",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999697686891751,
+        "risk_level": "High",
+        "category": "lookalike",
+        "note": "zero in place of the letter o",
+        "correct": true
+      },
+      {
+        "url": "hxxps://paypa1-secure-login[.]com/",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999890109214384,
+        "risk_level": "High",
+        "category": "lookalike",
+        "note": "digit one in place of the letter l",
+        "correct": true
+      },
+      {
+        "url": "hxxps://g00gle-account-recovery[.]net/verify",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9990425137233112,
+        "risk_level": "High",
+        "category": "lookalike",
+        "note": "zeros in place of the letter o",
+        "correct": true
+      },
+      {
+        "url": "hxxp://faceb00k-security-check[.]com/checkpoint",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9986264783374778,
+        "risk_level": "High",
+        "category": "lookalike",
+        "note": "zeros in place of the letter o",
+        "correct": true
+      },
+      {
+        "url": "hxxps://steamcommunlty-trade-offer[.]ru/tradeoffer/new/?partner=123456",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9994149419243752,
+        "risk_level": "High",
+        "category": "lookalike",
+        "note": "misspelt brand (l for i) that no brand list contains",
+        "correct": true
+      },
+      {
+        "url": "hxxps://xn--pypal-4ve[.]com/login",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9980289230175654,
+        "risk_level": "High",
+        "category": "punycode",
+        "note": "punycode for paypal written with a Cyrillic a",
+        "correct": true
+      },
+      {
+        "url": "hxxps://xn--pple-43d[.]com/id",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9070459302107184,
+        "risk_level": "High",
+        "category": "punycode",
+        "note": "punycode for apple written with a Cyrillic a",
+        "correct": true
+      },
+      {
+        "url": "hxxps://xn--microsft-sbh[.]com/account",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9988291338715505,
+        "risk_level": "High",
+        "category": "punycode",
+        "note": "punycode for microsoft written with a Cyrillic o",
+        "correct": true
+      },
+      {
+        "url": "hxxps://p\u0430ypal[.]com/",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9770501087663181,
+        "risk_level": "High",
+        "category": "homograph",
+        "note": "Cyrillic a typed directly in the host",
+        "correct": true
+      },
+      {
+        "url": "hxxps://micros\u043eft[.]com/login",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9991403604601261,
+        "risk_level": "High",
+        "category": "homograph",
+        "note": "Cyrillic o typed directly in the host",
+        "correct": true
+      },
+      {
+        "url": "hxxps://wellsfargo-secure-update-28417[.]web[.]app/",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999998203552397,
+        "risk_level": "High",
+        "category": "free_hosting",
+        "note": "bank name on a free hosting platform",
+        "correct": true
+      },
+      {
+        "url": "hxxps://dhl-parcel-tracking-9931[.]firebaseapp[.]com/track",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999994652413038,
+        "risk_level": "High",
+        "category": "free_hosting",
+        "note": "courier brand on a free hosting platform",
+        "correct": true
+      },
+      {
+        "url": "hxxps://docusign-document-review[.]pages[.]dev/sign-in",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999804334664436,
+        "risk_level": "High",
+        "category": "free_hosting",
+        "note": "document brand on a free hosting platform",
+        "correct": true
+      },
+      {
+        "url": "hxxp://secure-login-update[.]accounts-verification[.]ga/webscr?cmd=_login",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.9999994913117892,
+        "risk_level": "High",
+        "category": "suspicious_words",
+        "note": "only generic phishing words on a free top-level domain",
+        "correct": true
+      },
+      {
+        "url": "hxxp://update-your-password-now[.]com/login/verify/account/confirm[.]php?user=victim@example[.]org",
+        "expected": "phishing",
+        "predicted": "phishing",
+        "probability": 0.999984168794793,
+        "risk_level": "High",
+        "category": "suspicious_words",
+        "note": "phishing words and a victim e-mail address",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]wikipedia[.]org/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.00021677992224903715,
+        "risk_level": "Low",
+        "category": "homepage",
+        "note": "example from the build prompt",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]example[.]com/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.006250143163260605,
+        "risk_level": "Low",
+        "category": "homepage",
+        "note": "reserved example domain",
+        "correct": true
+      },
+      {
+        "url": "hxxp://example[.]org/index[.]html?lang=en",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.013804927895935746,
+        "risk_level": "Low",
+        "category": "homepage",
+        "note": "reserved example domain over http with a query",
+        "correct": true
+      },
+      {
+        "url": "hxxps://en[.]wikipedia[.]org/wiki/Phishing",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.008517397530548471,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "article on a subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]bbc[.]co[.]uk/news/technology-12345678",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.003672430570395772,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "news article style",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]nytimes[.]com/2023/05/12/technology/phishing-scams[.]html",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.005113465946437513,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "news article style with a date",
+        "correct": true
+      },
+      {
+        "url": "hxxps://stackoverflow[.]com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.00016584613160977037,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "long question slug",
+        "correct": true
+      },
+      {
+        "url": "hxxps://github[.]com/scikit-learn/scikit-learn/blob/main/sklearn/linear_model/_logistic[.]py",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.01880776957213107,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "source file on a code host",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]python[.]org/downloads/release/python-31210/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.00411428478880441,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "download page",
+        "correct": true
+      },
+      {
+        "url": "hxxps://docs[.]python[.]org/3/library/urllib[.]parse[.]html#url-parsing",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.16033817697768563,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "documentation on a subdomain with a fragment",
+        "correct": true
+      },
+      {
+        "url": "hxxps://pypi[.]org/project/scikit-learn/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.0034105740157043545,
+        "risk_level": "Low",
+        "category": "deep_page",
+        "note": "package page",
+        "correct": true
+      },
+      {
+        "url": "hxxps://archive[.]ics[.]uci[.]edu/dataset/967/phiusiil+phishing+url+dataset",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.04654350750427816,
+        "risk_level": "Low",
+        "category": "university",
+        "note": "dataset page on a university subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]cs[.]ox[.]ac[.]uk/people/faculty[.]html",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.06481996527357808,
+        "risk_level": "Low",
+        "category": "university",
+        "note": "department subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://web[.]mit[.]edu/admissions/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.010789018368929239,
+        "risk_level": "Low",
+        "category": "university",
+        "note": "university subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]cl[.]cam[.]ac[.]uk/teaching/2324/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.18445359380256376,
+        "risk_level": "Low",
+        "category": "university",
+        "note": "department subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://cs[.]stanford[.]edu/people/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.008710398724113687,
+        "risk_level": "Low",
+        "category": "university",
+        "note": "department subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]irs[.]gov/individuals/get-transcript",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 5.226250926814237e-05,
+        "risk_level": "Low",
+        "category": "government",
+        "note": "government service page",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]gov[.]uk/government/organisations/hm-revenue-customs",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.0011980497417149532,
+        "risk_level": "Low",
+        "category": "government",
+        "note": "government organisation page",
+        "correct": true
+      },
+      {
+        "url": "hxxps://secure[.]login[.]gov/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 8.018520655867836e-05,
+        "risk_level": "Low",
+        "category": "government",
+        "note": "real sign-in service whose host name contains secure and login",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]google[.]com/search?q=how+to+spot+a+phishing+email&hl=en&source=hp&ei=abc123",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.07035516111516764,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "search with several parameters",
+        "correct": true
+      },
+      {
+        "url": "hxxps://accounts[.]google[.]com/signin/v2/identifier?service=mail&continue=https%3A%2F%2Fmail[.]google[.]com%2Fmail%2F&flowName=GlifWebSignIn",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.005217108234071459,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "real sign-in page with an encoded continue address",
+        "correct": true
+      },
+      {
+        "url": "hxxps://docs[.]google[.]com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9985242972876625,
+        "risk_level": "High",
+        "category": "long_query",
+        "note": "shared document with a long identifier",
+        "correct": false
+      },
+      {
+        "url": "hxxps://www[.]youtube[.]com/watch?v=dQw4w9WgXcQ&list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf&index=2",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.33924199340583255,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "video in a playlist",
+        "correct": true
+      },
+      {
+        "url": "hxxps://login[.]microsoftonline[.]com/common/oauth2/v2[.]0/authorize?client_id=4765445b-32c6-49b0-83e6-1d93765276ca&response_type=code&scope=openid",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.021961968700072065,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "real Microsoft sign-in address",
+        "correct": true
+      },
+      {
+        "url": "hxxps://support[.]microsoft[.]com/en-us/office/protect-yourself-from-phishing-0c7ea947-ba98-3bd9-7184-430e1f860a44",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.3272380668818367,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "support article with a long identifier",
+        "correct": true
+      },
+      {
+        "url": "hxxps://outlook[.]office[.]com/mail/inbox/id/AAQkADk0ZjY%3D",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9813690382413598,
+        "risk_level": "High",
+        "category": "long_query",
+        "note": "web mail with an encoded identifier",
+        "correct": false
+      },
+      {
+        "url": "hxxps://www[.]amazon[.]com/gp/help/customer/display[.]html?nodeId=GRFTMVHP4HXMESSP&ref_=hp_gt_sp_phish",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.15141599260222188,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "help page with tracking parameters",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]amazon[.]co[.]uk/dp/B08N5WRWNW?ref=ppx_yo2ov_dt_b_product_details&th=1",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.027033461107769365,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "product page with tracking parameters",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]ebay[.]com/itm/123456789012?hash=item1c9a2b3c4d:g:AbCdEfGhIjK",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.39961671336861804,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "listing with a hash parameter",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]dhl[.]com/us-en/home/tracking[.]html?tracking-id=1234567890",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.04707356587024886,
+        "risk_level": "Low",
+        "category": "long_query",
+        "note": "parcel tracking with an identifier",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]dropbox[.]com/s/abcd1234efgh567/Report[.]pdf?dl=0",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9817192606269732,
+        "risk_level": "High",
+        "category": "long_query",
+        "note": "shared file link pattern",
+        "correct": false
+      },
+      {
+        "url": "hxxps://www[.]paypal[.]com/signin",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.002853424740676089,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real sign-in page of a much imitated brand",
+        "correct": true
+      },
+      {
+        "url": "hxxps://github[.]com/login",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.00044255048112418096,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real sign-in page",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]netflix[.]com/login",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.007712496080242174,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real sign-in page of a much imitated brand",
+        "correct": true
+      },
+      {
+        "url": "hxxps://appleid[.]apple[.]com/account/manage",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.10662464084613173,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real account page on a brand subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://myaccount[.]google[.]com/security-checkup",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.005808527558631078,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real account page on a brand subdomain",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]bankofamerica[.]com/online-banking/sign-in/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.0004213468904822253,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real bank sign-in path",
+        "correct": true
+      },
+      {
+        "url": "hxxps://www[.]chase[.]com/personal/credit-cards",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.08116357233484603,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "real bank page",
+        "correct": true
+      },
+      {
+        "url": "hxxps://store[.]steampowered[.]com/app/730/CounterStrike_2/",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9559388528630061,
+        "risk_level": "High",
+        "category": "real_login",
+        "note": "store page on a brand subdomain",
+        "correct": false
+      },
+      {
+        "url": "hxxps://www[.]linkedin[.]com/in/some-person-123456789/",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.06466989500072762,
+        "risk_level": "Low",
+        "category": "real_login",
+        "note": "profile page pattern",
+        "correct": true
+      },
+      {
+        "url": "hxxps://youtu[.]be/dQw4w9WgXcQ",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.0200237427282353,
+        "risk_level": "Low",
+        "category": "shortener",
+        "note": "well-known video short link",
+        "correct": true
+      },
+      {
+        "url": "hxxps://bit[.]ly/",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.991470320813921,
+        "risk_level": "High",
+        "category": "shortener",
+        "note": "home page of a link shortener",
+        "correct": false
+      },
+      {
+        "url": "hxxps://tinyurl[.]com/app",
+        "expected": "legitimate",
+        "predicted": "phishing",
+        "probability": 0.9992659448430327,
+        "risk_level": "High",
+        "category": "shortener",
+        "note": "own page of a link shortener",
+        "correct": false
+      },
+      {
+        "url": "hxxps://aka[.]ms/MFASetup",
+        "expected": "legitimate",
+        "predicted": "legitimate",
+        "probability": 0.32955070279372356,
+        "risk_level": "Low",
+        "category": "shortener",
+        "note": "Microsoft's own short link",
+        "correct": true
+      }
+    ]
+  },
+  "importance": [
+    {
+      "name": "character n-grams",
+      "group": "block",
+      "description": "All 3-5 character fragments of the normalised URL together",
+      "mean_abs_contribution": 1.356582760810852
+    },
+    {
+      "name": "top-level domain",
+      "group": "block",
+      "description": "The ending of the domain name (.com, .xyz, ...), one weight per ending",
+      "mean_abs_contribution": 1.1636459827423096
+    },
+    {
+      "name": "n_hyphens",
+      "group": "counts",
+      "description": "Number of hyphens",
+      "mean_abs_contribution": 0.9634840488433838
+    },
+    {
+      "name": "is_hosting_platform",
+      "group": "host",
+      "description": "Host is a platform where anyone can publish pages (user-content list or private public suffix)",
+      "mean_abs_contribution": 0.7297936081886292
+    },
+    {
+      "name": "host_n_hyphens",
+      "group": "counts",
+      "description": "Number of hyphens in the host name",
+      "mean_abs_contribution": 0.7076056003570557
+    },
+    {
+      "name": "longest_digit_run",
+      "group": "randomness",
+      "description": "Longest run of consecutive digits",
+      "mean_abs_contribution": 0.6883915662765503
+    },
+    {
+      "name": "path_entropy",
+      "group": "randomness",
+      "description": "Shannon entropy of the path and query (bits per character)",
+      "mean_abs_contribution": 0.6409410834312439
+    },
+    {
+      "name": "n_subdomains",
+      "group": "host",
+      "description": "Number of subdomain levels in front of the registered domain",
+      "mean_abs_contribution": 0.583149790763855
+    },
+    {
+      "name": "path_length",
+      "group": "length",
+      "description": "Characters in the path",
+      "mean_abs_contribution": 0.5784474015235901
+    },
+    {
+      "name": "n_digits",
+      "group": "counts",
+      "description": "Number of digits",
+      "mean_abs_contribution": 0.575886070728302
+    },
+    {
+      "name": "path_depth",
+      "group": "randomness",
+      "description": "Number of folders in the path",
+      "mean_abs_contribution": 0.47439849376678467
+    },
+    {
+      "name": "popular_main_100k",
+      "group": "reputation",
+      "description": "Registered domain is among the 100,000 most used, the URL is on its main or sign-in host, and nothing speaks against counting that",
+      "mean_abs_contribution": 0.3936356008052826
+    },
+    {
+      "name": "sign_in_words_unvouched",
+      "group": "words",
+      "description": "Sign-in or account words in a URL on a domain that is not widely used, or where something speaks against counting its popularity",
+      "mean_abs_contribution": 0.346849262714386
+    },
+    {
+      "name": "longest_token_length",
+      "group": "length",
+      "description": "Length of the longest unbroken run of letters and digits",
+      "mean_abs_contribution": 0.3302575647830963
+    },
+    {
+      "name": "host_n_digits",
+      "group": "counts",
+      "description": "Number of digits in the host name",
+      "mean_abs_contribution": 0.3010069727897644
+    },
+    {
+      "name": "n_slashes",
+      "group": "counts",
+      "description": "Number of slashes after the host",
+      "mean_abs_contribution": 0.3005719780921936
+    },
+    {
+      "name": "url_length",
+      "group": "length",
+      "description": "Characters in the URL (scheme and www. not counted)",
+      "mean_abs_contribution": 0.2388080507516861
+    },
+    {
+      "name": "n_suspicious_words_path",
+      "group": "words",
+      "description": "Sign-in or account words (login, verify, billing, ...) in the path or query",
+      "mean_abs_contribution": 0.1908513307571411
+    },
+    {
+      "name": "letter_ratio",
+      "group": "counts",
+      "description": "Share of characters that are letters",
+      "mean_abs_contribution": 0.180646151304245
+    },
+    {
+      "name": "host_length",
+      "group": "length",
+      "description": "Characters in the host name",
+      "mean_abs_contribution": 0.1255996972322464
+    },
+    {
+      "name": "consonant_vowel_ratio",
+      "group": "randomness",
+      "description": "Consonants per vowel in the host name",
+      "mean_abs_contribution": 0.10085386782884598
+    },
+    {
+      "name": "n_question_marks",
+      "group": "counts",
+      "description": "Number of question marks",
+      "mean_abs_contribution": 0.08372089266777039
+    },
+    {
+      "name": "digit_ratio",
+      "group": "counts",
+      "description": "Share of characters that are digits",
+      "mean_abs_contribution": 0.08270897716283798
+    },
+    {
+      "name": "n_suspicious_words_host",
+      "group": "words",
+      "description": "Sign-in or account words (login, verify, secure, ...) in the host name",
+      "mean_abs_contribution": 0.0826307013630867
+    },
+    {
+      "name": "popular_main_10k",
+      "group": "reputation",
+      "description": "Registered domain is among the 10,000 most used, the URL is on its main or sign-in host, and nothing speaks against counting that",
+      "mean_abs_contribution": 0.07559783011674881
+    },
+    {
+      "name": "domain_length",
+      "group": "length",
+      "description": "Characters in the registered domain name, without its ending",
+      "mean_abs_contribution": 0.0625881478190422
+    },
+    {
+      "name": "query_length",
+      "group": "length",
+      "description": "Characters in the query string",
+      "mean_abs_contribution": 0.05942400172352791
+    },
+    {
+      "name": "email_in_url",
+      "group": "tricks",
+      "description": "An e-mail address appears in the path, query or fragment",
+      "mean_abs_contribution": 0.046003881841897964
+    },
+    {
+      "name": "n_dots",
+      "group": "counts",
+      "description": "Number of dots",
+      "mean_abs_contribution": 0.045211080461740494
+    },
+    {
+      "name": "brand_in_subdomain",
+      "group": "tricks",
+      "description": "A brand name in the subdomain of a domain that is not the brand's",
+      "mean_abs_contribution": 0.042545173317193985
+    },
+    {
+      "name": "brand_in_path",
+      "group": "tricks",
+      "description": "A brand name in the path of a domain that is not the brand's",
+      "mean_abs_contribution": 0.04176848381757736
+    },
+    {
+      "name": "n_equals",
+      "group": "counts",
+      "description": "Number of '=' signs",
+      "mean_abs_contribution": 0.03650463744997978
+    },
+    {
+      "name": "is_shortener",
+      "group": "tricks",
+      "description": "Host is a link-shortening service",
+      "mean_abs_contribution": 0.03133886307477951
+    },
+    {
+      "name": "brand_in_domain",
+      "group": "tricks",
+      "description": "The registered domain imitates a brand without being its official domain",
+      "mean_abs_contribution": 0.029480822384357452
+    },
+    {
+      "name": "n_at",
+      "group": "counts",
+      "description": "Number of '@' characters",
+      "mean_abs_contribution": 0.02218451537191868
+    },
+    {
+      "name": "n_underscores",
+      "group": "counts",
+      "description": "Number of underscores",
+      "mean_abs_contribution": 0.021354155614972115
+    },
+    {
+      "name": "brand_typo",
+      "group": "tricks",
+      "description": "A word of the host name is a well-known brand with one typing error",
+      "mean_abs_contribution": 0.01603095233440399
+    },
+    {
+      "name": "host_is_ip",
+      "group": "host",
+      "description": "Host is an IP address instead of a domain name",
+      "mean_abs_contribution": 0.015496542677283287
+    },
+    {
+      "name": "popular_main_1k",
+      "group": "reputation",
+      "description": "Registered domain is among the 1,000 most used, the URL is on its main or sign-in host, and nothing speaks against counting that",
+      "mean_abs_contribution": 0.01268367562443018
+    },
+    {
+      "name": "uppercase_ratio",
+      "group": "randomness",
+      "description": "Share of upper-case letters in the path and query",
+      "mean_abs_contribution": 0.012677861377596855
+    },
+    {
+      "name": "http_token",
+      "group": "tricks",
+      "description": "'http' inside the host, path or query",
+      "mean_abs_contribution": 0.01254879031330347
+    },
+    {
+      "name": "n_other_special",
+      "group": "counts",
+      "description": "Number of other punctuation characters",
+      "mean_abs_contribution": 0.01220338698476553
+    },
+    {
+      "name": "n_percent",
+      "group": "counts",
+      "description": "Number of '%' characters (percent-encoding)",
+      "mean_abs_contribution": 0.008502906188368797
+    },
+    {
+      "name": "double_slash_in_path",
+      "group": "tricks",
+      "description": "'//' inside the path",
+      "mean_abs_contribution": 0.007940813899040222
+    },
+    {
+      "name": "n_ampersands",
+      "group": "counts",
+      "description": "Number of '&' separators",
+      "mean_abs_contribution": 0.0021379750687628984
+    },
+    {
+      "name": "has_port",
+      "group": "host",
+      "description": "An explicit port number is given",
+      "mean_abs_contribution": 0.0020320252515375614
+    },
+    {
+      "name": "n_letters",
+      "group": "counts",
+      "description": "Number of letters",
+      "mean_abs_contribution": 0.0016615672502666712
+    },
+    {
+      "name": "n_tildes",
+      "group": "counts",
+      "description": "Number of '~' characters",
+      "mean_abs_contribution": 0.0011329174740239978
+    },
+    {
+      "name": "has_punycode",
+      "group": "host",
+      "description": "Host has a label in another alphabet or with accented letters (sent as punycode, 'xn--'; typed either way)",
+      "mean_abs_contribution": 0.0005301503115333617
+    },
+    {
+      "name": "has_userinfo",
+      "group": "tricks",
+      "description": "Text before an '@' in the host part",
+      "mean_abs_contribution": 0.00040148315019905567
+    },
+    {
+      "name": "host_entropy",
+      "group": "randomness",
+      "description": "Shannon entropy of the host name (bits per character)",
+      "mean_abs_contribution": 0.00028101459611207247
+    },
+    {
+      "name": "has_non_ascii",
+      "group": "host",
+      "description": "Non-ASCII characters after the host name (path, query or user part)",
+      "mean_abs_contribution": 6.404532177839428e-05
+    }
+  ],
+  "top_tlds": {
+    "raise": [
+      {
+        "name": "cf",
+        "coefficient": 6.408848285675049
+      },
+      {
+        "name": "ml",
+        "coefficient": 6.074368000030518
+      },
+      {
+        "name": "gq",
+        "coefficient": 5.6975908279418945
+      },
+      {
+        "name": "top",
+        "coefficient": 5.464136600494385
+      },
+      {
+        "name": "ga",
+        "coefficient": 5.417828559875488
+      },
+      {
+        "name": "page",
+        "coefficient": 4.698331832885742
+      },
+      {
+        "name": "icu",
+        "coefficient": 4.544845104217529
+      },
+      {
+        "name": "tk",
+        "coefficient": 3.9948837757110596
+      },
+      {
+        "name": "win",
+        "coefficient": 3.9530582427978516
+      },
+      {
+        "name": "xyz",
+        "coefficient": 3.8457183837890625
+      },
+      {
+        "name": "lc",
+        "coefficient": 3.8328211307525635
+      },
+      {
+        "name": "buzz",
+        "coefficient": 3.801424503326416
+      },
+      {
+        "name": "cfd",
+        "coefficient": 3.7952632904052734
+      },
+      {
+        "name": "cyou",
+        "coefficient": 3.6962690353393555
+      },
+      {
+        "name": "ug",
+        "coefficient": 3.4429538249969482
+      }
+    ],
+    "lower": [
+      {
+        "name": "gov",
+        "coefficient": -5.150948524475098
+      },
+      {
+        "name": "mil",
+        "coefficient": -5.117213726043701
+      },
+      {
+        "name": "edu",
+        "coefficient": -4.96401834487915
+      },
+      {
+        "name": "co.jp",
+        "coefficient": -3.605851173400879
+      },
+      {
+        "name": "ac.jp",
+        "coefficient": -3.405165672302246
+      },
+      {
+        "name": "br",
+        "coefficient": -3.3290152549743652
+      },
+      {
+        "name": "bg",
+        "coefficient": -3.049161434173584
+      },
+      {
+        "name": "lg.jp",
+        "coefficient": -3.0324513912200928
+      },
+      {
+        "name": "net.pe",
+        "coefficient": -3.022209405899048
+      },
+      {
+        "name": "go.jp",
+        "coefficient": -3.0111067295074463
+      },
+      {
+        "name": "com.gt",
+        "coefficient": -2.9810450077056885
+      },
+      {
+        "name": "ch",
+        "coefficient": -2.924774646759033
+      },
+      {
+        "name": "ac.uk",
+        "coefficient": -2.9175240993499756
+      },
+      {
+        "name": "fi",
+        "coefficient": -2.901707887649536
+      },
+      {
+        "name": "edu.cn",
+        "coefficient": -2.899202823638916
+      }
+    ]
+  },
+  "top_ngrams": {
+    "raise": [
+      {
+        "name": "dns",
+        "coefficient": 6.046420097351074
+      },
+      {
+        "name": "mail",
+        "coefficient": 5.615405082702637
+      },
+      {
+        "name": "hp ",
+        "coefficient": 5.249155521392822
+      },
+      {
+        "name": "php ",
+        "coefficient": 5.248705863952637
+      },
+      {
+        "name": ".php ",
+        "coefficient": 5.247632026672363
+      },
+      {
+        "name": "/wp",
+        "coefficient": 5.2427263259887695
+      },
+      {
+        "name": "prox",
+        "coefficient": 4.828640460968018
+      },
+      {
+        "name": "host",
+        "coefficient": 4.75623083114624
+      },
+      {
+        "name": "/wp-",
+        "coefficient": 4.729046821594238
+      },
+      {
+        "name": "wp-",
+        "coefficient": 4.496048927307129
+      },
+      {
+        "name": ".de",
+        "coefficient": 4.439172744750977
+      },
+      {
+        "name": " ur",
+        "coefficient": 4.381498336791992
+      },
+      {
+        "name": "nft",
+        "coefficient": 4.376631736755371
+      },
+      {
+        "name": "365",
+        "coefficient": 4.224458694458008
+      },
+      {
+        "name": "web",
+        "coefficient": 4.069326877593994
+      },
+      {
+        "name": "-rd",
+        "coefficient": 4.05833625793457
+      },
+      {
+        "name": "hide",
+        "coefficient": 4.03149938583374
+      },
+      {
+        "name": "dns.",
+        "coefficient": 3.83439564704895
+      },
+      {
+        "name": "stak",
+        "coefficient": 3.798330783843994
+      },
+      {
+        "name": " ip",
+        "coefficient": 3.7522385120391846
+      }
+    ],
+    "lower": [
+      {
+        "name": "/20",
+        "coefficient": -6.444477558135986
+      },
+      {
+        "name": " m.",
+        "coefficient": -5.610197067260742
+      },
+      {
+        "name": ".go",
+        "coefficient": -5.219311237335205
+      },
+      {
+        "name": "/202",
+        "coefficient": -5.212632179260254
+      },
+      {
+        "name": "201",
+        "coefficient": -4.998499870300293
+      },
+      {
+        "name": " mr",
+        "coefficient": -4.770256996154785
+      },
+      {
+        "name": " en.",
+        "coefficient": -4.755555152893066
+      },
+      {
+        "name": "and",
+        "coefficient": -4.452227592468262
+      },
+      {
+        "name": " 4d",
+        "coefficient": -4.027207851409912
+      },
+      {
+        "name": "/tag",
+        "coefficient": -3.915724992752075
+      },
+      {
+        "name": "/ta",
+        "coefficient": -3.8501522541046143
+      },
+      {
+        "name": "en/",
+        "coefficient": -3.841831922531128
+      },
+      {
+        "name": "ws/",
+        "coefficient": -3.8211538791656494
+      },
+      {
+        "name": "/2023",
+        "coefficient": -3.787062168121338
+      },
+      {
+        "name": ".pdf ",
+        "coefficient": -3.7626593112945557
+      },
+      {
+        "name": "/news",
+        "coefficient": -3.702361822128296
+      },
+      {
+        "name": "/en/",
+        "coefficient": -3.6885316371917725
+      },
+      {
+        "name": "202",
+        "coefficient": -3.5987298488616943
+      },
+      {
+        "name": "news/",
+        "coefficient": -3.5744307041168213
+      },
+      {
+        "name": "typ",
+        "coefficient": -3.5574872493743896
+      }
+    ]
+  }
+}

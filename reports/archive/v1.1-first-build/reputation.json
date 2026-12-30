@@ -1,0 +1,375 @@
+{
+  "seed": 42,
+  "C": 3.0,
+  "train_rows": 192679,
+  "validation_rows": 40157,
+  "guard": {
+    "group": "legitimate validation URLs on domains outside the Tranco top 1M",
+    "rows": 14202,
+    "max_rate": 0.007674975355583721,
+    "source": "v1.0 baseline"
+  },
+  "v1.0": {
+    "pr_auc": 0.9444885783035344,
+    "roc_auc": 0.9521939778127151,
+    "recall": 0.7634684107612434,
+    "fpr": 0.009989733870330884,
+    "sets": {
+      "legit_signin": {
+        "rows": 440,
+        "high": 374,
+        "medium": 28,
+        "low": 38,
+        "errors": 0,
+        "share_high": 0.85,
+        "share_medium_or_high": 0.9136363636363637
+      },
+      "lookalike_tricks": {
+        "rows": 118,
+        "high": 117,
+        "medium": 1,
+        "low": 0,
+        "errors": 0,
+        "share_high": 0.9915254237288136,
+        "share_medium_or_high": 1.0
+      },
+      "hosted_phishing": {
+        "rows": 78,
+        "high": 78,
+        "medium": 0,
+        "low": 0,
+        "errors": 0,
+        "share_high": 1.0,
+        "share_medium_or_high": 1.0
+      }
+    }
+  },
+  "variants": [
+    {
+      "variant": "none",
+      "description": "hosting list, typosquats and additions; no popularity",
+      "pr_auc": 0.9436901722536687,
+      "roc_auc": 0.9517101141097168,
+      "plain": {
+        "recall": 0.7530173285685389,
+        "fpr": 0.009989733870330884,
+        "unranked_fpr": 0.007674975355583721
+      },
+      "recall": 0.7530173285685389,
+      "fpr": 0.009989733870330884,
+      "unranked_fpr": 0.007674975355583721,
+      "ranked_fpr": 0.012944983818770227,
+      "unranked_recall": 0.5881033872300248,
+      "ranked_recall": 0.9727901855929537,
+      "vouched_phishing": {
+        "rows": 144,
+        "caught": 98
+      },
+      "vouched_legitimate": {
+        "rows": 4624,
+        "flagged": 49
+      },
+      "fit_seconds": 25.3,
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 44,
+          "medium_or_high": 97,
+          "high_examples": [
+            "hxxps://events[.]chase[.]com/login[.]php",
+            "hxxps://events[.]chase[.]com/forgot[.]php",
+            "hxxps://secure[.]bankofamerica[.]com/auth/signon/?reason=NEA",
+            "hxxps://verified[.]capitalone[.]com/auth/",
+            "hxxps://mft[.]truist[.]com/Signon/login[.]html",
+            "hxxps://identity[.]enterprisespendplatform[.]truist[.]com/login",
+            "hxxps://events[.]natwest[.]com/login[.]php",
+            "hxxps://events[.]natwest[.]com/forgot[.]php",
+            "hxxps://sharetrading[.]westpac[.]com[.]au/login",
+            "hxxps://gem[.]scotiabank[.]com/login[.]php",
+            "hxxps://gem[.]scotiabank[.]com/forgot[.]php",
+            "hxxps://homeloans[.]kotak[.]com/otp-verification"
+          ]
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 108,
+          "medium_or_high": 112,
+          "not_high": [
+            "hxxp://rnicrosoft[.]com/account/signin",
+            "hxxps://lnstagram[.]com/accounts/login",
+            "hxxp://twltter[.]com/login",
+            "hxxps://gooogle[.]com/accounts/signin",
+            "hxxp://www[.]yah00[.]com/account/login",
+            "hxxps://bankofamerlca[.]com/login/sign-in",
+            "hxxps://www[.]githuub[.]com/login",
+            "hxxp://steampovvered[.]com/login",
+            "hxxps://ebaay[.]com/signin",
+            "hxxp://adobee[.]com/account/sign-in"
+          ]
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 77,
+          "medium_or_high": 77,
+          "not_high": [
+            "hxxps://sites[.]google[.]com/view/m365-password-expiry/sign-in"
+          ]
+        },
+        "challenge": {
+          "rows": 44,
+          "high": 9,
+          "medium_or_high": 14,
+          "high_examples": [
+            "hxxps://accounts[.]google[.]com/signin/v2/identifier?service=mail&continue=https%3A%2F%2Fmail[.]google[.]com%2Fmail%2F&flowName=GlifWebSignIn",
+            "hxxps://docs[.]google[.]com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing",
+            "hxxps://www[.]youtube[.]com/watch?v=dQw4w9WgXcQ&list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf&index=2",
+            "hxxps://outlook[.]office[.]com/mail/inbox/id/AAQkADk0ZjY%3D",
+            "hxxps://www[.]dropbox[.]com/s/abcd1234efgh567/Report[.]pdf?dl=0",
+            "hxxps://store[.]steampowered[.]com/app/730/CounterStrike_2/",
+            "hxxps://bit[.]ly/",
+            "hxxps://tinyurl[.]com/app",
+            "hxxps://aka[.]ms/MFASetup"
+          ]
+        }
+      }
+    },
+    {
+      "variant": "C-a",
+      "description": "popularity as model features",
+      "pr_auc": 0.9476459751139409,
+      "roc_auc": 0.9558322271724112,
+      "plain": {
+        "recall": 0.7623221630368822,
+        "fpr": 0.009989733870330884,
+        "unranked_fpr": 0.007956625827348261
+      },
+      "recall": 0.7621198840267008,
+      "fpr": 0.009792308299770987,
+      "unranked_fpr": 0.007674975355583721,
+      "ranked_fpr": 0.012495505213951815,
+      "unranked_recall": 0.6050985483299893,
+      "ranked_recall": 0.9713746461151306,
+      "vouched_phishing": {
+        "rows": 144,
+        "caught": 53
+      },
+      "vouched_legitimate": {
+        "rows": 4624,
+        "flagged": 9
+      },
+      "fit_seconds": 23.2,
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 4,
+          "medium_or_high": 11,
+          "high_examples": [
+            "hxxps://homeloans[.]kotak[.]com/otp-verification",
+            "hxxps://discountify[.]id[.]me/auth",
+            "hxxps://api[.]id[.]me/oauth/authorize?client_id=7771cbf2cf9f72c63d02b211c1d409df&redirect_uri=https://discountify[.]id[.]me/oauth/callback/sylvox&response_type=code&scope=responder",
+            "hxxps://id[.]sonyentertainmentnetwork[.]com/id/management/#/p/security"
+          ]
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium_or_high": 118,
+          "not_high": []
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium_or_high": 78,
+          "not_high": []
+        },
+        "challenge": {
+          "rows": 44,
+          "high": 4,
+          "medium_or_high": 5,
+          "high_examples": [
+            "hxxps://docs[.]google[.]com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing",
+            "hxxps://www[.]dropbox[.]com/s/abcd1234efgh567/Report[.]pdf?dl=0",
+            "hxxps://bit[.]ly/",
+            "hxxps://tinyurl[.]com/app"
+          ]
+        }
+      },
+      "effect_of_firing_once_in_log_odds": {
+        "popular_main_1k": -2.8564583059644373,
+        "popular_main_10k": -3.4251059835829265,
+        "popular_main_100k": -2.970428814240203,
+        "popular_sub_1k": -5.1305443314767105,
+        "popular_sub_10k": -4.360541184363056,
+        "popular_sub_100k": -2.780327647341488,
+        "sign_in_words_unvouched": 4.067472053186532,
+        "is_hosting_platform": 2.1309081133570684,
+        "brand_typo": 2.456203442319836,
+        "brand_in_domain": 1.5098902534012826,
+        "n_suspicious_words_path": -2.6776993320488245
+      }
+    },
+    {
+      "variant": "C-b",
+      "description": "popularity after the model (second stage on validation)",
+      "pr_auc": 0.9470622860290759,
+      "roc_auc": 0.9555193959660904,
+      "plain": {
+        "recall": 0.757400040455802,
+        "fpr": 0.009989733870330884,
+        "unranked_fpr": 0.009576116039994366
+      },
+      "recall": 0.7504551277729081,
+      "fpr": 0.008370844191739715,
+      "unranked_fpr": 0.007674975355583721,
+      "ranked_fpr": 0.009259259259259259,
+      "unranked_recall": 0.5881033872300248,
+      "ranked_recall": 0.9668134633532557,
+      "vouched_phishing": {
+        "rows": 144,
+        "caught": 60
+      },
+      "vouched_legitimate": {
+        "rows": 4624,
+        "flagged": 8
+      },
+      "fit_seconds": 0.0,
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 7,
+          "medium_or_high": 29,
+          "high_examples": [
+            "hxxps://gem[.]scotiabank[.]com/login[.]php",
+            "hxxps://homeloans[.]kotak[.]com/otp-verification",
+            "hxxps://fastlane[.]paypal[.]com/fastlane/login",
+            "hxxps://ads[.]alibaba[.]com/signin[.]htm",
+            "hxxps://discountify[.]id[.]me/auth",
+            "hxxps://api[.]id[.]me/oauth/authorize?client_id=7771cbf2cf9f72c63d02b211c1d409df&redirect_uri=https://discountify[.]id[.]me/oauth/callback/sylvox&response_type=code&scope=responder",
+            "hxxps://id[.]sonyentertainmentnetwork[.]com/id/management/#/p/security"
+          ]
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 108,
+          "medium_or_high": 112,
+          "not_high": [
+            "hxxp://rnicrosoft[.]com/account/signin",
+            "hxxps://lnstagram[.]com/accounts/login",
+            "hxxp://twltter[.]com/login",
+            "hxxps://gooogle[.]com/accounts/signin",
+            "hxxp://www[.]yah00[.]com/account/login",
+            "hxxps://bankofamerlca[.]com/login/sign-in",
+            "hxxps://www[.]githuub[.]com/login",
+            "hxxp://steampovvered[.]com/login",
+            "hxxps://ebaay[.]com/signin",
+            "hxxp://adobee[.]com/account/sign-in"
+          ]
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 77,
+          "medium_or_high": 77,
+          "not_high": [
+            "hxxps://sites[.]google[.]com/view/m365-password-expiry/sign-in"
+          ]
+        },
+        "challenge": {
+          "rows": 44,
+          "high": 6,
+          "medium_or_high": 9,
+          "high_examples": [
+            "hxxps://accounts[.]google[.]com/signin/v2/identifier?service=mail&continue=https%3A%2F%2Fmail[.]google[.]com%2Fmail%2F&flowName=GlifWebSignIn",
+            "hxxps://docs[.]google[.]com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing",
+            "hxxps://outlook[.]office[.]com/mail/inbox/id/AAQkADk0ZjY%3D",
+            "hxxps://www[.]dropbox[.]com/s/abcd1234efgh567/Report[.]pdf?dl=0",
+            "hxxps://bit[.]ly/",
+            "hxxps://tinyurl[.]com/app"
+          ]
+        }
+      },
+      "credits_in_log_odds": {
+        "popular_main_1k": -1.0524890422821045,
+        "popular_main_10k": -2.898998737335205,
+        "popular_main_100k": -2.717914581298828,
+        "popular_sub_1k": -1.27196204662323,
+        "popular_sub_10k": -2.6406779289245605,
+        "popular_sub_100k": -1.8642621040344238
+      },
+      "slope": 1.0563386678695679
+    },
+    {
+      "variant": "C-b+",
+      "description": "as C-b, with the unvouched-words feature in the model",
+      "pr_auc": 0.9473844599330006,
+      "roc_auc": 0.9555957863901492,
+      "plain": {
+        "recall": 0.7637381161081519,
+        "fpr": 0.009989733870330884,
+        "unranked_fpr": 0.009435290804112097
+      },
+      "recall": 0.7557143820376239,
+      "fpr": 0.008449814419963673,
+      "unranked_fpr": 0.007674975355583721,
+      "ranked_fpr": 0.009439050701186624,
+      "unranked_recall": 0.5962469019237578,
+      "ranked_recall": 0.9682290028310789,
+      "vouched_phishing": {
+        "rows": 144,
+        "caught": 57
+      },
+      "vouched_legitimate": {
+        "rows": 4624,
+        "flagged": 8
+      },
+      "fit_seconds": 25.8,
+      "sets": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 4,
+          "medium_or_high": 11,
+          "high_examples": [
+            "hxxps://homeloans[.]kotak[.]com/otp-verification",
+            "hxxps://discountify[.]id[.]me/auth",
+            "hxxps://api[.]id[.]me/oauth/authorize?client_id=7771cbf2cf9f72c63d02b211c1d409df&redirect_uri=https://discountify[.]id[.]me/oauth/callback/sylvox&response_type=code&scope=responder",
+            "hxxps://id[.]sonyentertainmentnetwork[.]com/id/management/#/p/security"
+          ]
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium_or_high": 118,
+          "not_high": []
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium_or_high": 78,
+          "not_high": []
+        },
+        "challenge": {
+          "rows": 44,
+          "high": 6,
+          "medium_or_high": 8,
+          "high_examples": [
+            "hxxps://docs[.]google[.]com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing",
+            "hxxps://outlook[.]office[.]com/mail/inbox/id/AAQkADk0ZjY%3D",
+            "hxxps://www[.]dropbox[.]com/s/abcd1234efgh567/Report[.]pdf?dl=0",
+            "hxxps://store[.]steampowered[.]com/app/730/CounterStrike_2/",
+            "hxxps://bit[.]ly/",
+            "hxxps://tinyurl[.]com/app"
+          ]
+        }
+      },
+      "credits_in_log_odds": {
+        "popular_main_1k": -0.8571789860725403,
+        "popular_main_10k": -2.7866246700286865,
+        "popular_main_100k": -2.6686716079711914,
+        "popular_sub_1k": -1.519614338874817,
+        "popular_sub_10k": -2.905245304107666,
+        "popular_sub_100k": -2.0313525199890137
+      },
+      "slope": 1.0284565687179565
+    }
+  ],
+  "seconds": 86.0
+}

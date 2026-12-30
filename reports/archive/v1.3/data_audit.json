@@ -1,0 +1,1053 @@
+{
+  "seed": 42,
+  "sources": [
+    {
+      "key": "phiusiil",
+      "url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+      "filename": "phiusiil_phishing_url_dataset.zip",
+      "size_bytes": 15376007,
+      "sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "mendeley",
+      "url": "https://data.mendeley.com/public-files/datasets/c2gw7fy2j4/files/575316f4-ee1d-453e-a04f-7b950915b61b/file_downloaded",
+      "filename": "mendeley_web_page_phishing_dataset_B_05_2020.csv",
+      "size_bytes": 3661166,
+      "sha256": "21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20230214",
+      "url": "https://data.gdeltproject.org/events/20230214.export.CSV.zip",
+      "filename": "gdelt_20230214.export.CSV.zip",
+      "size_bytes": 7370236,
+      "sha256": "554b0c2b9f6400e29a5c8cc370b5220ab89379d8bc157f82278ac7c7bf4de229",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20230418",
+      "url": "https://data.gdeltproject.org/events/20230418.export.CSV.zip",
+      "filename": "gdelt_20230418.export.CSV.zip",
+      "size_bytes": 11766843,
+      "sha256": "f2897e80db518eacd223a58ae24de31945481e336408c267890aab29ff24733e",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20230620",
+      "url": "https://data.gdeltproject.org/events/20230620.export.CSV.zip",
+      "filename": "gdelt_20230620.export.CSV.zip",
+      "size_bytes": 11125876,
+      "sha256": "ba6b977bd5bc5fba09de59bfa8af7bd717c2f4e2028277b4828b61ea477591c8",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20230817",
+      "url": "https://data.gdeltproject.org/events/20230817.export.CSV.zip",
+      "filename": "gdelt_20230817.export.CSV.zip",
+      "size_bytes": 9718549,
+      "sha256": "3977b4b9083231c7f2c8a172de7ccbff064cc87162d014228440111264527a83",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20231010",
+      "url": "https://data.gdeltproject.org/events/20231010.export.CSV.zip",
+      "filename": "gdelt_20231010.export.CSV.zip",
+      "size_bytes": 11559157,
+      "sha256": "8b1325a7b5384bdd95e170b2da94800c9b692cf4c87da12235935c94e626b0c2",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20231212",
+      "url": "https://data.gdeltproject.org/events/20231212.export.CSV.zip",
+      "filename": "gdelt_20231212.export.CSV.zip",
+      "size_bytes": 10080604,
+      "sha256": "7b10e1fd7c200f32a18aa1ba2e837a9cb38fc41dab6bce0fafb72998f194e455",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260512",
+      "url": "https://data.gdeltproject.org/events/20260512.export.CSV.zip",
+      "filename": "gdelt_20260512.export.CSV.zip",
+      "size_bytes": 7936419,
+      "sha256": "7cf500c2cd89ae33cdc9c68df2dbba51ff9fd75e63586b85a5f8a2e678d1a2e2",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260915",
+      "url": "https://data.gdeltproject.org/events/20260915.export.CSV.zip",
+      "filename": "gdelt_20260915.export.CSV.zip",
+      "size_bytes": 7190380,
+      "sha256": "5d482557a4fbc49a7e8baa224eaac7a5a233d8b4e5294f7e7726838a9f768866",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "tranco",
+      "url": "https://tranco-list.eu/download_daily/JZYLY",
+      "filename": "tranco_JZYLY.zip",
+      "size_bytes": 9689956,
+      "sha256": "d84f48ff56b914b7029f5d5031ba9c6bce9f7d4593ed4836df6f2d47a7552680",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "phishing_database",
+      "url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/12a20bf8dd2b7e78d9d38fc12b3e5c970f79d1a7/phishing-links-ACTIVE.txt",
+      "filename": "phishing_database_links_active_12a20bf8.txt",
+      "size_bytes": 65823890,
+      "sha256": "be4a179b3ac92b7135595b459c2c9867fe681c12209489dd99517db8407a67c6",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "apple_change_password",
+      "url": "https://raw.githubusercontent.com/apple/password-manager-resources/d21740609294a398b5d11f9bd607dcdc17085a9d/quirks/change-password-URLs.json",
+      "filename": "apple_change_password_urls_d2174060.json",
+      "size_bytes": 69377,
+      "sha256": "e567fecad12efe17363f7e32e18b9b7a53990a6d811c132c36f800e4084681fc",
+      "downloaded_at": "2026-12-02",
+      "skipped": true
+    },
+    {
+      "key": "phishing_database_newer",
+      "url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/12a20bf8dd2b7e78d9d38fc12b3e5c970f79d1a7/phishing-links-ACTIVE/phishing-links-ACTIVE1.txt",
+      "filename": "phishing_database_links_active1_12a20bf8.txt",
+      "size_bytes": 4428872,
+      "sha256": "19d67cf60f53fa07906dd7c193bd8b1da970cec104631f5e1e91503340ca5367",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260714",
+      "url": "https://data.gdeltproject.org/events/20260714.export.CSV.zip",
+      "filename": "gdelt_20260714.export.CSV.zip",
+      "size_bytes": 7239233,
+      "sha256": "972e26078b0c760df9f545665403cee1def8a39ef21ee1b1e44a8a1295434092",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20261110",
+      "url": "https://data.gdeltproject.org/events/20261110.export.CSV.zip",
+      "filename": "gdelt_20261110.export.CSV.zip",
+      "size_bytes": 7743600,
+      "sha256": "d33a4e5d29b1c150a365d4def42c67dec9106a9a44b8d5d92fff3eded2613ac7",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260421",
+      "url": "https://data.gdeltproject.org/events/20260421.export.CSV.zip",
+      "filename": "gdelt_20260421.export.CSV.zip",
+      "size_bytes": 7745920,
+      "sha256": "437cae1834ec9e695bad5d2abec0ea302c84a8efbf0b7e826623b5b6e39656a8",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260616",
+      "url": "https://data.gdeltproject.org/events/20260616.export.CSV.zip",
+      "filename": "gdelt_20260616.export.CSV.zip",
+      "size_bytes": 7051982,
+      "sha256": "f59ba911e2424a1ab27d99562d58574358145ccc75d9048ccd769cf1aad83574",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260818",
+      "url": "https://data.gdeltproject.org/events/20260818.export.CSV.zip",
+      "filename": "gdelt_20260818.export.CSV.zip",
+      "size_bytes": 6850327,
+      "sha256": "05fcda4e24996bde0bba7e53e692be2f3fbffc35051dfbf3ecb16105e5240e57",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20260922",
+      "url": "https://data.gdeltproject.org/events/20260922.export.CSV.zip",
+      "filename": "gdelt_20260922.export.CSV.zip",
+      "size_bytes": 7699332,
+      "sha256": "0e665b737741e68079249d322cf49629ebd3a80117c06f1723db9d7c3707b663",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20261013",
+      "url": "https://data.gdeltproject.org/events/20261013.export.CSV.zip",
+      "filename": "gdelt_20261013.export.CSV.zip",
+      "size_bytes": 7381419,
+      "sha256": "c9bf9b477e131748fa5be3d61a251a119de0c2edf00c43f301306c7918014d13",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    },
+    {
+      "key": "gdelt_20261124",
+      "url": "https://data.gdeltproject.org/events/20261124.export.CSV.zip",
+      "filename": "gdelt_20261124.export.CSV.zip",
+      "size_bytes": 7100959,
+      "sha256": "2da6b26e15e848bd820879b26dda28c2017197cc749f41980eeb4821034d9998",
+      "downloaded_at": "2026-12-03",
+      "skipped": true
+    }
+  ],
+  "cleaning": {
+    "phiusiil": {
+      "rows_in": 235795,
+      "dropped_empty": 0,
+      "dropped_invalid": 0,
+      "invalid_reasons": {},
+      "conflicting_urls": 43,
+      "dropped_conflicting_rows": 86,
+      "dropped_exact_duplicates": 425,
+      "dropped_normalised_duplicates": 3043,
+      "rows_out": 232241
+    },
+    "mendeley": {
+      "rows_in": 11430,
+      "dropped_empty": 0,
+      "dropped_invalid": 4,
+      "invalid_reasons": {
+        "control_characters": 3,
+        "whitespace": 1
+      },
+      "conflicting_urls": 0,
+      "dropped_conflicting_rows": 0,
+      "dropped_exact_duplicates": 1,
+      "dropped_normalised_duplicates": 203,
+      "rows_out": 11222
+    },
+    "phiusiil_plus_mendeley": {
+      "rows_in": 243463,
+      "dropped_empty": 0,
+      "dropped_invalid": 0,
+      "invalid_reasons": {},
+      "conflicting_urls": 0,
+      "dropped_conflicting_rows": 0,
+      "dropped_exact_duplicates": 42,
+      "dropped_normalised_duplicates": 177,
+      "rows_out": 243244
+    },
+    "all_sources": {
+      "rows_in": 271930,
+      "dropped_empty": 0,
+      "dropped_invalid": 0,
+      "invalid_reasons": {},
+      "conflicting_urls": 0,
+      "dropped_conflicting_rows": 0,
+      "dropped_exact_duplicates": 0,
+      "dropped_normalised_duplicates": 0,
+      "rows_out": 271930
+    }
+  },
+  "supplement": {
+    "pool_rows": 942133,
+    "pool_unique_urls": 194945,
+    "per_domain_cap": 10,
+    "phishing_deep_before": 32206,
+    "legitimate_deep_before": 3520,
+    "target": 28686,
+    "selected": 28686,
+    "phishing_query_before": 7303,
+    "legitimate_query_before": 191,
+    "query_target": 7112,
+    "selected_with_query": 1968,
+    "distinct_domains": 7577
+  },
+  "audit": {
+    "phiusiil": {
+      "rows": 232241,
+      "phishing_share": 0.419538324413002,
+      "distinct_domains": 175467,
+      "by_source": {
+        "phiusiil": 232241
+      },
+      "classes": {
+        "legitimate": {
+          "rows": 134807,
+          "length": {
+            "min": 16,
+            "p05": 20.0,
+            "p25": 24.0,
+            "median": 27.0,
+            "mean": 27.229476214143183,
+            "p75": 30.0,
+            "p95": 36.0,
+            "p99": 40.0,
+            "max": 58
+          },
+          "scheme": {
+            "https": 1.0,
+            "http": 0.0,
+            "none": 0.0
+          },
+          "www_rate": 1.0,
+          "subdomain_rate": 0.028811560230551828,
+          "path_rate": 0.0,
+          "root_slash_rate": 0.0,
+          "query_rate": 0.0,
+          "fragment_rate": 0.0,
+          "bare_homepage_rate": 1.0,
+          "ip_host_rate": 0.0,
+          "port_rate": 0.0,
+          "userinfo_rate": 0.0,
+          "distinct_domains": 132074,
+          "top10_domain_share": 0.004762363972197289,
+          "top_tlds": [
+            [
+              "com",
+              68758
+            ],
+            [
+              "org",
+              16519
+            ],
+            [
+              "net",
+              3996
+            ],
+            [
+              "co.uk",
+              3806
+            ],
+            [
+              "de",
+              3310
+            ],
+            [
+              "edu",
+              1856
+            ],
+            [
+              "it",
+              1576
+            ],
+            [
+              "com.au",
+              1574
+            ],
+            [
+              "nl",
+              1536
+            ],
+            [
+              "ca",
+              1356
+            ],
+            [
+              "org.uk",
+              1343
+            ],
+            [
+              "fr",
+              1336
+            ],
+            [
+              "gov",
+              1276
+            ],
+            [
+              "com.br",
+              950
+            ],
+            [
+              "ru",
+              892
+            ]
+          ],
+          "top_domains": [
+            [
+              "af.mil",
+              124
+            ],
+            [
+              "ox.ac.uk",
+              78
+            ],
+            [
+              "senate.gov",
+              71
+            ],
+            [
+              "ca.gov",
+              67
+            ],
+            [
+              "nsw.gov.au",
+              66
+            ],
+            [
+              "cam.ac.uk",
+              53
+            ],
+            [
+              "uscourts.gov",
+              52
+            ],
+            [
+              "army.mil",
+              52
+            ],
+            [
+              "marines.mil",
+              41
+            ],
+            [
+              "noaa.gov",
+              38
+            ],
+            [
+              "ucsb.edu",
+              29
+            ],
+            [
+              "arizona.edu",
+              28
+            ],
+            [
+              "ucla.edu",
+              27
+            ],
+            [
+              "fraunhofer.de",
+              26
+            ],
+            [
+              "columbia.edu",
+              25
+            ]
+          ]
+        },
+        "phishing": {
+          "rows": 97434,
+          "length": {
+            "min": 14,
+            "p05": 21.0,
+            "p25": 26.0,
+            "median": 34.0,
+            "mean": 46.27537615206191,
+            "p75": 48.0,
+            "p95": 100.0,
+            "p99": 232.0,
+            "max": 6097
+          },
+          "scheme": {
+            "https": 0.4857647227867069,
+            "http": 0.5142352772132931,
+            "none": 0.0
+          },
+          "www_rate": 0.4180984050742041,
+          "subdomain_rate": 0.5417102859371472,
+          "path_rate": 0.27421639263501446,
+          "root_slash_rate": 0.3211917811031057,
+          "query_rate": 0.06138514276330644,
+          "fragment_rate": 0.007379354229529733,
+          "bare_homepage_rate": 0.71381653221668,
+          "ip_host_rate": 0.00619906808711538,
+          "port_rate": 0.0002668473017632449,
+          "userinfo_rate": 0.00010263357760124802,
+          "distinct_domains": 43470,
+          "top10_domain_share": 0.24632058624299527,
+          "top_tlds": [
+            [
+              "com",
+              42301
+            ],
+            [
+              "app",
+              6154
+            ],
+            [
+              "co",
+              4694
+            ],
+            [
+              "io",
+              3596
+            ],
+            [
+              "net",
+              2998
+            ],
+            [
+              "ru",
+              2940
+            ],
+            [
+              "top",
+              2282
+            ],
+            [
+              "org",
+              2223
+            ],
+            [
+              "dev",
+              2152
+            ],
+            [
+              "xyz",
+              1409
+            ],
+            [
+              "site",
+              1296
+            ],
+            [
+              "link",
+              1282
+            ],
+            [
+              "cf",
+              1191
+            ],
+            [
+              "ga",
+              1102
+            ],
+            [
+              "ml",
+              982
+            ]
+          ],
+          "top_domains": [
+            [
+              "web.app",
+              5593
+            ],
+            [
+              "firebaseapp.com",
+              5444
+            ],
+            [
+              "repl.co",
+              3582
+            ],
+            [
+              "weeblysite.com",
+              2889
+            ],
+            [
+              "ipfs.io",
+              1509
+            ],
+            [
+              "workers.dev",
+              1344
+            ],
+            [
+              "square.site",
+              1023
+            ],
+            [
+              "xsph.ru",
+              928
+            ],
+            [
+              "dweb.link",
+              847
+            ],
+            [
+              "pantheonsite.io",
+              841
+            ],
+            [
+              "google.com",
+              771
+            ],
+            [
+              "godaddysites.com",
+              732
+            ],
+            [
+              "duckdns.org",
+              627
+            ],
+            [
+              "weebly.com",
+              533
+            ],
+            [
+              "webwave.dev",
+              525
+            ]
+          ]
+        }
+      },
+      "shortcuts": [
+        {
+          "name": "scheme is https",
+          "legitimate_rate": 1.0,
+          "phishing_rate": 0.4857647227867069,
+          "indicates": "legitimate",
+          "accuracy": 0.7962030821431185
+        },
+        {
+          "name": "host starts with www.",
+          "legitimate_rate": 1.0,
+          "phishing_rate": 0.4180984050742041,
+          "indicates": "legitimate",
+          "accuracy": 0.8245916956954198
+        },
+        {
+          "name": "no slash at all after the host",
+          "legitimate_rate": 1.0,
+          "phishing_rate": 0.40451998275755896,
+          "indicates": "legitimate",
+          "accuracy": 0.8302883642423172
+        },
+        {
+          "name": "matches https://www.<host> exactly (no path, no slash)",
+          "legitimate_rate": 1.0,
+          "phishing_rate": 0.003684545435884804,
+          "indicates": "legitimate",
+          "accuracy": 0.9984541919816053
+        },
+        {
+          "name": "no path, query or fragment (bare homepage)",
+          "legitimate_rate": 1.0,
+          "phishing_rate": 0.71381653221668,
+          "indicates": "legitimate",
+          "accuracy": 0.7005266081355144
+        },
+        {
+          "name": "host is the registered domain only (no subdomain besides www)",
+          "legitimate_rate": 0.9711884397694481,
+          "phishing_rate": 0.4582897140628528,
+          "indicates": "legitimate",
+          "accuracy": 0.7910058947386551
+        },
+        {
+          "name": "URL is at most 35 characters long",
+          "legitimate_rate": 0.9451512161831359,
+          "phishing_rate": 0.5355112178500319,
+          "indicates": "legitimate",
+          "accuracy": 0.7434949040005856
+        }
+      ]
+    },
+    "combined": {
+      "rows": 271930,
+      "phishing_share": 0.3784025300628838,
+      "distinct_domains": 186543,
+      "by_source": {
+        "phiusiil": 232241,
+        "gdelt": 28686,
+        "mendeley": 11003
+      },
+      "classes": {
+        "legitimate": {
+          "rows": 169031,
+          "length": {
+            "min": 12,
+            "p05": 20.0,
+            "p25": 24.0,
+            "median": 28.0,
+            "mean": 41.05563476522058,
+            "p75": 34.0,
+            "p95": 120.0,
+            "p99": 159.0,
+            "max": 557
+          },
+          "scheme": {
+            "https": 0.9763416178097509,
+            "http": 0.023658382190249128,
+            "none": 0.0
+          },
+          "www_rate": 0.937626825848513,
+          "subdomain_rate": 0.03652584437174246,
+          "path_rate": 0.1895746933994356,
+          "root_slash_rate": 0.010879661127248847,
+          "query_rate": 0.012772804988434075,
+          "fragment_rate": 0.00014198578958889198,
+          "bare_homepage_rate": 0.8093367488803829,
+          "ip_host_rate": 0.0,
+          "port_rate": 0.0018576474137880035,
+          "userinfo_rate": 0.0,
+          "distinct_domains": 140724,
+          "top10_domain_share": 0.005389543929811691,
+          "top_tlds": [
+            [
+              "com",
+              92495
+            ],
+            [
+              "org",
+              18619
+            ],
+            [
+              "co.uk",
+              5225
+            ],
+            [
+              "net",
+              4857
+            ],
+            [
+              "de",
+              3439
+            ],
+            [
+              "com.au",
+              2824
+            ],
+            [
+              "edu",
+              2067
+            ],
+            [
+              "ca",
+              1651
+            ],
+            [
+              "it",
+              1630
+            ],
+            [
+              "nl",
+              1589
+            ],
+            [
+              "fr",
+              1384
+            ],
+            [
+              "org.uk",
+              1363
+            ],
+            [
+              "gov",
+              1334
+            ],
+            [
+              "ru",
+              1036
+            ],
+            [
+              "com.br",
+              977
+            ]
+          ],
+          "top_domains": [
+            [
+              "wikipedia.org",
+              177
+            ],
+            [
+              "blogspot.com",
+              128
+            ],
+            [
+              "af.mil",
+              126
+            ],
+            [
+              "ox.ac.uk",
+              81
+            ],
+            [
+              "tumblr.com",
+              77
+            ],
+            [
+              "senate.gov",
+              71
+            ],
+            [
+              "ca.gov",
+              68
+            ],
+            [
+              "nsw.gov.au",
+              66
+            ],
+            [
+              "wordpress.com",
+              64
+            ],
+            [
+              "cam.ac.uk",
+              53
+            ],
+            [
+              "army.mil",
+              53
+            ],
+            [
+              "uscourts.gov",
+              52
+            ],
+            [
+              "academic.ru",
+              50
+            ],
+            [
+              "thefreedictionary.com",
+              49
+            ],
+            [
+              "techtarget.com",
+              45
+            ]
+          ]
+        },
+        "phishing": {
+          "rows": 102899,
+          "length": {
+            "min": 14,
+            "p05": 21.0,
+            "p25": 27.0,
+            "median": 35.0,
+            "mean": 47.81760755692475,
+            "p75": 50.0,
+            "p95": 106.0,
+            "p99": 242.0,
+            "max": 6097
+          },
+          "scheme": {
+            "https": 0.477701435388099,
+            "http": 0.5222985646119009,
+            "none": 0.0
+          },
+          "www_rate": 0.4067094918317962,
+          "subdomain_rate": 0.5388293375057095,
+          "path_rate": 0.3025588198136036,
+          "root_slash_rate": 0.311635681590686,
+          "query_rate": 0.07097250702144822,
+          "fragment_rate": 0.007191517896189467,
+          "bare_homepage_rate": 0.6853808103091381,
+          "ip_host_rate": 0.0068027871990981445,
+          "port_rate": 0.0004081672319458887,
+          "userinfo_rate": 9.718267427283064e-05,
+          "distinct_domains": 45955,
+          "top10_domain_share": 0.23418109019524,
+          "top_tlds": [
+            [
+              "com",
+              45546
+            ],
+            [
+              "app",
+              6201
+            ],
+            [
+              "co",
+              4724
+            ],
+            [
+              "io",
+              3652
+            ],
+            [
+              "net",
+              3203
+            ],
+            [
+              "ru",
+              3086
+            ],
+            [
+              "org",
+              2318
+            ],
+            [
+              "top",
+              2293
+            ],
+            [
+              "dev",
+              2153
+            ],
+            [
+              "xyz",
+              1418
+            ],
+            [
+              "link",
+              1336
+            ],
+            [
+              "site",
+              1301
+            ],
+            [
+              "cf",
+              1192
+            ],
+            [
+              "ga",
+              1104
+            ],
+            [
+              "ml",
+              985
+            ]
+          ],
+          "top_domains": [
+            [
+              "web.app",
+              5608
+            ],
+            [
+              "firebaseapp.com",
+              5472
+            ],
+            [
+              "repl.co",
+              3583
+            ],
+            [
+              "weeblysite.com",
+              2889
+            ],
+            [
+              "ipfs.io",
+              1509
+            ],
+            [
+              "workers.dev",
+              1344
+            ],
+            [
+              "square.site",
+              1023
+            ],
+            [
+              "xsph.ru",
+              928
+            ],
+            [
+              "google.com",
+              894
+            ],
+            [
+              "dweb.link",
+              847
+            ],
+            [
+              "pantheonsite.io",
+              841
+            ],
+            [
+              "godaddysites.com",
+              732
+            ],
+            [
+              "duckdns.org",
+              634
+            ],
+            [
+              "weebly.com",
+              537
+            ],
+            [
+              "webwave.dev",
+              525
+            ]
+          ]
+        }
+      },
+      "shortcuts": [
+        {
+          "name": "scheme is https",
+          "legitimate_rate": 0.9763416178097509,
+          "phishing_rate": 0.477701435388099,
+          "indicates": "legitimate",
+          "accuracy": 0.8045305777222079
+        },
+        {
+          "name": "host starts with www.",
+          "legitimate_rate": 0.937626825848513,
+          "phishing_rate": 0.4067094918317962,
+          "indicates": "legitimate",
+          "accuracy": 0.8073290920457471
+        },
+        {
+          "name": "no slash at all after the host",
+          "legitimate_rate": 0.7995456454733155,
+          "phishing_rate": 0.3857180341888648,
+          "indicates": "legitimate",
+          "accuracy": 0.7294414003603868
+        },
+        {
+          "name": "matches https://www.<host> exactly (no path, no slash)",
+          "legitimate_rate": 0.7976879980595275,
+          "phishing_rate": 0.0035374493435310355,
+          "indicates": "legitimate",
+          "accuracy": 0.872904791674328
+        },
+        {
+          "name": "no path, query or fragment (bare homepage)",
+          "legitimate_rate": 0.8093367488803829,
+          "phishing_rate": 0.6853808103091381,
+          "indicates": "legitimate",
+          "accuracy": 0.6221343728165337
+        },
+        {
+          "name": "host is the registered domain only (no subdomain besides www)",
+          "legitimate_rate": 0.9634741556282576,
+          "phishing_rate": 0.4611706624942905,
+          "indicates": "legitimate",
+          "accuracy": 0.8027874820725922
+        },
+        {
+          "name": "URL is at most 35 characters long",
+          "legitimate_rate": 0.7677585768291023,
+          "phishing_rate": 0.51797393560676,
+          "indicates": "legitimate",
+          "accuracy": 0.6596366712021476
+        }
+      ]
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 190709,
+      "share": 0.7013165152796675,
+      "phishing_share": 0.3788599384402414,
+      "distinct_domains": 130580,
+      "by_source": {
+        "phiusiil": 162723,
+        "gdelt": 20025,
+        "mendeley": 7961
+      },
+      "legitimate_deep_share": 0.18973973678212347,
+      "phishing_deep_share": 0.3235481370757903
+    },
+    "validation": {
+      "rows": 40157,
+      "share": 0.1476740337586879,
+      "phishing_share": 0.3693253978135817,
+      "distinct_domains": 27981,
+      "by_source": {
+        "phiusiil": 34316,
+        "gdelt": 4273,
+        "mendeley": 1568
+      },
+      "legitimate_deep_share": 0.1925689015241254,
+      "phishing_deep_share": 0.24259995954419797
+    },
+    "test": {
+      "rows": 41064,
+      "share": 0.15100945096164453,
+      "phishing_share": 0.38515488018702515,
+      "distinct_domains": 27982,
+      "by_source": {
+        "phiusiil": 35202,
+        "gdelt": 4388,
+        "mendeley": 1474
+      },
+      "legitimate_deep_share": 0.19221324461343473,
+      "phishing_deep_share": 0.33074102175012643
+    }
+  }
+}

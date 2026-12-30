@@ -1,0 +1,382 @@
+{
+  "model_version": "1.7",
+  "model_sha256": "87d5d36228f5fbe0898f8823ff6a8b85768b9e8df3375cd02f0308e27794d6cf",
+  "threshold": 0.8486451247234156,
+  "threshold_low": 0.4597317200394881,
+  "known_names": {
+    "file": "commoncrawl_CC-MAIN-2026-30_fetched_names_v17.txt.gz",
+    "sha256": "ce6c70eab08e7199c1f745bd30bdcda9136e70704f150a3f19aeec80de06e029",
+    "names": 1520371
+  },
+  "g": {
+    "endings": {
+      "1.6": {
+        "rows": 1278,
+        "high": 0.3333333333333333,
+        "medium_or_high": 0.8067292644757433
+      },
+      "1.7": {
+        "rows": 1278,
+        "high": 0.21205007824726135,
+        "medium_or_high": 0.5054773082942097
+      },
+      "rule_applied": 668
+    },
+    "pages": {
+      "1.6": {
+        "rows": 6000,
+        "high": 0.033666666666666664,
+        "medium_or_high": 0.15883333333333333
+      },
+      "1.7": {
+        "rows": 6000,
+        "high": 0.0265,
+        "medium_or_high": 0.14416666666666667
+      },
+      "rule_applied": 124
+    },
+    "phishing": {
+      "1.6": {
+        "rows": 6053,
+        "high": 0.5362630100776474,
+        "medium_or_high": 0.79563852635057
+      },
+      "1.7": {
+        "rows": 6053,
+        "high": 0.535932595407236,
+        "medium_or_high": 0.7954733190153643
+      },
+      "rule_applied": 4
+    },
+    "phishing_under": {
+      "1.6": {
+        "rows": 4169,
+        "high": 0.758695130726793,
+        "medium_or_high": 0.9892060446150156
+      },
+      "1.7": {
+        "rows": 4169,
+        "high": 0.7582153993763493,
+        "medium_or_high": 0.9889661789397937
+      },
+      "rule_applied": 4
+    }
+  },
+  "g_ranking": {
+    "1.7": {
+      "pr_auc": 0.8313140767367267,
+      "roc_auc": 0.8626409398122757
+    }
+  },
+  "test": {
+    "1.6": {
+      "recall": 0.7080804248861912,
+      "fpr": 0.0034062103929024083
+    },
+    "1.7": {
+      "recall": 0.7059939301972686,
+      "fpr": 0.0025348542458808617
+    }
+  },
+  "older": {
+    "rows": 23186,
+    "1.6": 0.738074700250151,
+    "1.7": 0.737514017079272
+  },
+  "validation": {
+    "1.6": 0.6984694221562943,
+    "1.7": 0.6947609736363023
+  },
+  "fixed": {
+    "targeted": {
+      "new": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 9,
+          "medium": 9,
+          "low": 422,
+          "errors": 0
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0,
+          "errors": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0,
+          "errors": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 5,
+          "medium": 55,
+          "low": 377,
+          "errors": 0
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 27,
+          "medium": 13,
+          "low": 0,
+          "errors": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2,
+          "errors": 0,
+          "caught": 40,
+          "of": 40,
+          "not_low": 38,
+          "plain": 40
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 96,
+          "medium": 15,
+          "low": 17,
+          "errors": 0
+        }
+      },
+      "blogspot": {
+        "telltale_or_page": {
+          "rows": 30,
+          "high": 27,
+          "medium": 3,
+          "low": 0,
+          "errors": 0
+        },
+        "bare_plain": {
+          "rows": 10,
+          "high": 0,
+          "medium": 10,
+          "low": 0,
+          "errors": 0
+        }
+      },
+      "unlisted_of_1_3": 95,
+      "old": {
+        "legit_signin": {
+          "rows": 440,
+          "high": 9,
+          "medium": 12,
+          "low": 419,
+          "errors": 0
+        },
+        "lookalike_tricks": {
+          "rows": 118,
+          "high": 118,
+          "medium": 0,
+          "low": 0,
+          "errors": 0
+        },
+        "hosted_phishing": {
+          "rows": 78,
+          "high": 78,
+          "medium": 0,
+          "low": 0,
+          "errors": 0
+        },
+        "legit_idn": {
+          "rows": 437,
+          "high": 28,
+          "medium": 82,
+          "low": 327,
+          "errors": 0
+        },
+        "blogspot_country": {
+          "rows": 40,
+          "high": 30,
+          "medium": 10,
+          "low": 0,
+          "errors": 0
+        },
+        "tenant_names": {
+          "rows": 80,
+          "high": 76,
+          "medium": 2,
+          "low": 2,
+          "errors": 0
+        },
+        "lookalike_unlisted": {
+          "rows": 128,
+          "high": 95,
+          "medium": 12,
+          "low": 21,
+          "errors": 0
+        }
+      }
+    },
+    "lures": {
+      "foreign letter": {
+        "hosts": 60,
+        "pages": 240,
+        "milder": 0,
+        "alone": {
+          "High": 58,
+          "Medium": 2,
+          "Low": 0
+        },
+        "behind": {
+          "High": 236,
+          "Medium": 4,
+          "Low": 0
+        }
+      },
+      "digit": {
+        "hosts": 60,
+        "pages": 240,
+        "milder": 0,
+        "alone": {
+          "High": 60,
+          "Medium": 0,
+          "Low": 0
+        },
+        "behind": {
+          "High": 240,
+          "Medium": 0,
+          "Low": 0
+        }
+      },
+      "letter pair": {
+        "hosts": 60,
+        "pages": 240,
+        "milder": 0,
+        "alone": {
+          "High": 60,
+          "Medium": 0,
+          "Low": 0
+        },
+        "behind": {
+          "High": 240,
+          "Medium": 0,
+          "Low": 0
+        }
+      },
+      "typing error": {
+        "hosts": 60,
+        "pages": 240,
+        "milder": 27,
+        "alone": {
+          "High": 2,
+          "Medium": 8,
+          "Low": 50
+        },
+        "behind": {
+          "High": 9,
+          "Medium": 36,
+          "Low": 195
+        }
+      },
+      "hosted lure": {
+        "hosts": 60,
+        "pages": 240,
+        "milder": 0,
+        "alone": {
+          "High": 60,
+          "Medium": 0,
+          "Low": 0
+        },
+        "behind": {
+          "High": 240,
+          "Medium": 0,
+          "Low": 0
+        }
+      }
+    },
+    "worse": []
+  },
+  "note": {
+    "rows": 796,
+    "with_note": 796,
+    "blaming": 0
+  },
+  "targets": [
+    {
+      "number": 1,
+      "target": "G, ordinary sites under the 143 endings: at High at least 10 points below 1.6",
+      "measured": "21.21% against 33.33% (-12.13 points)",
+      "verdict": "PASS"
+    },
+    {
+      "number": 2,
+      "target": "G, ordinary sites under the 143 endings: at Medium or High not above 1.6",
+      "measured": "50.55% against 80.67%",
+      "verdict": "PASS"
+    },
+    {
+      "number": 3,
+      "target": "G, ordinary root pages: at High not above 1.6",
+      "measured": "2.65% against 3.37%",
+      "verdict": "PASS"
+    },
+    {
+      "number": 4,
+      "target": "G, phishing: at High at most 1.0 point below 1.6, at Medium or High at most 1.0 point below",
+      "measured": "High 53.59% against 53.63%; Medium or High 79.55% against 79.56%",
+      "verdict": "PASS"
+    },
+    {
+      "number": 5,
+      "target": "G, phishing under the 143 endings: at High at most 1.0 point below 1.6",
+      "measured": "75.82% against 75.87%",
+      "verdict": "PASS"
+    },
+    {
+      "number": 6,
+      "target": "Test split of 1.0 (eighth use): recall at most 0.5 points below 1.6",
+      "measured": "70.60% against 70.81%",
+      "verdict": "PASS"
+    },
+    {
+      "number": 7,
+      "target": "Older phishing (hold-outs, MetaMask's December names, sold endings): at High at most 0.5 points below 1.6",
+      "measured": "73.75% against 73.81% of 23,186",
+      "verdict": "PASS"
+    },
+    {
+      "number": 8,
+      "target": "Validation recall at most 1.0 point below 1.6",
+      "measured": "69.48% against 69.85%",
+      "verdict": "PASS"
+    },
+    {
+      "number": 9,
+      "target": "Look-alikes and lure names: L and the fixed sets of 1.5 and 1.6, no count worse than 1.6",
+      "measured": "no count worse",
+      "verdict": "PASS"
+    },
+    {
+      "number": 10,
+      "target": "Speed: under 50 ms per address, over 1,000 per second in batch",
+      "measured": "answered by the benchmark (`scripts/benchmark.py`)",
+      "verdict": "NOT VERIFIED"
+    },
+    {
+      "number": 11,
+      "target": "Everything pinned, the suite passes, a fresh copy gives the same model and scorecard, 1.2 to 1.6 can be put back",
+      "measured": "answered by the build, the suite and the rollback check",
+      "verdict": "NOT VERIFIED"
+    },
+    {
+      "number": 12,
+      "target": "The result says when the rule applied, and then no reason blames the ending",
+      "measured": "796 of 796 addresses of G that the rule changed carry the note; 0 reasons blame the ending or quote text",
+      "verdict": "PASS"
+    }
+  ],
+  "recipe_sha256": "1d31f1064a8b61b29bc13198323dc3257353e3f7e41fd1ec9b2f9d216e7ec111",
+  "holdout_uses": [
+    {
+      "model_version": "1.7",
+      "model_sha256": "87d5d36228f5fbe0898f8823ff6a8b85768b9e8df3375cd02f0308e27794d6cf",
+      "recipe_sha256": "1d31f1064a8b61b29bc13198323dc3257353e3f7e41fd1ec9b2f9d216e7ec111"
+    }
+  ]
+}

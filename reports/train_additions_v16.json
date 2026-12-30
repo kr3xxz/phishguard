@@ -1,0 +1,1015 @@
+{
+  "rows": 27134,
+  "sha256": "51c8837c0c1dd634103a910e617cfce781245664f8ffc5b9c987143a1936c986",
+  "seed": 83,
+  "sites": 4528,
+  "sites_available": 12684,
+  "endings": 140,
+  "in_other_alphabets": 68,
+  "in_other_alphabets_available": 616,
+  "phishing_domains": 22538,
+  "phishing_domains_available": 36055,
+  "by_ending": {
+    "app": {
+      "ordinary before": 122,
+      "phishing before": 572,
+      "sites": 108,
+      "in other alphabets": 2,
+      "listed": 241
+    },
+    "autos": {
+      "ordinary before": 0,
+      "phishing before": 18,
+      "sites": 5,
+      "in other alphabets": 0,
+      "listed": 41
+    },
+    "bar": {
+      "ordinary before": 1,
+      "phishing before": 33,
+      "sites": 34,
+      "in other alphabets": 0,
+      "listed": 99
+    },
+    "beer": {
+      "ordinary before": 2,
+      "phishing before": 46,
+      "sites": 21,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "best": {
+      "ordinary before": 1,
+      "phishing before": 30,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 36
+    },
+    "bet": {
+      "ordinary before": 1,
+      "phishing before": 21,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 20
+    },
+    "bid": {
+      "ordinary before": 0,
+      "phishing before": 24,
+      "sites": 10,
+      "in other alphabets": 0,
+      "listed": 17
+    },
+    "bio": {
+      "ordinary before": 1,
+      "phishing before": 14,
+      "sites": 32,
+      "in other alphabets": 0,
+      "listed": 11
+    },
+    "biz": {
+      "ordinary before": 149,
+      "phishing before": 232,
+      "sites": 104,
+      "in other alphabets": 5,
+      "listed": 161
+    },
+    "biz.id": {
+      "ordinary before": 0,
+      "phishing before": 117,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 435
+    },
+    "black": {
+      "ordinary before": 0,
+      "phishing before": 7,
+      "sites": 23,
+      "in other alphabets": 0,
+      "listed": 40
+    },
+    "blue": {
+      "ordinary before": 0,
+      "phishing before": 9,
+      "sites": 38,
+      "in other alphabets": 0,
+      "listed": 26
+    },
+    "boats": {
+      "ordinary before": 0,
+      "phishing before": 7,
+      "sites": 12,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "bond": {
+      "ordinary before": 0,
+      "phishing before": 196,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 137
+    },
+    "business": {
+      "ordinary before": 3,
+      "phishing before": 9,
+      "sites": 34,
+      "in other alphabets": 0,
+      "listed": 18
+    },
+    "buzz": {
+      "ordinary before": 0,
+      "phishing before": 121,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 491
+    },
+    "bz": {
+      "ordinary before": 2,
+      "phishing before": 10,
+      "sites": 0,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "cam": {
+      "ordinary before": 0,
+      "phishing before": 34,
+      "sites": 21,
+      "in other alphabets": 2,
+      "listed": 29
+    },
+    "capital": {
+      "ordinary before": 1,
+      "phishing before": 13,
+      "sites": 32,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "casa": {
+      "ordinary before": 1,
+      "phishing before": 33,
+      "sites": 9,
+      "in other alphabets": 0,
+      "listed": 102
+    },
+    "cash": {
+      "ordinary before": 2,
+      "phishing before": 23,
+      "sites": 13,
+      "in other alphabets": 0,
+      "listed": 10
+    },
+    "cc": {
+      "ordinary before": 82,
+      "phishing before": 808,
+      "sites": 113,
+      "in other alphabets": 5,
+      "listed": 1000
+    },
+    "cf": {
+      "ordinary before": 0,
+      "phishing before": 939,
+      "sites": 10,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "cfd": {
+      "ordinary before": 0,
+      "phishing before": 369,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 490
+    },
+    "claims": {
+      "ordinary before": 0,
+      "phishing before": 9,
+      "sites": 2,
+      "in other alphabets": 0,
+      "listed": 5
+    },
+    "click": {
+      "ordinary before": 4,
+      "phishing before": 443,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 988
+    },
+    "cloud": {
+      "ordinary before": 6,
+      "phishing before": 199,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 274
+    },
+    "club": {
+      "ordinary before": 59,
+      "phishing before": 360,
+      "sites": 83,
+      "in other alphabets": 5,
+      "listed": 438
+    },
+    "cm": {
+      "ordinary before": 4,
+      "phishing before": 9,
+      "sites": 23,
+      "in other alphabets": 0,
+      "listed": 11
+    },
+    "cn": {
+      "ordinary before": 245,
+      "phishing before": 870,
+      "sites": 343,
+      "in other alphabets": 5,
+      "listed": 0
+    },
+    "com.bo": {
+      "ordinary before": 3,
+      "phishing before": 3,
+      "sites": 17,
+      "in other alphabets": 0,
+      "listed": 10
+    },
+    "com.cm": {
+      "ordinary before": 0,
+      "phishing before": 5,
+      "sites": 2,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "com.kz": {
+      "ordinary before": 0,
+      "phishing before": 9,
+      "sites": 33,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "com.pk": {
+      "ordinary before": 19,
+      "phishing before": 30,
+      "sites": 42,
+      "in other alphabets": 0,
+      "listed": 55
+    },
+    "com.ve": {
+      "ordinary before": 2,
+      "phishing before": 7,
+      "sites": 15,
+      "in other alphabets": 0,
+      "listed": 15
+    },
+    "community": {
+      "ordinary before": 1,
+      "phishing before": 13,
+      "sites": 44,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "company": {
+      "ordinary before": 3,
+      "phishing before": 21,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 23
+    },
+    "cr": {
+      "ordinary before": 2,
+      "phishing before": 8,
+      "sites": 5,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "cx": {
+      "ordinary before": 11,
+      "phishing before": 20,
+      "sites": 20,
+      "in other alphabets": 0,
+      "listed": 5
+    },
+    "cyou": {
+      "ordinary before": 6,
+      "phishing before": 194,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 381
+    },
+    "date": {
+      "ordinary before": 0,
+      "phishing before": 9,
+      "sites": 4,
+      "in other alphabets": 0,
+      "listed": 12
+    },
+    "delivery": {
+      "ordinary before": 0,
+      "phishing before": 11,
+      "sites": 9,
+      "in other alphabets": 0,
+      "listed": 13
+    },
+    "dev": {
+      "ordinary before": 23,
+      "phishing before": 61,
+      "sites": 34,
+      "in other alphabets": 0,
+      "listed": 59
+    },
+    "digital": {
+      "ordinary before": 6,
+      "phishing before": 108,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 142
+    },
+    "download": {
+      "ordinary before": 0,
+      "phishing before": 10,
+      "sites": 8,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "email": {
+      "ordinary before": 4,
+      "phishing before": 40,
+      "sites": 27,
+      "in other alphabets": 0,
+      "listed": 35
+    },
+    "events": {
+      "ordinary before": 2,
+      "phishing before": 44,
+      "sites": 24,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "exchange": {
+      "ordinary before": 1,
+      "phishing before": 32,
+      "sites": 34,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "finance": {
+      "ordinary before": 1,
+      "phishing before": 148,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 41
+    },
+    "fit": {
+      "ordinary before": 0,
+      "phishing before": 41,
+      "sites": 6,
+      "in other alphabets": 0,
+      "listed": 33
+    },
+    "forum": {
+      "ordinary before": 0,
+      "phishing before": 17,
+      "sites": 21,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "fun": {
+      "ordinary before": 2,
+      "phishing before": 233,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 84
+    },
+    "fund": {
+      "ordinary before": 0,
+      "phishing before": 20,
+      "sites": 38,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "ga": {
+      "ordinary before": 5,
+      "phishing before": 922,
+      "sites": 46,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "gp": {
+      "ordinary before": 1,
+      "phishing before": 52,
+      "sites": 22,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "gq": {
+      "ordinary before": 0,
+      "phishing before": 467,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "group": {
+      "ordinary before": 2,
+      "phishing before": 12,
+      "sites": 25,
+      "in other alphabets": 0,
+      "listed": 25
+    },
+    "help": {
+      "ordinary before": 1,
+      "phishing before": 57,
+      "sites": 32,
+      "in other alphabets": 0,
+      "listed": 139
+    },
+    "homes": {
+      "ordinary before": 0,
+      "phishing before": 10,
+      "sites": 28,
+      "in other alphabets": 0,
+      "listed": 46
+    },
+    "host": {
+      "ordinary before": 0,
+      "phishing before": 22,
+      "sites": 3,
+      "in other alphabets": 0,
+      "listed": 11
+    },
+    "ht": {
+      "ordinary before": 1,
+      "phishing before": 5,
+      "sites": 9,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "icu": {
+      "ordinary before": 0,
+      "phishing before": 677,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 956
+    },
+    "info.pl": {
+      "ordinary before": 0,
+      "phishing before": 5,
+      "sites": 28,
+      "in other alphabets": 0,
+      "listed": 10
+    },
+    "ink": {
+      "ordinary before": 2,
+      "phishing before": 95,
+      "sites": 24,
+      "in other alphabets": 0,
+      "listed": 75
+    },
+    "io.vn": {
+      "ordinary before": 0,
+      "phishing before": 22,
+      "sites": 22,
+      "in other alphabets": 0,
+      "listed": 34
+    },
+    "kg": {
+      "ordinary before": 7,
+      "phishing before": 9,
+      "sites": 6,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "la": {
+      "ordinary before": 8,
+      "phishing before": 15,
+      "sites": 29,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "lat": {
+      "ordinary before": 0,
+      "phishing before": 110,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 54
+    },
+    "lc": {
+      "ordinary before": 1,
+      "phishing before": 39,
+      "sites": 7,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "life": {
+      "ordinary before": 14,
+      "phishing before": 127,
+      "sites": 50,
+      "in other alphabets": 5,
+      "listed": 203
+    },
+    "link": {
+      "ordinary before": 6,
+      "phishing before": 104,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 313
+    },
+    "live": {
+      "ordinary before": 21,
+      "phishing before": 677,
+      "sites": 50,
+      "in other alphabets": 5,
+      "listed": 568
+    },
+    "lol": {
+      "ordinary before": 13,
+      "phishing before": 130,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 50
+    },
+    "love": {
+      "ordinary before": 2,
+      "phishing before": 8,
+      "sites": 33,
+      "in other alphabets": 0,
+      "listed": 28
+    },
+    "ltd": {
+      "ordinary before": 2,
+      "phishing before": 47,
+      "sites": 13,
+      "in other alphabets": 0,
+      "listed": 49
+    },
+    "luxe": {
+      "ordinary before": 0,
+      "phishing before": 33,
+      "sites": 13,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "ly": {
+      "ordinary before": 7,
+      "phishing before": 18,
+      "sites": 20,
+      "in other alphabets": 0,
+      "listed": 6
+    },
+    "markets": {
+      "ordinary before": 0,
+      "phishing before": 6,
+      "sites": 2,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "me": {
+      "ordinary before": 145,
+      "phishing before": 264,
+      "sites": 59,
+      "in other alphabets": 0,
+      "listed": 107
+    },
+    "ml": {
+      "ordinary before": 0,
+      "phishing before": 897,
+      "sites": 38,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "mom": {
+      "ordinary before": 0,
+      "phishing before": 43,
+      "sites": 9,
+      "in other alphabets": 0,
+      "listed": 43
+    },
+    "money": {
+      "ordinary before": 1,
+      "phishing before": 11,
+      "sites": 15,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "monster": {
+      "ordinary before": 0,
+      "phishing before": 41,
+      "sites": 4,
+      "in other alphabets": 0,
+      "listed": 92
+    },
+    "ms": {
+      "ordinary before": 0,
+      "phishing before": 14,
+      "sites": 32,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "mu": {
+      "ordinary before": 7,
+      "phishing before": 6,
+      "sites": 17,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "my.id": {
+      "ordinary before": 2,
+      "phishing before": 470,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "net.cn": {
+      "ordinary before": 1,
+      "phishing before": 11,
+      "sites": 30,
+      "in other alphabets": 0,
+      "listed": 11
+    },
+    "net.pl": {
+      "ordinary before": 0,
+      "phishing before": 9,
+      "sites": 17,
+      "in other alphabets": 1,
+      "listed": 29
+    },
+    "network": {
+      "ordinary before": 11,
+      "phishing before": 76,
+      "sites": 28,
+      "in other alphabets": 0,
+      "listed": 37
+    },
+    "nf": {
+      "ordinary before": 0,
+      "phishing before": 6,
+      "sites": 1,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "one": {
+      "ordinary before": 25,
+      "phishing before": 108,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 87
+    },
+    "online": {
+      "ordinary before": 25,
+      "phishing before": 490,
+      "sites": 68,
+      "in other alphabets": 5,
+      "listed": 775
+    },
+    "page": {
+      "ordinary before": 0,
+      "phishing before": 14,
+      "sites": 0,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "pe": {
+      "ordinary before": 19,
+      "phishing before": 22,
+      "sites": 20,
+      "in other alphabets": 0,
+      "listed": 22
+    },
+    "pics": {
+      "ordinary before": 2,
+      "phishing before": 31,
+      "sites": 11,
+      "in other alphabets": 0,
+      "listed": 27
+    },
+    "pink": {
+      "ordinary before": 0,
+      "phishing before": 13,
+      "sites": 15,
+      "in other alphabets": 0,
+      "listed": 24
+    },
+    "pm": {
+      "ordinary before": 3,
+      "phishing before": 4,
+      "sites": 1,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "pro": {
+      "ordinary before": 28,
+      "phishing before": 356,
+      "sites": 97,
+      "in other alphabets": 0,
+      "listed": 276
+    },
+    "pw": {
+      "ordinary before": 2,
+      "phishing before": 75,
+      "sites": 21,
+      "in other alphabets": 0,
+      "listed": 41
+    },
+    "qpon": {
+      "ordinary before": 0,
+      "phishing before": 12,
+      "sites": 3,
+      "in other alphabets": 0,
+      "listed": 36
+    },
+    "quest": {
+      "ordinary before": 8,
+      "phishing before": 18,
+      "sites": 6,
+      "in other alphabets": 0,
+      "listed": 13
+    },
+    "rest": {
+      "ordinary before": 0,
+      "phishing before": 21,
+      "sites": 5,
+      "in other alphabets": 0,
+      "listed": 75
+    },
+    "run": {
+      "ordinary before": 3,
+      "phishing before": 31,
+      "sites": 24,
+      "in other alphabets": 0,
+      "listed": 30
+    },
+    "sale": {
+      "ordinary before": 0,
+      "phishing before": 7,
+      "sites": 16,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "sbs": {
+      "ordinary before": 0,
+      "phishing before": 426,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 488
+    },
+    "sch.id": {
+      "ordinary before": 1,
+      "phishing before": 12,
+      "sites": 47,
+      "in other alphabets": 0,
+      "listed": 11
+    },
+    "sh": {
+      "ordinary before": 9,
+      "phishing before": 58,
+      "sites": 1,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "shop": {
+      "ordinary before": 64,
+      "phishing before": 561,
+      "sites": 126,
+      "in other alphabets": 5,
+      "listed": 1000
+    },
+    "site": {
+      "ordinary before": 5,
+      "phishing before": 363,
+      "sites": 50,
+      "in other alphabets": 5,
+      "listed": 580
+    },
+    "skin": {
+      "ordinary before": 0,
+      "phishing before": 15,
+      "sites": 17,
+      "in other alphabets": 0,
+      "listed": 23
+    },
+    "solutions": {
+      "ordinary before": 2,
+      "phishing before": 9,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 30
+    },
+    "st": {
+      "ordinary before": 12,
+      "phishing before": 17,
+      "sites": 15,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "store": {
+      "ordinary before": 43,
+      "phishing before": 99,
+      "sites": 28,
+      "in other alphabets": 0,
+      "listed": 64
+    },
+    "stream": {
+      "ordinary before": 0,
+      "phishing before": 12,
+      "sites": 3,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "study": {
+      "ordinary before": 0,
+      "phishing before": 13,
+      "sites": 29,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "su": {
+      "ordinary before": 25,
+      "phishing before": 45,
+      "sites": 16,
+      "in other alphabets": 5,
+      "listed": 28
+    },
+    "support": {
+      "ordinary before": 0,
+      "phishing before": 45,
+      "sites": 38,
+      "in other alphabets": 0,
+      "listed": 96
+    },
+    "surf": {
+      "ordinary before": 0,
+      "phishing before": 18,
+      "sites": 27,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "systems": {
+      "ordinary before": 3,
+      "phishing before": 11,
+      "sites": 39,
+      "in other alphabets": 0,
+      "listed": 8
+    },
+    "tc": {
+      "ordinary before": 1,
+      "phishing before": 15,
+      "sites": 7,
+      "in other alphabets": 0,
+      "listed": 2
+    },
+    "team": {
+      "ordinary before": 2,
+      "phishing before": 62,
+      "sites": 46,
+      "in other alphabets": 0,
+      "listed": 17
+    },
+    "tk": {
+      "ordinary before": 3,
+      "phishing before": 385,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "tl": {
+      "ordinary before": 1,
+      "phishing before": 13,
+      "sites": 3,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "tn": {
+      "ordinary before": 5,
+      "phishing before": 15,
+      "sites": 29,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "to": {
+      "ordinary before": 15,
+      "phishing before": 71,
+      "sites": 1,
+      "in other alphabets": 0,
+      "listed": 4
+    },
+    "top": {
+      "ordinary before": 2,
+      "phishing before": 2685,
+      "sites": 50,
+      "in other alphabets": 5,
+      "listed": 1000
+    },
+    "trade": {
+      "ordinary before": 0,
+      "phishing before": 49,
+      "sites": 24,
+      "in other alphabets": 0,
+      "listed": 7
+    },
+    "ug": {
+      "ordinary before": 1,
+      "phishing before": 12,
+      "sites": 0,
+      "in other alphabets": 0,
+      "listed": 0
+    },
+    "vg": {
+      "ordinary before": 0,
+      "phishing before": 10,
+      "sites": 17,
+      "in other alphabets": 0,
+      "listed": 1
+    },
+    "video": {
+      "ordinary before": 1,
+      "phishing before": 4,
+      "sites": 1,
+      "in other alphabets": 3,
+      "listed": 0
+    },
+    "vip": {
+      "ordinary before": 10,
+      "phishing before": 339,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 1000
+    },
+    "vu": {
+      "ordinary before": 1,
+      "phishing before": 5,
+      "sites": 1,
+      "in other alphabets": 0,
+      "listed": 3
+    },
+    "web.id": {
+      "ordinary before": 2,
+      "phishing before": 44,
+      "sites": 16,
+      "in other alphabets": 0,
+      "listed": 184
+    },
+    "website": {
+      "ordinary before": 2,
+      "phishing before": 62,
+      "sites": 21,
+      "in other alphabets": 0,
+      "listed": 85
+    },
+    "wiki": {
+      "ordinary before": 5,
+      "phishing before": 42,
+      "sites": 16,
+      "in other alphabets": 0,
+      "listed": 57
+    },
+    "win": {
+      "ordinary before": 0,
+      "phishing before": 53,
+      "sites": 11,
+      "in other alphabets": 0,
+      "listed": 81
+    },
+    "work": {
+      "ordinary before": 5,
+      "phishing before": 89,
+      "sites": 30,
+      "in other alphabets": 0,
+      "listed": 176
+    },
+    "world": {
+      "ordinary before": 18,
+      "phishing before": 90,
+      "sites": 23,
+      "in other alphabets": 0,
+      "listed": 115
+    },
+    "ws": {
+      "ordinary before": 17,
+      "phishing before": 212,
+      "sites": 50,
+      "in other alphabets": 0,
+      "listed": 51
+    },
+    "wtf": {
+      "ordinary before": 1,
+      "phishing before": 8,
+      "sites": 10,
+      "in other alphabets": 0,
+      "listed": 7
+    },
+    "xin": {
+      "ordinary before": 0,
+      "phishing before": 38,
+      "sites": 15,
+      "in other alphabets": 0,
+      "listed": 31
+    },
+    "xyz": {
+      "ordinary before": 24,
+      "phishing before": 3165,
+      "sites": 50,
+      "in other alphabets": 5,
+      "listed": 1000
+    },
+    "zone": {
+      "ordinary before": 1,
+      "phishing before": 9,
+      "sites": 19,
+      "in other alphabets": 0,
+      "listed": 1
+    }
+  }
+}

@@ -1,0 +1,1425 @@
+{
+  "split": "validation",
+  "rows": 40157,
+  "train_rows": 190709,
+  "max_fpr": 0.01,
+  "seed": 42,
+  "baselines": {
+    "B0": {
+      "title": "Dummy (majority class)",
+      "kind": "dummy",
+      "fit_seconds": 0.0,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.3693253978135817,
+        "roc_auc": 0.5
+      },
+      "operating": {
+        "threshold": null,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 14831,
+        "tn": 25326
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.0,
+          "fpr": 0.0
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.0,
+          "fpr": 0.0
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.0,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.0,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.0,
+          "fpr": 0.0
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.0,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.0,
+          "fpr": 0.0
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.0,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.0,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "B1": {
+      "title": "Rule score (15 trick flags, no learning)",
+      "kind": "rules",
+      "fit_seconds": 0.0,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.470283841090609,
+        "roc_auc": 0.5869994307338636
+      },
+      "operating": {
+        "threshold": 0.13333333333333333,
+        "precision": 0.9768041237113402,
+        "recall": 0.02555458161958061,
+        "f1": 0.04980616334844602,
+        "fpr": 0.00035536602700781805,
+        "tp": 379,
+        "fp": 9,
+        "fn": 14452,
+        "tn": 25317
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.005964568681563251,
+          "fpr": 0.0
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.0867148415786548,
+          "fpr": 0.0018453967603034652
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.0018453967603034652
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.018726591760299626
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.006437768240343348
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.015873015873015872,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.03154677436961031,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.000936110461034402
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.000936110461034402
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.08333333333333333,
+          "fpr": 0.005506607929515419
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.008278145695364239
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.08333333333333333,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.022863594665161246,
+          "fpr": 0.0
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.022863594665161246,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.028470942890638083,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "B2": {
+      "title": "Logistic regression, hand-crafted features",
+      "kind": "lr_handcrafted",
+      "fit_seconds": 6.9,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.9209204863489319,
+        "roc_auc": 0.9330408634110945
+      },
+      "operating": {
+        "threshold": 0.9032838940620422,
+        "precision": 0.9735516372795969,
+        "recall": 0.6254466994808172,
+        "f1": 0.7616076193604007,
+        "fpr": 0.009950248756218905,
+        "tp": 9276,
+        "fp": 252,
+        "fn": 5555,
+        "tn": 25074
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.5900471824089736,
+          "fpr": 0.0026896180742334587
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.735964424680378,
+          "fpr": 0.04039368464219807
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.0026896180742334587
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.04039368464219807
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.0599250936329588
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.22424892703862662
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.9917107583774251,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.39875559436742714,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.011233325532412824
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.011233325532412824
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.6181818181818182,
+          "fpr": 0.20044052863436124
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.10855263157894737
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.24668874172185432
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.6181818181818182,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.6257850539834874,
+          "fpr": 0.0010920824025812857
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.0010920824025812857
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.6257850539834874,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.5348350360073689,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "B3": {
+      "title": "Logistic regression, char n-grams",
+      "kind": "lr_ngrams",
+      "fit_seconds": 20.6,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.9268883870049647,
+        "roc_auc": 0.9406367733017138
+      },
+      "operating": {
+        "threshold": 0.5989383459091187,
+        "precision": 0.9740353037766831,
+        "recall": 0.6399433618771492,
+        "f1": 0.772410986775178,
+        "fpr": 0.009989733870330884,
+        "tp": 9491,
+        "fp": 253,
+        "fn": 5340,
+        "tn": 25073
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.5602243390011573,
+          "fpr": 0.009927135801261675
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.8888271261812117,
+          "fpr": 0.01025220422390814
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.009927135801261675
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.01025220422390814
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.0299625468164794
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.02682403433476395
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.7708994708994709,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.5588909507695666,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.001404165691551603
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.001404165691551603
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.8166666666666667,
+          "fpr": 0.05616740088105727
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.023026315789473683
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.0728476821192053
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.8166666666666667,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.631712652600381,
+          "fpr": 0.009729461404815091
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.009729461404815091
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.631712652600381,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.5528387204823313,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "B4": {
+      "title": "Gradient boosting, hand-crafted features",
+      "kind": "hgb_handcrafted",
+      "fit_seconds": 3.6,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.9298728097915582,
+        "roc_auc": 0.9414820651721576
+      },
+      "operating": {
+        "threshold": 0.8036027434410781,
+        "precision": 0.9772195209796506,
+        "recall": 0.7317780324994944,
+        "f1": 0.8368739638354474,
+        "fpr": 0.009989733870330884,
+        "tp": 10853,
+        "fp": 253,
+        "fn": 3978,
+        "tn": 25073
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.6700792308377104,
+          "fpr": 0.006357279084551812
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.9244024458032241,
+          "fpr": 0.025220422390814026
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.006357279084551812
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.025220422390814026
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.0449438202247191
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.18991416309012876
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.9931216931216931,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.570025106429429,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.004212497074654809
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.004212497074654809
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.8454545454545455,
+          "fpr": 0.15748898678414097
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.125
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.173841059602649
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.8454545454545455,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.7264836638204785,
+          "fpr": 0.0045668900471581035
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.0045668900471581035
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.7264836638204785,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.6668899681795344,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    }
+  },
+  "ablations": {
+    "primary_raw": {
+      "description": "PhiUSIIL only, raw text (scheme and www. kept)",
+      "fit_seconds": 16.6,
+      "rows": 34316,
+      "phishing_share": 0.4129560554843222,
+      "ranking": {
+        "pr_auc": 0.9995942251880404,
+        "roc_auc": 0.999566014225529
+      },
+      "operating": {
+        "threshold": 0.06577805429697037,
+        "precision": 0.9859901024604447,
+        "recall": 0.9982358337449722,
+        "f1": 0.992075180587699,
+        "fpr": 0.009977661950856292,
+        "tp": 14146,
+        "fp": 201,
+        "fn": 25,
+        "tn": 19944
+      },
+      "slices": {
+        "bare": {
+          "rows": 31298,
+          "phishing": 11153,
+          "legitimate": 20145,
+          "recall": 0.9979377745897965,
+          "fpr": 0.009977661950856292
+        },
+        "deep": {
+          "rows": 3018,
+          "phishing": 3018,
+          "legitimate": 0,
+          "recall": 0.9993373094764745,
+          "fpr": null
+        },
+        "legitimate_bare": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.009977661950856292
+        },
+        "legitimate_deep": {
+          "rows": 0,
+          "phishing": 0,
+          "legitimate": 0,
+          "recall": null,
+          "fpr": null
+        },
+        "legitimate_with_query": {
+          "rows": 0,
+          "phishing": 0,
+          "legitimate": 0,
+          "recall": null,
+          "fpr": null
+        },
+        "legitimate_with_subdomain": {
+          "rows": 492,
+          "phishing": 0,
+          "legitimate": 492,
+          "recall": null,
+          "fpr": 0.028455284552845527
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5504,
+          "phishing": 5504,
+          "legitimate": 0,
+          "recall": 1.0,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 8667,
+          "phishing": 8667,
+          "legitimate": 0,
+          "recall": 0.9971154955578632,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.9982358337449722,
+          "fpr": 0.009977661950856292
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.009977661950856292
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.9982358337449722,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11282,
+          "phishing": 11282,
+          "legitimate": 0,
+          "recall": 0.9977840808367311,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "primary_canonical": {
+      "description": "PhiUSIIL only, normalised text",
+      "fit_seconds": 14.3,
+      "rows": 34316,
+      "phishing_share": 0.4129560554843222,
+      "ranking": {
+        "pr_auc": 0.9365990921293342,
+        "roc_auc": 0.9363810437275207
+      },
+      "operating": {
+        "threshold": 0.6029952168464661,
+        "precision": 0.9793337446020974,
+        "recall": 0.67214734316562,
+        "f1": 0.7971711930367829,
+        "fpr": 0.009977661950856292,
+        "tp": 9525,
+        "fp": 201,
+        "fn": 4646,
+        "tn": 19944
+      },
+      "slices": {
+        "bare": {
+          "rows": 31298,
+          "phishing": 11153,
+          "legitimate": 20145,
+          "recall": 0.5915897068053438,
+          "fpr": 0.009977661950856292
+        },
+        "deep": {
+          "rows": 3018,
+          "phishing": 3018,
+          "legitimate": 0,
+          "recall": 0.9698475811795891,
+          "fpr": null
+        },
+        "legitimate_bare": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.009977661950856292
+        },
+        "legitimate_deep": {
+          "rows": 0,
+          "phishing": 0,
+          "legitimate": 0,
+          "recall": null,
+          "fpr": null
+        },
+        "legitimate_with_query": {
+          "rows": 0,
+          "phishing": 0,
+          "legitimate": 0,
+          "recall": null,
+          "fpr": null
+        },
+        "legitimate_with_subdomain": {
+          "rows": 492,
+          "phishing": 0,
+          "legitimate": 492,
+          "recall": null,
+          "fpr": 0.014227642276422764
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5504,
+          "phishing": 5504,
+          "legitimate": 0,
+          "recall": 0.8312136627906976,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 8667,
+          "phishing": 8667,
+          "legitimate": 0,
+          "recall": 0.5711318795430945,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.67214734316562,
+          "fpr": 0.009977661950856292
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.009977661950856292
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.67214734316562,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11282,
+          "phishing": 11282,
+          "legitimate": 0,
+          "recall": 0.5881935826981032,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "all_raw": {
+      "description": "All sources, raw text (scheme and www. kept)",
+      "fit_seconds": 15.3,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.9867422023120692,
+        "roc_auc": 0.9945987420257228
+      },
+      "operating": {
+        "threshold": 0.7991202473640442,
+        "precision": 0.9810202550637659,
+        "recall": 0.8817342053806216,
+        "f1": 0.9287312240332375,
+        "fpr": 0.009989733870330884,
+        "tp": 13077,
+        "fp": 253,
+        "fn": 1754,
+        "tn": 25073
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.8991364728923706,
+          "fpr": 0.006895202699398504
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.8274041133963312,
+          "fpr": 0.022964937461554234
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.006895202699398504
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.022964937461554234
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.0299625468164794
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.09227467811158799
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.828395061728395,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.9147472983298767,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.002340276152586005
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.002340276152586005
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.7984848484848485,
+          "fpr": 0.26762114537444937
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.46381578947368424
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.16887417218543047
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.7984848484848485,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.8856114600239927,
+          "fpr": 0.0
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.0
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.8856114600239927,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.8531234299112377,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "all_host_only": {
+      "description": "All sources, host part only",
+      "fit_seconds": 7.6,
+      "rows": 40157,
+      "phishing_share": 0.3693253978135817,
+      "ranking": {
+        "pr_auc": 0.8982928917841466,
+        "roc_auc": 0.9125065647230294
+      },
+      "operating": {
+        "threshold": 0.6394599080085754,
+        "precision": 0.9714350231455346,
+        "recall": 0.5801362012001888,
+        "f1": 0.7264437689969605,
+        "fpr": 0.009989733870330884,
+        "tp": 8604,
+        "fp": 253,
+        "fn": 6227,
+        "tn": 25073
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.6101664737826048,
+          "fpr": 0.010709570150129591
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.48638132295719844,
+          "fpr": 0.006971498872257536
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.010709570150129591
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.006971498872257536
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.018726591760299626
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.033261802575107295
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.8395061728395061,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.4196048466324637,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.003276386613620407
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.003276386613620407
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.3424242424242424,
+          "fpr": 0.034140969162995596
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.03618421052631579
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.033112582781456956
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.3424242424242424,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.591207395384941,
+          "fpr": 0.010325142715313974
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.010325142715313974
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.591207395384941,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.478563054764696,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    },
+    "no_supplement": {
+      "description": "Trained on PhiUSIIL only (normalised text), threshold chosen on PhiUSIIL validation rows, scored on all validation rows",
+      "operating": {
+        "threshold": 0.6029952168464661,
+        "precision": 0.7113141250878426,
+        "recall": 0.6824893803519655,
+        "f1": 0.6966036956746154,
+        "fpr": 0.16220484877201294,
+        "tp": 10122,
+        "fp": 4108,
+        "fn": 4709,
+        "tn": 21218
+      },
+      "slices": {
+        "bare": {
+          "rows": 31682,
+          "phishing": 11233,
+          "legitimate": 20449,
+          "recall": 0.5913825336063384,
+          "fpr": 0.010416157269304123
+        },
+        "deep": {
+          "rows": 8475,
+          "phishing": 3598,
+          "legitimate": 4877,
+          "recall": 0.9669260700389105,
+          "fpr": 0.7986467090424442
+        },
+        "legitimate_bare": {
+          "rows": 20449,
+          "phishing": 0,
+          "legitimate": 20449,
+          "recall": null,
+          "fpr": 0.010416157269304123
+        },
+        "legitimate_deep": {
+          "rows": 4877,
+          "phishing": 0,
+          "legitimate": 4877,
+          "recall": null,
+          "fpr": 0.7986467090424442
+        },
+        "legitimate_with_query": {
+          "rows": 267,
+          "phishing": 0,
+          "legitimate": 267,
+          "recall": null,
+          "fpr": 0.6179775280898876
+        },
+        "legitimate_with_subdomain": {
+          "rows": 932,
+          "phishing": 0,
+          "legitimate": 932,
+          "recall": null,
+          "fpr": 0.27360515021459225
+        },
+        "phishing_on_hosting_platform": {
+          "rows": 5670,
+          "phishing": 5670,
+          "legitimate": 0,
+          "recall": 0.8338624338624339,
+          "fpr": null
+        },
+        "phishing_elsewhere": {
+          "rows": 9161,
+          "phishing": 9161,
+          "legitimate": 0,
+          "recall": 0.5888003493068442,
+          "fpr": null
+        },
+        "source:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.8104376316405336
+        },
+        "legitimate_deep:gdelt": {
+          "rows": 4273,
+          "phishing": 0,
+          "legitimate": 4273,
+          "recall": null,
+          "fpr": 0.8104376316405336
+        },
+        "source:mendeley": {
+          "rows": 1568,
+          "phishing": 660,
+          "legitimate": 908,
+          "recall": 0.9045454545454545,
+          "fpr": 0.4889867841409692
+        },
+        "legitimate_bare:mendeley": {
+          "rows": 304,
+          "phishing": 0,
+          "legitimate": 304,
+          "recall": null,
+          "fpr": 0.039473684210526314
+        },
+        "legitimate_deep:mendeley": {
+          "rows": 604,
+          "phishing": 0,
+          "legitimate": 604,
+          "recall": null,
+          "fpr": 0.7152317880794702
+        },
+        "phishing:mendeley": {
+          "rows": 660,
+          "phishing": 660,
+          "legitimate": 0,
+          "recall": 0.9045454545454545,
+          "fpr": null
+        },
+        "source:phiusiil": {
+          "rows": 34316,
+          "phishing": 14171,
+          "legitimate": 20145,
+          "recall": 0.67214734316562,
+          "fpr": 0.009977661950856292
+        },
+        "legitimate_bare:phiusiil": {
+          "rows": 20145,
+          "phishing": 0,
+          "legitimate": 20145,
+          "recall": null,
+          "fpr": 0.009977661950856292
+        },
+        "phishing:phiusiil": {
+          "rows": 14171,
+          "phishing": 14171,
+          "legitimate": 0,
+          "recall": 0.67214734316562,
+          "fpr": null
+        },
+        "phishing_without_largest_domain": {
+          "rows": 11942,
+          "phishing": 11942,
+          "legitimate": 0,
+          "recall": 0.6056774409646626,
+          "fpr": null,
+          "excluded_domain": "weeblysite.com"
+        }
+      }
+    }
+  }
+}

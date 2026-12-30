@@ -1,0 +1,241 @@
+{
+  "model_version": "1.3",
+  "model_sha256": "459f814752cf091a0144d91423b4ae9de659adadfed6273d45e676ca2f0e1c7c",
+  "threshold_low": 0.45389485044024147,
+  "rows": 12000,
+  "phishing_share": 0.36933333333333335,
+  "ranking": {
+    "pr_auc": 0.9432100104574063,
+    "roc_auc": 0.953781025560788
+  },
+  "operating": {
+    "threshold": 0.825843300627136,
+    "precision": 0.9684532924961715,
+    "recall": 0.7134476534296029,
+    "f1": 0.8216188125243601,
+    "fpr": 0.013609936575052854,
+    "tp": 3162,
+    "fp": 103,
+    "fn": 1270,
+    "tn": 7465
+  },
+  "slices": {
+    "bare": {
+      "rows": 9468,
+      "phishing": 3357,
+      "legitimate": 6111,
+      "recall": 0.6583258862079238,
+      "fpr": 0.015545737195221732
+    },
+    "deep": {
+      "rows": 2532,
+      "phishing": 1075,
+      "legitimate": 1457,
+      "recall": 0.8855813953488372,
+      "fpr": 0.00549073438572409
+    },
+    "legitimate_bare": {
+      "rows": 6111,
+      "phishing": 0,
+      "legitimate": 6111,
+      "recall": null,
+      "fpr": 0.015545737195221732
+    },
+    "legitimate_deep": {
+      "rows": 1457,
+      "phishing": 0,
+      "legitimate": 1457,
+      "recall": null,
+      "fpr": 0.00549073438572409
+    },
+    "legitimate_with_query": {
+      "rows": 15,
+      "phishing": 0,
+      "legitimate": 15,
+      "recall": null,
+      "fpr": 0.0
+    },
+    "legitimate_with_subdomain": {
+      "rows": 310,
+      "phishing": 0,
+      "legitimate": 310,
+      "recall": null,
+      "fpr": 0.11935483870967742
+    },
+    "phishing_on_hosting_platform": {
+      "rows": 5,
+      "phishing": 5,
+      "legitimate": 0,
+      "recall": 1.0,
+      "fpr": null
+    },
+    "phishing_elsewhere": {
+      "rows": 4427,
+      "phishing": 4427,
+      "legitimate": 0,
+      "recall": 0.7131240117461034,
+      "fpr": null
+    },
+    "source:commoncrawl": {
+      "rows": 6291,
+      "phishing": 0,
+      "legitimate": 6291,
+      "recall": null,
+      "fpr": 0.015895724050230486
+    },
+    "legitimate_bare:commoncrawl": {
+      "rows": 6111,
+      "phishing": 0,
+      "legitimate": 6111,
+      "recall": null,
+      "fpr": 0.015545737195221732
+    },
+    "legitimate_deep:commoncrawl": {
+      "rows": 180,
+      "phishing": 0,
+      "legitimate": 180,
+      "recall": null,
+      "fpr": 0.027777777777777776
+    },
+    "source:gdelt_2026": {
+      "rows": 1277,
+      "phishing": 0,
+      "legitimate": 1277,
+      "recall": null,
+      "fpr": 0.0023492560689115116
+    },
+    "legitimate_deep:gdelt_2026": {
+      "rows": 1277,
+      "phishing": 0,
+      "legitimate": 1277,
+      "recall": null,
+      "fpr": 0.0023492560689115116
+    },
+    "source:phishing_database": {
+      "rows": 4432,
+      "phishing": 4432,
+      "legitimate": 0,
+      "recall": 0.7134476534296029,
+      "fpr": null
+    },
+    "phishing:phishing_database": {
+      "rows": 4432,
+      "phishing": 4432,
+      "legitimate": 0,
+      "recall": 0.7134476534296029,
+      "fpr": null
+    },
+    "phishing_without_largest_domain": {
+      "rows": 4429,
+      "phishing": 4429,
+      "legitimate": 0,
+      "recall": 0.7132535561074734,
+      "fpr": null,
+      "excluded_domain": "198.55.96.123"
+    }
+  },
+  "medium_or_high": {
+    "fpr": 0.09381606765327695,
+    "recall": 0.8745487364620939
+  },
+  "levels": {
+    "legitimate": {
+      "Low": 0.906183932346723,
+      "Medium": 0.08020613107822411,
+      "High": 0.013609936575052854
+    },
+    "phishing": {
+      "Low": 0.12545126353790614,
+      "Medium": 0.161101083032491,
+      "High": 0.7134476534296029
+    }
+  },
+  "popularity": {
+    "legitimate_ranked": {
+      "rows": 995,
+      "flagged": 10,
+      "rate": 0.010050251256281407
+    },
+    "legitimate_unranked": {
+      "rows": 6573,
+      "flagged": 93,
+      "rate": 0.014148790506617983
+    },
+    "phishing_ranked": {
+      "rows": 29,
+      "flagged": 19,
+      "rate": 0.6551724137931034
+    },
+    "phishing_unranked": {
+      "rows": 4403,
+      "flagged": 3143,
+      "rate": 0.7138314785373608
+    }
+  },
+  "reputation": {
+    "credited": {
+      "legitimate": {
+        "rows": 238,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      "phishing": {
+        "rows": 1,
+        "flagged": 0,
+        "rate": 0.0
+      }
+    },
+    "other_subdomain": {
+      "legitimate": {
+        "rows": 28,
+        "flagged": 2,
+        "rate": 0.07142857142857142
+      },
+      "phishing": {
+        "rows": 5,
+        "flagged": 2,
+        "rate": 0.4
+      }
+    },
+    "user_content": {
+      "legitimate": {
+        "rows": 0,
+        "flagged": 0,
+        "rate": null
+      },
+      "phishing": {
+        "rows": 5,
+        "flagged": 5,
+        "rate": 1.0
+      }
+    },
+    "trick": {
+      "legitimate": {
+        "rows": 2,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      "phishing": {
+        "rows": 44,
+        "flagged": 44,
+        "rate": 1.0
+      }
+    },
+    "not_popular": {
+      "legitimate": {
+        "rows": 7300,
+        "flagged": 101,
+        "rate": 0.013835616438356164
+      },
+      "phishing": {
+        "rows": 4377,
+        "flagged": 3111,
+        "rate": 0.7107607950651131
+      }
+    }
+  },
+  "holdout_file": "holdout_v14.csv",
+  "holdout_sha256": "d68c06c286fdf5fae4f2503787f8b68179e272ea2f490d0f560861f16bf7ab3e",
+  "source_limitation": "The legitimate pool is from the November 2026 Common Crawl material bundled for v1.3. News rows come from the pinned GDELT files already present in the project. Both pinned phishing files supply candidate URLs, with registered-domain exclusion applied to every existing table and set. It is not a later-month crawl.",
+  "recipe_sha256": "c9618295120c9a4e1ed1a7545e7d2def16c0274da8160b78f44ade40071986b2"
+}

@@ -1,0 +1,32 @@
+{
+  "machine": {
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python": "3.12.10",
+    "system": "Windows-11-10.0.26300-SP0"
+  },
+  "model_load_seconds": 0.621,
+  "first_call_ms": 1039.86,
+  "single": {
+    "urls": 500,
+    "median_ms": 12.96,
+    "mean_ms": 14.32,
+    "p95_ms": 21.04,
+    "max_ms": 55.3
+  },
+  "batch": {
+    "urls": 20000,
+    "chunk": 2000,
+    "seconds": 13.42,
+    "urls_per_second": 1490
+  },
+  "stages_microseconds_per_url": {
+    "validation": 5.8,
+    "feature extraction": 87.8,
+    "model (transform + probability)": 48.4,
+    "reasons": 442.2
+  },
+  "targets": {
+    "latency_ms": 50,
+    "urls_per_second": 1000
+  }
+}

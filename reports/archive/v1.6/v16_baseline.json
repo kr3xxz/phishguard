@@ -1,0 +1,158 @@
+{
+  "model_version": "1.5",
+  "model_sha256": "ef417742cf752651e0d0648b09cf71f24d19c69a1c4b38ce3cc90a6cba59d2d4",
+  "threshold": 0.8486451247234156,
+  "threshold_low": 0.4597317200394881,
+  "scored_with": "the archived source of 1.5",
+  "sets": {
+    "F": {
+      "file": "holdout_v16.csv",
+      "sha256": "3836dfc5552e1591d927814956db968a7d8c424c9ef284bf905e07b2cb08e126",
+      "rows": 10723,
+      "all": {
+        "legitimate": {
+          "rows": 6291,
+          "High": 92,
+          "Medium": 576,
+          "Low": 5623
+        },
+        "phishing": {
+          "rows": 4432,
+          "High": 2442,
+          "Medium": 1139,
+          "Low": 851
+        }
+      },
+      "ranking": {
+        "pr_auc": 0.9081930578616847,
+        "roc_auc": 0.919137497726108
+      }
+    },
+    "N": {
+      "file": "distrusted_endings_v16.csv",
+      "sha256": "8c02aa2b1ea44fe4c548873100852cc36b1cb27be033a2c540d2cd5fce4fba91",
+      "rows": 6331,
+      "all": {
+        "legitimate": {
+          "rows": 6331,
+          "High": 2785,
+          "Medium": 2281,
+          "Low": 1265
+        }
+      },
+      "parts": {
+        "development": {
+          "legitimate": {
+            "rows": 2646,
+            "High": 1116,
+            "Medium": 975,
+            "Low": 555
+          }
+        },
+        "frozen": {
+          "legitimate": {
+            "rows": 3685,
+            "High": 1669,
+            "Medium": 1306,
+            "Low": 710
+          }
+        }
+      }
+    },
+    "L": {
+      "file": "lure_names_v16.csv",
+      "sha256": "36a803e61e7040f96db82ed23003647bd12fe7205c6c845cbb9c54f3aa488d15",
+      "rows": 1500,
+      "all": {
+        "phishing": {
+          "rows": 1500,
+          "High": 1036,
+          "Medium": 219,
+          "Low": 245
+        }
+      },
+      "parts": {
+        "digit, nothing": {
+          "phishing": {
+            "rows": 60,
+            "High": 60,
+            "Medium": 0,
+            "Low": 0
+          }
+        },
+        "digit, ordinary page": {
+          "phishing": {
+            "rows": 240,
+            "High": 180,
+            "Medium": 60,
+            "Low": 0
+          }
+        },
+        "foreign letter, nothing": {
+          "phishing": {
+            "rows": 60,
+            "High": 58,
+            "Medium": 2,
+            "Low": 0
+          }
+        },
+        "foreign letter, ordinary page": {
+          "phishing": {
+            "rows": 240,
+            "High": 186,
+            "Medium": 54,
+            "Low": 0
+          }
+        },
+        "hosted lure, nothing": {
+          "phishing": {
+            "rows": 60,
+            "High": 60,
+            "Medium": 0,
+            "Low": 0
+          }
+        },
+        "hosted lure, ordinary page": {
+          "phishing": {
+            "rows": 240,
+            "High": 240,
+            "Medium": 0,
+            "Low": 0
+          }
+        },
+        "letter pair, nothing": {
+          "phishing": {
+            "rows": 60,
+            "High": 60,
+            "Medium": 0,
+            "Low": 0
+          }
+        },
+        "letter pair, ordinary page": {
+          "phishing": {
+            "rows": 240,
+            "High": 181,
+            "Medium": 59,
+            "Low": 0
+          }
+        },
+        "typing error, nothing": {
+          "phishing": {
+            "rows": 60,
+            "High": 2,
+            "Medium": 8,
+            "Low": 50
+          }
+        },
+        "typing error, ordinary page": {
+          "phishing": {
+            "rows": 240,
+            "High": 9,
+            "Medium": 36,
+            "Low": 195
+          }
+        }
+      }
+    }
+  }
+}

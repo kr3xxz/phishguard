@@ -1,0 +1,235 @@
+{
+  "rows": 1970,
+  "domains": 1209,
+  "available_before_the_cap": 1970,
+  "candidates": 3487,
+  "dropped": {
+    "domain reserved for evaluation or seen as phishing": 2640,
+    "rank beyond the limit": 4351,
+    "home page, not an account page": 9,
+    "duplicate": 15,
+    "personal or session parameter": 33,
+    "not a successful page": 3596,
+    "user-content host": 13,
+    "too long": 168,
+    "return address on another site": 46,
+    "more than the allowance of its domain": 1517
+  },
+  "by_source": {
+    "signin_crawl": 1333,
+    "signin_curated": 637
+  },
+  "by_style": {
+    "signin": 931,
+    "password": 535,
+    "account": 457,
+    "verify": 47
+  },
+  "by_host": {
+    "other subdomain": 998,
+    "main": 762,
+    "sign-in host": 210
+  },
+  "by_tier": {
+    "top 100,000": 1241,
+    "top 10,000": 601,
+    "top 1,000": 128
+  },
+  "with_query": 584,
+  "first_segments": [
+    [
+      "login",
+      218
+    ],
+    [
+      "account",
+      198
+    ],
+    [
+      "accounts",
+      73
+    ],
+    [
+      "user",
+      65
+    ],
+    [
+      "settings",
+      51
+    ],
+    [
+      "en",
+      40
+    ],
+    [
+      "auth",
+      39
+    ],
+    [
+      "profile",
+      30
+    ],
+    [
+      "users",
+      29
+    ],
+    [
+      "my-account",
+      27
+    ],
+    [
+      "signin",
+      25
+    ],
+    [
+      "(none)",
+      25
+    ],
+    [
+      "myaccount",
+      21
+    ],
+    [
+      "index.php",
+      18
+    ],
+    [
+      "app",
+      17
+    ]
+  ],
+  "largest_path_share": 0.07715736040609138,
+  "rules": {
+    "max_rank": 100000,
+    "per_domain": 4,
+    "max_rows": 5314,
+    "max_path_share": 0.1,
+    "seed": 42
+  },
+  "sha256": "4a23d10aa15640da0f0233d4d36de55a9c891cdfc6444b7c331839a9abcc3965",
+  "train_urls_with_a_sign_in_word": {
+    "phishing": 5893,
+    "legitimate": 579
+  },
+  "excluded_domains": 309324,
+  "pool": {
+    "index_lines": 13388,
+    "curated_urls": 970
+  },
+  "shortcut_check": {
+    "old_rules": {
+      "rules": [
+        {
+          "name": "scheme is https",
+          "before": 0.8068942734742461,
+          "after": 0.8086973671235579,
+          "gain": 0.0018030936493117489
+        },
+        {
+          "name": "host starts with www.",
+          "before": 0.8074658248955214,
+          "after": 0.8022669829093986,
+          "gain": -0.00519884198612286
+        },
+        {
+          "name": "no slash at all after the host",
+          "before": 0.732052498833301,
+          "after": 0.724567804483104,
+          "gain": -0.007484694350197052
+        },
+        {
+          "name": "matches https://www.<host> exactly (no path, no slash)",
+          "before": 0.8732309434793324,
+          "after": 0.8643028041457553,
+          "gain": -0.008928139333577056
+        },
+        {
+          "name": "no path, query or fragment (bare homepage)",
+          "before": 0.6263417038524663,
+          "after": 0.6200001037995838,
+          "gain": -0.0063416000528825345
+        },
+        {
+          "name": "host is the registered domain only (no subdomain besides www)",
+          "before": 0.8007540283888018,
+          "after": 0.7965216759480794,
+          "gain": -0.004232352440722398
+        },
+        {
+          "name": "URL is at most 35 characters long",
+          "before": 0.6559312879832625,
+          "after": 0.6503199622169515,
+          "gain": -0.0056113257663109595
+        }
+      ],
+      "largest_gain": 0.0018030936493117489,
+      "passed": true
+    },
+    "format_mix": {
+      "largest_first_segment_share": 0.11065989847715736,
+      "query_share": 0.29644670050761424,
+      "host_shares": {
+        "main": 0.3868020304568528,
+        "sign-in host": 0.1065989847715736,
+        "other subdomain": 0.5065989847715736
+      },
+      "styles": {
+        "signin": 931,
+        "password": 535,
+        "account": 457,
+        "verify": 47
+      },
+      "failed": [],
+      "passed": true
+    },
+    "sign_in_subset": {
+      "rows": 8106,
+      "phishing": 5893,
+      "legitimate": 2213,
+      "rules": [
+        {
+          "name": "has a query string",
+          "legitimate_rate": 0.24401265250790782,
+          "phishing_rate": 0.29967758357373153,
+          "indicates": "phishing",
+          "accuracy": 0.424253639279546,
+          "balanced_accuracy": 0.5278324655329119
+        },
+        {
+          "name": "has a subdomain",
+          "legitimate_rate": 0.47356529597831,
+          "phishing_rate": 0.5920583743424401,
+          "indicates": "phishing",
+          "accuracy": 0.5741426104120405,
+          "balanced_accuracy": 0.5592465391820651
+        },
+        {
+          "name": "has exactly one path segment",
+          "legitimate_rate": 0.20741075463172165,
+          "phishing_rate": 0.19582555574410318,
+          "indicates": "legitimate",
+          "accuracy": 0.6412533925487294,
+          "balanced_accuracy": 0.5057925994438093
+        },
+        {
+          "name": "contains the word login",
+          "legitimate_rate": 0.3149570718481699,
+          "phishing_rate": 0.4076022399456983,
+          "indicates": "phishing",
+          "accuracy": 0.48334566987416727,
+          "balanced_accuracy": 0.5463225840487642
+        },
+        {
+          "name": "has a return or redirect parameter",
+          "legitimate_rate": 0.11974694984184366,
+          "phishing_rate": 0.03224164262684541,
+          "indicates": "legitimate",
+          "accuracy": 0.7362447569701456,
+          "balanced_accuracy": 0.5437526536074991
+        }
+      ],
+      "passed": true
+    },
+    "passed": true
+  }
+}

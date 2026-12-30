@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "requested_rows": 12000,
+  "rows": 12000,
+  "scale": 1.0,
+  "limited_by": null,
+  "mix": {
+    "phishing": 0.3693253978135817,
+    "phishing_bare": 0.757400040455802,
+    "legitimate_bare": 0.8074310984758746,
+    "legitimate_deep_news": 0.8761533729751897
+  },
+  "targets": {
+    "phishing_bare": 3357,
+    "phishing_deep": 1075,
+    "legitimate_bare": 6111,
+    "legitimate_news": 1277,
+    "legitimate_mixed": 180
+  },
+  "available": {
+    "phishing_bare": 89298,
+    "phishing_deep": 235398,
+    "legitimate_bare": 7225,
+    "legitimate_news": 3537,
+    "legitimate_mixed": 5655
+  },
+  "phishing_pool_rows": 771625,
+  "phishing_pool_domains": 220041,
+  "phishing_rows_on_new_domains": 534513,
+  "distinct_domains": 10899,
+  "sha256": "cebde1c5572b7fae86a64ccb407e52dff668307058ff4dedaed3643f156bda6b"
+}

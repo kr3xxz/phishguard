@@ -1,0 +1,263 @@
+{
+  "trained_at": "2026-12-03",
+  "seed": 42,
+  "training_seconds": 256.7,
+  "train_rows": 227659,
+  "validation_rows": 40157,
+  "params": {
+    "C": 3.0,
+    "min_df": 5,
+    "tld_min_frequency": 10
+  },
+  "cross_validation": {
+    "folds": 3,
+    "grouped_by": "registered domain",
+    "metric": "PR-AUC",
+    "grid": [
+      {
+        "params": {
+          "C": 1.0
+        },
+        "mean_pr_auc": 0.9435027354023617,
+        "fold_pr_auc": [
+          0.9433978915462415,
+          0.9435981619751305,
+          0.9435121526857133
+        ],
+        "mean_recall": 0.7261645095896432,
+        "seconds": 70.7
+      },
+      {
+        "params": {
+          "C": 3.0
+        },
+        "mean_pr_auc": 0.945070381168195,
+        "fold_pr_auc": [
+          0.9451178692869725,
+          0.945075867138105,
+          0.9450174070795074
+        ],
+        "mean_recall": 0.7382086876223329,
+        "seconds": 40.6
+      },
+      {
+        "params": {
+          "C": 10.0
+        },
+        "mean_pr_auc": 0.9433919229109867,
+        "fold_pr_auc": [
+          0.9434920705745665,
+          0.9432151116964369,
+          0.9434685864619566
+        ],
+        "mean_recall": 0.7359170891323151,
+        "seconds": 47.8
+      }
+    ]
+  },
+  "calibration_table": {
+    "sigmoid": {
+      "log_loss": 0.2343008432961562,
+      "brier": 0.07045040299253759
+    },
+    "isotonic": {
+      "log_loss": 0.2353919711110839,
+      "brier": 0.07033515386517482
+    }
+  },
+  "ngrams": {
+    "analyzer": "char_wb",
+    "range": [
+      3,
+      5
+    ],
+    "min_df": 5,
+    "vocabulary_size": 373836
+  },
+  "model_inputs": 374294,
+  "target_fpr": 0.01,
+  "medium_fpr": 0.05,
+  "datasets": {
+    "raw_sha256": {
+      "phiusiil": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+      "mendeley": "21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c",
+      "gdelt_20230214": "554b0c2b9f6400e29a5c8cc370b5220ab89379d8bc157f82278ac7c7bf4de229",
+      "gdelt_20230418": "f2897e80db518eacd223a58ae24de31945481e336408c267890aab29ff24733e",
+      "gdelt_20230620": "ba6b977bd5bc5fba09de59bfa8af7bd717c2f4e2028277b4828b61ea477591c8",
+      "gdelt_20230817": "3977b4b9083231c7f2c8a172de7ccbff064cc87162d014228440111264527a83",
+      "gdelt_20231010": "8b1325a7b5384bdd95e170b2da94800c9b692cf4c87da12235935c94e626b0c2",
+      "gdelt_20231212": "7b10e1fd7c200f32a18aa1ba2e837a9cb38fc41dab6bce0fafb72998f194e455",
+      "gdelt_20260512": "7cf500c2cd89ae33cdc9c68df2dbba51ff9fd75e63586b85a5f8a2e678d1a2e2",
+      "gdelt_20260915": "5d482557a4fbc49a7e8baa224eaac7a5a233d8b4e5294f7e7726838a9f768866",
+      "tranco": "d84f48ff56b914b7029f5d5031ba9c6bce9f7d4593ed4836df6f2d47a7552680",
+      "phishing_database": "be4a179b3ac92b7135595b459c2c9867fe681c12209489dd99517db8407a67c6",
+      "apple_change_password": "e567fecad12efe17363f7e32e18b9b7a53990a6d811c132c36f800e4084681fc",
+      "phishing_database_newer": "19d67cf60f53fa07906dd7c193bd8b1da970cec104631f5e1e91503340ca5367",
+      "gdelt_20260714": "972e26078b0c760df9f545665403cee1def8a39ef21ee1b1e44a8a1295434092",
+      "gdelt_20261110": "d33a4e5d29b1c150a365d4def42c67dec9106a9a44b8d5d92fff3eded2613ac7"
+    },
+    "split_sha256": {
+      "train": "0dcb42c6d31b941b259d331d8a94b102aadebe757cc86f8234028af0b59308e8",
+      "validation": "814409bf3fc81e58844e7e1ad926d21d7d2e831c2e5490cbd440cc1d8f3eda99",
+      "test": "5b1b0f369bd20c0d15b46354143e8233fb4cdbc4ab63e59fe2b47106ec7fdf42"
+    },
+    "additions": {
+      "rows": 1970,
+      "sha256": "4a23d10aa15640da0f0233d4d36de55a9c891cdfc6444b7c331839a9abcc3965"
+    },
+    "additions_v12": {
+      "rows": 34980,
+      "sha256": "73d04cbcc7a76e80a59b9a7f3308e9f749d54fa17fde3aaf888f4824033627b3"
+    },
+    "long_tail_validation": {
+      "rows": 12000,
+      "sha256": "cebde1c5572b7fae86a64ccb407e52dff668307058ff4dedaed3643f156bda6b"
+    },
+    "bundled_sha256": {
+      "commoncrawl_CC-MAIN-2026-47_random_pages.csv.gz": "68d345b00a1a6e9761a4cf70fa73d4589089d903e041428cabdf130acd6c2c79",
+      "commoncrawl_CC-MAIN-2026-47_signin_pages.csv.gz": "e9fca777fceb8aa9a029c9de78d7e1d80a5891b84e318ef7179d96b3d5428f72",
+      "commoncrawl_CC-MAIN-2026-43_random_pages.csv.gz": "243a964d2a4782a1b89c8beb164487a7692af27bc475f3d1103b7be413f14fc2",
+      "commoncrawl_CC-MAIN-2026-43_idn_pages.csv.gz": "a18fb9e0e548a8e6d4422d7f29a30259802ef265aa179789cc95045f2d634f88",
+      "commoncrawl_CC-MAIN-2026-47_random_pages_v12.csv.gz": "003732a63b4d89d08c2c97c0c050abebff8adc98209562bddc57bc7d23b50613",
+      "commoncrawl_CC-MAIN-2026-47_idn_pages.csv.gz": "393b4f9fe8567dae6b1b91f0c656a819d0dd0879d43fc2e5e31d2f9c838a5cff"
+    }
+  },
+  "guard": {
+    "group": "legitimate validation URLs on domains outside the Tranco top 1M",
+    "rows": 14202,
+    "max_rate": 0.007674975355583721,
+    "rate": 0.007674975355583721,
+    "plain_threshold": 0.7105060884868329
+  },
+  "long_tail_guard": {
+    "group": "legitimate URLs of the long-tail validation set (data/processed/holdout.csv)",
+    "rows": 7568,
+    "high": {
+      "max_rate": 0.02,
+      "rate": 0.019952431289640592,
+      "threshold_alone": 0.763729058856893,
+      "threshold_without": 0.7212456355245511,
+      "binds": true
+    },
+    "medium": {
+      "max_rate": 0.1,
+      "rate": 0.09989429175475686,
+      "threshold_alone": 0.45427361219871426,
+      "threshold_without": 0.40920360705548126,
+      "binds": true
+    }
+  },
+  "validation": {
+    "ranking": {
+      "pr_auc": 0.9448356473205951,
+      "roc_auc": 0.9534498286102179
+    },
+    "operating": {
+      "threshold": 0.763729058856893,
+      "precision": 0.9835357624831309,
+      "recall": 0.7371047131009373,
+      "f1": 0.8426732444307408,
+      "fpr": 0.0072257758824923,
+      "tp": 10932,
+      "fp": 183,
+      "fn": 3899,
+      "tn": 25143
+    },
+    "medium_band": {
+      "fpr": 0.03774776909105267,
+      "recall": 0.8174094801429438
+    }
+  },
+  "reputation": {
+    "file": "popular_domains_tranco_JZYLY_top100000.txt",
+    "sha256": "29bce3b2a542a55c2391ac08d28bdad1553ff712f23f545731cc8b863da0840e",
+    "domains": 100000
+  },
+  "model_version": "1.2",
+  "model_file": "phishguard_model.joblib",
+  "model_sha256": "7a39565073087466a12567c950891ad1f2afc3061941908be16a15b437232e2f",
+  "model_bytes": 4506445,
+  "threshold": 0.763729058856893,
+  "threshold_low": 0.45427361219871426,
+  "calibration": "sigmoid",
+  "features": [
+    "url_length",
+    "host_length",
+    "domain_length",
+    "path_length",
+    "query_length",
+    "longest_token_length",
+    "n_dots",
+    "n_hyphens",
+    "n_underscores",
+    "n_slashes",
+    "n_question_marks",
+    "n_equals",
+    "n_ampersands",
+    "n_at",
+    "n_percent",
+    "n_tildes",
+    "n_digits",
+    "n_letters",
+    "n_other_special",
+    "digit_ratio",
+    "letter_ratio",
+    "host_n_hyphens",
+    "host_n_digits",
+    "host_is_ip",
+    "n_subdomains",
+    "has_punycode",
+    "has_non_ascii",
+    "has_port",
+    "is_hosting_platform",
+    "has_userinfo",
+    "double_slash_in_path",
+    "http_token",
+    "brand_in_subdomain",
+    "brand_in_domain",
+    "brand_in_path",
+    "is_shortener",
+    "email_in_url",
+    "n_suspicious_words_host",
+    "n_suspicious_words_path",
+    "host_entropy",
+    "path_entropy",
+    "consonant_vowel_ratio",
+    "longest_digit_run",
+    "path_depth",
+    "uppercase_ratio",
+    "brand_typo",
+    "popular_main_1k",
+    "popular_main_10k",
+    "popular_main_100k",
+    "sign_in_words_unvouched"
+  ],
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "python_version": "3.12.10",
+  "test": {
+    "ranking": {
+      "pr_auc": 0.9483635606160115,
+      "roc_auc": 0.9548232882862199
+    },
+    "operating": {
+      "threshold": 0.763729058856893,
+      "precision": 0.9865794907088782,
+      "recall": 0.7250885179564998,
+      "f1": 0.8358600583090379,
+      "fpr": 0.006178707224334601,
+      "tp": 11468,
+      "fp": 156,
+      "fn": 4348,
+      "tn": 25092
+    },
+    "medium_band": {
+      "fpr": 0.0388149556400507,
+      "recall": 0.8161355589276682
+    },
+    "challenge": {
+      "rows": 76,
+      "correct": 70
+    }
+  }
+}

@@ -1,0 +1,77 @@
+url,label,category,note
+http://192.168.1.10/paypal/login.php,phishing,ip_host,private IP with a brand and a login page (example from the build prompt)
+http://203.0.113.45/secure/bankofamerica/signin.html,phishing,ip_host,documentation IP range with a bank name
+http://198.51.100.23:8080/update/account/verify.php?id=83921,phishing,ip_host,documentation IP with a port and three phishing words
+http://0xC0A80101/login,phishing,ip_host,hexadecimal IP address
+http://3232235777/webscr/login,phishing,ip_host,decimal IP address
+http://[2001:db8::1]/secure/login.php,phishing,ip_host,IPv6 documentation address
+http://paypal.com@198.51.100.77/login,phishing,at_trick,brand before the @ and the real host is an IP
+http://www.microsoft.com@account-verify-center.example-login.xyz/signin,phishing,at_trick,real brand domain used as the user part
+https://paypal.com.secure-login.xyz/,phishing,brand_in_subdomain,example from the build prompt
+https://appleid.apple.com.verify-account-id.top/signin/,phishing,brand_in_subdomain,full brand host name as a subdomain
+https://login.microsoftonline.com.office365-auth.site/common/oauth2,phishing,brand_in_subdomain,real login host name as a subdomain
+http://amazon.account-check-center.info/ap/signin?openid=1,phishing,brand_in_subdomain,brand as the first label
+https://secure-chase-online.verify-user-id.club/login.php,phishing,brand_in_subdomain,bank name inside a hyphenated subdomain
+http://ebay.com-item-payment.auction-secure.icu/ws/eBayISAPI.dll?SignIn,phishing,brand_in_subdomain,brand followed by .com- in the subdomain
+https://www.example-shop.com.account-suspended.buzz/unlock?session=8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c,phishing,brand_in_subdomain,no known brand but the same structure with a long session token
+https://netflix-billing-update.com/account/payment,phishing,brand_in_domain,brand inside the registered domain
+https://metamask-wallet-restore.io/seed-phrase,phishing,brand_in_domain,wallet brand inside the registered domain
+https://signin.amaz0n-prime-renewal.com/ap/signin,phishing,lookalike,zero in place of the letter o
+https://paypa1-secure-login.com/,phishing,lookalike,digit one in place of the letter l
+https://g00gle-account-recovery.net/verify,phishing,lookalike,zeros in place of the letter o
+http://faceb00k-security-check.com/checkpoint,phishing,lookalike,zeros in place of the letter o
+https://steamcommunlty-trade-offer.ru/tradeoffer/new/?partner=123456,phishing,lookalike,misspelt brand (l for i) that no brand list contains
+https://xn--pypal-4ve.com/login,phishing,punycode,punycode for paypal written with a Cyrillic a
+https://xn--pple-43d.com/id,phishing,punycode,punycode for apple written with a Cyrillic a
+https://xn--microsft-sbh.com/account,phishing,punycode,punycode for microsoft written with a Cyrillic o
+https://pаypal.com/,phishing,homograph,Cyrillic a typed directly in the host
+https://microsоft.com/login,phishing,homograph,Cyrillic o typed directly in the host
+https://wellsfargo-secure-update-28417.web.app/,phishing,free_hosting,bank name on a free hosting platform
+https://dhl-parcel-tracking-9931.firebaseapp.com/track,phishing,free_hosting,courier brand on a free hosting platform
+https://docusign-document-review.pages.dev/sign-in,phishing,free_hosting,document brand on a free hosting platform
+http://secure-login-update.accounts-verification.ga/webscr?cmd=_login,phishing,suspicious_words,only generic phishing words on a free top-level domain
+http://update-your-password-now.com/login/verify/account/confirm.php?user=victim@example.org,phishing,suspicious_words,phishing words and a victim e-mail address
+https://www.wikipedia.org/,legitimate,homepage,example from the build prompt
+https://www.example.com/,legitimate,homepage,reserved example domain
+http://example.org/index.html?lang=en,legitimate,homepage,reserved example domain over http with a query
+https://en.wikipedia.org/wiki/Phishing,legitimate,deep_page,article on a subdomain
+https://www.bbc.co.uk/news/technology-12345678,legitimate,deep_page,news article style
+https://www.nytimes.com/2023/05/12/technology/phishing-scams.html,legitimate,deep_page,news article style with a date
+https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-processing-an-unsorted-array,legitimate,deep_page,long question slug
+https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/linear_model/_logistic.py,legitimate,deep_page,source file on a code host
+https://www.python.org/downloads/release/python-31210/,legitimate,deep_page,download page
+https://docs.python.org/3/library/urllib.parse.html#url-parsing,legitimate,deep_page,documentation on a subdomain with a fragment
+https://pypi.org/project/scikit-learn/,legitimate,deep_page,package page
+https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset,legitimate,university,dataset page on a university subdomain
+https://www.cs.ox.ac.uk/people/faculty.html,legitimate,university,department subdomain
+https://web.mit.edu/admissions/,legitimate,university,university subdomain
+https://www.cl.cam.ac.uk/teaching/2324/,legitimate,university,department subdomain
+https://cs.stanford.edu/people/,legitimate,university,department subdomain
+https://www.irs.gov/individuals/get-transcript,legitimate,government,government service page
+https://www.gov.uk/government/organisations/hm-revenue-customs,legitimate,government,government organisation page
+https://secure.login.gov/,legitimate,government,real sign-in service whose host name contains secure and login
+https://www.google.com/search?q=how+to+spot+a+phishing+email&hl=en&source=hp&ei=abc123,legitimate,long_query,search with several parameters
+https://accounts.google.com/signin/v2/identifier?service=mail&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&flowName=GlifWebSignIn,legitimate,long_query,real sign-in page with an encoded continue address
+https://docs.google.com/document/d/1A2b3C4d5E6f7G8h9I0jKlMnOpQrStUvWxYz012345678/edit?usp=sharing,legitimate,long_query,shared document with a long identifier
+https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf&index=2,legitimate,long_query,video in a playlist
+https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=4765445b-32c6-49b0-83e6-1d93765276ca&response_type=code&scope=openid,legitimate,long_query,real Microsoft sign-in address
+https://support.microsoft.com/en-us/office/protect-yourself-from-phishing-0c7ea947-ba98-3bd9-7184-430e1f860a44,legitimate,long_query,support article with a long identifier
+https://outlook.office.com/mail/inbox/id/AAQkADk0ZjY%3D,legitimate,long_query,web mail with an encoded identifier
+https://www.amazon.com/gp/help/customer/display.html?nodeId=GRFTMVHP4HXMESSP&ref_=hp_gt_sp_phish,legitimate,long_query,help page with tracking parameters
+https://www.amazon.co.uk/dp/B08N5WRWNW?ref=ppx_yo2ov_dt_b_product_details&th=1,legitimate,long_query,product page with tracking parameters
+https://www.ebay.com/itm/123456789012?hash=item1c9a2b3c4d:g:AbCdEfGhIjK,legitimate,long_query,listing with a hash parameter
+https://www.dhl.com/us-en/home/tracking.html?tracking-id=1234567890,legitimate,long_query,parcel tracking with an identifier
+https://www.dropbox.com/s/abcd1234efgh567/Report.pdf?dl=0,legitimate,long_query,shared file link pattern
+https://www.paypal.com/signin,legitimate,real_login,real sign-in page of a much imitated brand
+https://github.com/login,legitimate,real_login,real sign-in page
+https://www.netflix.com/login,legitimate,real_login,real sign-in page of a much imitated brand
+https://appleid.apple.com/account/manage,legitimate,real_login,real account page on a brand subdomain
+https://myaccount.google.com/security-checkup,legitimate,real_login,real account page on a brand subdomain
+https://www.bankofamerica.com/online-banking/sign-in/,legitimate,real_login,real bank sign-in path
+https://www.chase.com/personal/credit-cards,legitimate,real_login,real bank page
+https://store.steampowered.com/app/730/CounterStrike_2/,legitimate,real_login,store page on a brand subdomain
+https://www.linkedin.com/in/some-person-123456789/,legitimate,real_login,profile page pattern
+https://youtu.be/dQw4w9WgXcQ,legitimate,shortener,well-known video short link
+https://bit.ly/,legitimate,shortener,home page of a link shortener
+https://tinyurl.com/app,legitimate,shortener,own page of a link shortener
+https://aka.ms/MFASetup,legitimate,shortener,Microsoft's own short link

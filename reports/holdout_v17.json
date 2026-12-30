@@ -1,0 +1,34 @@
+{
+  "rows": 13331,
+  "sha256": "2e27af7175ec2dcf1b20a7c630e6b06044d926f75c9834cebf0bdf3c107d3e1c",
+  "phishing_listed_from": "2026-12-01",
+  "parts": {
+    "endings": 1278,
+    "pages": 6000,
+    "phishing": 6053
+  },
+  "under_the_143_endings": {
+    "phishing": 4169,
+    "pages": 280,
+    "endings": 1278
+  },
+  "endings_most_common": {
+    "cn": 179,
+    "shop": 117,
+    "cc": 102,
+    "app": 95,
+    "biz": 75,
+    "me": 72,
+    "top": 67,
+    "xyz": 53,
+    "su": 43,
+    "vip": 38,
+    "store": 37,
+    "online": 36,
+    "dev": 36,
+    "pro": 30,
+    "pe": 26
+  },
+  "excluded_domains_of_tables_sets_and_snapshots": 342708,
+  "excluded_domains_of_other_phishing_lists": 427348
+}
