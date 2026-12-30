@@ -1,5 +1,11 @@
 # PhishGuard
 
+[![Version](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkr3xxz%2Fphishguard%2Fmain%2Fpyproject.toml&query=%24.project.version&label=version&color=blue)](CHANGELOG.md)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)](#install-and-rebuild-everything)
+[![Model: logistic regression with scikit-learn](https://img.shields.io/badge/model-logistic%20regression-F7931E?logo=scikitlearn&logoColor=white)](docs/MODEL_CARD.md)
+[![Checks: the URL text only, offline](https://img.shields.io/badge/checks-URL%20text%20only%2C%20offline-2ea44f)](#safety-properties)
+[![Web page: Flask](https://img.shields.io/badge/web%20page-Flask-000000?logo=flask&logoColor=white)](#use-it)
+
 PhishGuard reads the text of a web address and says whether it looks like phishing. It returns a
 label (`phishing` or `legitimate`), a calibrated probability, a risk level (Low / Medium / High)
 and the top reasons in plain English.
